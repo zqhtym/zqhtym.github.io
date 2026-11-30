@@ -357,10 +357,10 @@ https://amg00312-amg00312c28-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playli
 https://townnews.g-mana.live/media/4efc62fa-ad0b-445c-a839-4d1e7636988e/main.m3u8
 #EXTINF:-1 tvg-name="CBS WDBJ (1080p) [Geo-blocked]" group-title="☘️欧美",CBS WDBJ (1080p) [Geo-blocked]
 https://amg00312-amg00312c40-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c40-amgplt0022/playlist.m3u8
+#EXTINF:-1 tvg-name="CBS WDEF-TV (720p)" group-title="☘️欧美",CBS WDEF-TV (720p)
+https://townnews.g-mana.live/media/a54a6409-5e91-46f0-9fee-06904c1fd094/main.m3u8
 #EXTINF:-1 tvg-name="CBS WFSB (1080p) [Geo-blocked]" group-title="☘️欧美",CBS WFSB (1080p) [Geo-blocked]
 https://amg00312-amg00312c55-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c55-amgplt0022/playlist.m3u8
-#EXTINF:-1 tvg-name="CBS WHIO-TV (1080p)" group-title="☘️欧美",CBS WHIO-TV (1080p)
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-whiobreaking-ono/playlist.m3u8
 #EXTINF:-1 tvg-name="CBS WJAX-TV (1080p)" group-title="☘️欧美",CBS WJAX-TV (1080p)
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-wjaxbreaking-ono/playlist.m3u8
 #EXTINF:-1 tvg-name="CBS WKYT-TV (1080p) [Geo-blocked]" group-title="☘️欧美",CBS WKYT-TV (1080p) [Geo-blocked]
@@ -463,8 +463,8 @@ https://amg00312-amg00312c34-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playli
 https://amg00312-amg00312c56-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c56-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-name="Fox (United States) WXMI (1080p)" group-title="☘️欧美",Fox (United States) WXMI (1080p)
 https://amg01438-amg01438c37-vizio-us-10912.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Fox (United States) WXXV-TV (720p)" group-title="☘️欧美",Fox (United States) WXXV-TV (720p)
-https://townnews.g-mana.live/media/c8c354e0-672f-4368-a17d-a862ee98af4a/main.m3u8
+#EXTINF:-1 tvg-name="Fox Business Network (480p)" group-title="☘️欧美",Fox Business Network (480p)
+https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
 #EXTINF:-1 tvg-name="Fox Deportes (720p)" group-title="☘️欧美",Fox Deportes (720p)
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
 #EXTINF:-1 tvg-name="Fox Soul (1080p)" group-title="☘️欧美",Fox Soul (1080p)
@@ -734,6 +734,8 @@ https://d1ewctnvcwvvvu.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-name="Yahoo! Finance (1080p)" group-title="☘️欧美",Yahoo! Finance (1080p)
 https://yahoo-plex.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="凤凰中文" group-title="🌊港·澳·台",凤凰中文
+http://218.13.139.26:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="凤凰中文" group-title="🌊港·澳·台",凤凰中文
 http://31.43.191.125:8080/restream/restream/34629
 #EXTINF:-1 tvg-name="凤凰中文" group-title="🌊港·澳·台",凤凰中文
 http://183.239.248.218:8181/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -752,6 +754,8 @@ http://hzzzz530.com:4022/rtp/239.69.2.20:11274
 #EXTINF:-1 tvg-name="凤凰中文" group-title="🌊港·澳·台",凤凰中文
 http://ak.ws.sc.cn:8100/rtp/239.93.5.31:8012
 #EXTINF:-1 tvg-name="凤凰资讯" group-title="🌊港·澳·台",凤凰资讯
+http://mtayeh.ottb.xyz/live/774710333494/659822672281/58611.ts
+#EXTINF:-1 tvg-name="凤凰资讯" group-title="🌊港·澳·台",凤凰资讯
 http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="凤凰资讯" group-title="🌊港·澳·台",凤凰资讯
 http://221.7.175.154:8445/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -763,8 +767,6 @@ http://xiangxiws.vip:6777/qlw.php?key=qq%E7%BE%A4746405779&id=fhzx
 http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 #EXTINF:-1 tvg-name="凤凰资讯" group-title="🌊港·澳·台",凤凰资讯
 http://woc.iiiya.cn:18888/rtp/239.61.2.183:9086
-#EXTINF:-1 tvg-name="凤凰资讯" group-title="🌊港·澳·台",凤凰资讯
-http://ak.ws.sc.cn:8100/rtp/239.93.5.118:8708
 #EXTINF:-1 tvg-name="凤凰资讯" group-title="🌊港·澳·台",凤凰资讯
 http://8.138.7.223/tv/fengshows.php?id=fhzx
 #EXTINF:-1 tvg-name="凤凰资讯" group-title="🌊港·澳·台",凤凰资讯
@@ -847,6 +849,8 @@ http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 http://211.72.174.95:8113/0.ts
 #EXTINF:-1 tvg-name="中视新闻" group-title="🌊港·澳·台",中视新闻
 http://50.7.233.114:8278/zhongshinews_twn/playlist.m3u8
+#EXTINF:-1 tvg-name="中视箐采" group-title="🌊港·澳·台",中视箐采
+http://167.88.62.43:64009/0.ts
 #EXTINF:-1 tvg-name="中视经典" group-title="🌊港·澳·台",中视经典
 http://167.88.62.43:64008/0.ts
 #EXTINF:-1 tvg-name="中視" group-title="🌊港·澳·台",中視
@@ -913,10 +917,6 @@ http://110.40.170.5:8890/diai/live_iptv.php?id=25&token=sfjfd78tfk
 http://167.88.62.43:64011/0.ts
 #EXTINF:-1 tvg-name="大湾区卫视" group-title="🌊港·澳·台",大湾区卫视
 http://xch819.cn:7788/608917627
-#EXTINF:-1 tvg-name="大湾区卫视" group-title="🌊港·澳·台",大湾区卫视
-http://mg.cttv.vip/608917627
-#EXTINF:-1 tvg-name="大湾区卫视" group-title="🌊港·澳·台",大湾区卫视
-http://my1nas.dpdns.org:1234/608917627
 #EXTINF:-1 tvg-name="靖天戏剧" group-title="🌊港·澳·台",靖天戏剧
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=bb25bf263bfafa5c&t=210327458131707676&line=0&token=xxx
 #EXTINF:-1 tvg-name="靖天映画" group-title="🌊港·澳·台",靖天映画
@@ -987,6 +987,8 @@ http://jy.bhzz.today:2026/YY1/WMHS.php?id=c47a015df8a7d023&t=427852316647779636&
 http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
 #EXTINF:-1 tvg-name="世新綜合" group-title="🌊港·澳·台",世新綜合
 http://61.58.60.230:9319/live/49.m3u8
+#EXTINF:-1 tvg-name="國會頻道1" group-title="🌊港·澳·台",國會頻道1
+http://61.58.60.230:9319/live/123.m3u8
 #EXTINF:-1 tvg-name="音樂欣賞1" group-title="🌊港·澳·台",音樂欣賞1
 http://61.221.215.25:8800/hls/49/index.m3u8
 #EXTINF:-1 tvg-name="HISTORY頻道" group-title="🌊港·澳·台",HISTORY頻道
@@ -1028,7 +1030,7 @@ http://113.90.154.189:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 tvg-name="CCTV1" group-title="📺央视",CCTV1
 http://183.94.146.79:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV1" group-title="📺央视",CCTV1
-http://113.98.11.46:3000/608807420
+http://183.129.255.66:8480/hls/1/index.m3u8
 #EXTINF:-1 tvg-name="CCTV1" group-title="📺央视",CCTV1
 http://119.62.24.75:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV1" group-title="📺央视",CCTV1
@@ -1036,17 +1038,15 @@ http://120.70.60.179:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV1" group-title="📺央视",CCTV1
 http://120.70.60.179:85/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV1" group-title="📺央视",CCTV1
-http://154.8.225.238:9991/migu/migu.php?id=608807420
+http://222.169.85.8:9901/tsfile/live/0001_1.m3u8
 #EXTINF:-1 tvg-name="CCTV1" group-title="📺央视",CCTV1
-http://118.193.115.2:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+http://154.8.225.238:9991/migu/migu.php?id=608807420
 #EXTINF:-1 tvg-name="CCTV1" group-title="📺央视",CCTV1
 http://116.237.170.51:7788/608807420
 #EXTINF:-1 tvg-name="CCTV1" group-title="📺央视",CCTV1
 http://221.7.49.226:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV1综合" group-title="📺央视",CCTV1综合
 http://107.150.60.122/live//cctv1hd.m3u8
-#EXTINF:-1 tvg-name="CCTV1综合" group-title="📺央视",CCTV1综合
-http://mg.cttv.vip/608807420
 #EXTINF:-1 tvg-name="CCTV1综合" group-title="📺央视",CCTV1综合
 http://xch819.cn:7788/608807420
 #EXTINF:-1 tvg-name="CCTV-2" group-title="📺央视",CCTV-2
@@ -1074,6 +1074,8 @@ http://192.151.150.154/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-name="CCTV2" group-title="📺央视",CCTV2
 http://69.30.245.50/live/cctv2.m3u8
 #EXTINF:-1 tvg-name="CCTV2" group-title="📺央视",CCTV2
+http://38.75.136.137:98/gslb/dsdqbv/cctv2hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-name="CCTV2" group-title="📺央视",CCTV2
 http://183.223.157.33:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV2" group-title="📺央视",CCTV2
 http://120.70.60.179:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1082,17 +1084,11 @@ http://120.70.60.179:85/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV2" group-title="📺央视",CCTV2
 http://222.89.19.13:808/hls/2/index.m3u8
 #EXTINF:-1 tvg-name="CCTV2" group-title="📺央视",CCTV2
-http://116.237.170.51:7788/631780532
-#EXTINF:-1 tvg-name="CCTV2" group-title="📺央视",CCTV2
-http://154.8.225.238:9991/migu/migu.php?id=631780532
+http://60.187.246.195:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV2" group-title="📺央视",CCTV2
 http://119.39.9.8:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV2财经" group-title="📺央视",CCTV2财经
 http://107.150.60.122/live//cctv2hd.m3u8
-#EXTINF:-1 tvg-name="CCTV2财经" group-title="📺央视",CCTV2财经
-http://mg.cttv.vip/631780532
-#EXTINF:-1 tvg-name="CCTV2财经" group-title="📺央视",CCTV2财经
-http://xch819.cn:7788/631780532
 #EXTINF:-1 tvg-name="CCTV-3" group-title="📺央视",CCTV-3
 http://107.150.60.122/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-3" group-title="📺央视",CCTV-3
@@ -1114,9 +1110,9 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="CCTV3" group-title="📺央视",CCTV3
 http://218.13.139.26:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV3" group-title="📺央视",CCTV3
-http://183.223.157.33:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV3" group-title="📺央视",CCTV3
 http://222.89.19.13:808/hls/3/index.m3u8
+#EXTINF:-1 tvg-name="CCTV3" group-title="📺央视",CCTV3
+http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV3" group-title="📺央视",CCTV3
 http://120.70.60.179:85/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV3" group-title="📺央视",CCTV3
@@ -1138,13 +1134,9 @@ http://38.75.136.137:98/gslb/dsdqpub/cctv3hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CCTV3" group-title="📺央视",CCTV3
 http://154.8.225.238:9991/migu/migu.php?id=624878271
 #EXTINF:-1 tvg-name="CCTV3" group-title="📺央视",CCTV3
-http://118.193.115.2:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV3" group-title="📺央视",CCTV3
-http://112.99.195.122:65000/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.129.255.66:8480/hls/3/index.m3u8
 #EXTINF:-1 tvg-name="CCTV3综艺" group-title="📺央视",CCTV3综艺
 http://107.150.60.122/live//cctv3hd.m3u8
-#EXTINF:-1 tvg-name="CCTV3综艺" group-title="📺央视",CCTV3综艺
-http://mg.cttv.vip/624878271
 #EXTINF:-1 tvg-name="CCTV3综艺" group-title="📺央视",CCTV3综艺
 http://xch819.cn:7788/624878271
 #EXTINF:-1 tvg-name="CCTV 4US" group-title="📺央视",CCTV 4US
@@ -1165,8 +1157,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
 http://198.204.228.26/live/cctv4k.m3u8
 #EXTINF:-1 tvg-name="CCTV-4中文国际" group-title="📺央视",CCTV-4中文国际
 http://sagrad.org:8181/3m1080p/cctv4.m3u8
-#EXTINF:-1 tvg-name="CCTV-4高清" group-title="📺央视",CCTV-4高清
-http://tv.zhangzp.top:4022/udp/239.125.2.64:4120
 #EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4hd
 #EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
@@ -1174,31 +1164,17 @@ http://192.151.150.154/live/cctv4k.m3u8
 #EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
 http://173.208.234.146/live/cctv4.m3u8
 #EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
-http://104.152.209.49:8181/720p/cctv4.m3u8
-#EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
-http://mg.cttv.vip/608807419
-#EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
-http://113.98.11.46:3000/608807416
-#EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
-http://mg.cttv.vip/608807416
-#EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
 http://221.7.175.154:8445/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
-http://mg.cttv.vip/631780421
 #EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
 http://113.90.154.189:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
 http://183.223.157.33:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
+http://118.193.115.2:9901/tsfile/live/0004_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
 http://58.54.146.106:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
 http://113.98.11.46:3000/631780421
-#EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
-http://118.193.115.2:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
-http://154.8.225.238:9991/migu/migu.php?id=608807419
-#EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
-http://116.237.170.51:7788/608807419
 #EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
 http://154.8.225.238:9991/migu/migu.php?id=608807416
 #EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
@@ -1215,10 +1191,6 @@ http://204.12.221.218:8181/3m1080p/cctv4.m3u8
 http://116.237.170.51:7788/608807416
 #EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
 http://198.204.228.26/live/cctv4hd.m3u8
-#EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
-http://183.62.8.58:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
-http://116.237.170.51:7788/631780421
 #EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
 http://119.39.9.8:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV4" group-title="📺央视",CCTV4
@@ -1247,30 +1219,24 @@ http://hd1.91kds.cn/live2/cctvxw.m3u8?id=cctv4k&bt=2&fmt=&ip=&app=com.chenfengtv
 http://107.150.60.122/live//cctv4hd.m3u8
 #EXTINF:-1 tvg-name="CCTV4中文国际" group-title="📺央视",CCTV4中文国际
 http://74.91.26.218:82/live/cctv4hd.m3u8
-#EXTINF:-1 tvg-name="CCTV4中文国际" group-title="📺央视",CCTV4中文国际
-http://xch819.cn:7788/631780421
-#EXTINF:-1 tvg-name="CCTV4欧洲" group-title="📺央视",CCTV4欧洲
-http://xch819.cn:7788/608807419
 #EXTINF:-1 tvg-name="CCTV4欧洲咪咕" group-title="📺央视",CCTV4欧洲咪咕
 https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="CCTV4美洲" group-title="📺央视",CCTV4美洲
 http://xch819.cn:7788/608807416
 #EXTINF:-1 tvg-name="CCTV4美洲咪咕" group-title="📺央视",CCTV4美洲咪咕
 https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8
-#EXTINF:-1 tvg-name="cctv4hd" group-title="📺央视",cctv4hd
-http://38.75.136.137:98/gslb/dsdqbv/cctv4hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="CCTV-5" group-title="📺央视",CCTV-5
 http://107.150.60.122/live/cctv5hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-5" group-title="📺央视",CCTV-5
 http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="CCTV-5" group-title="📺央视",CCTV-5
+http://118.193.115.2:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-5" group-title="📺央视",CCTV-5
 http://27.129.145.110:4433/hls/5/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-5+" group-title="📺央视",CCTV-5+
 http://120.198.84.146:9901/tsfile/live/1005_1.m3u8
 #EXTINF:-1 tvg-name="CCTV-5+" group-title="📺央视",CCTV-5+
 http://39.150.102.131:19901/tsfile/live/0017_1.m3u8
-#EXTINF:-1 tvg-name="CCTV-5+高清" group-title="📺央视",CCTV-5+高清
-http://tv.zhangzp.top:4022/udp/239.125.1.57:5000
 #EXTINF:-1 tvg-name="CCTV5" group-title="📺央视",CCTV5
 http://173.208.234.146/live/cctv5.m3u8
 #EXTINF:-1 tvg-name="CCTV5" group-title="📺央视",CCTV5
@@ -1288,7 +1254,7 @@ http://120.70.60.179:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV5" group-title="📺央视",CCTV5
 http://120.70.60.179:85/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV5" group-title="📺央视",CCTV5
-http://116.237.170.51:7788/641886683
+http://60.187.246.195:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV5" group-title="📺央视",CCTV5
 http://221.7.49.226:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV5+" group-title="📺央视",CCTV5+
@@ -1310,23 +1276,19 @@ http://222.169.85.8:9901/tsfile/live/0116_1.m3u8
 #EXTINF:-1 tvg-name="CCTV5+" group-title="📺央视",CCTV5+
 http://118.193.115.2:9901/tsfile/live/0141_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="CCTV5+" group-title="📺央视",CCTV5+
-http://116.237.170.51:7788/641886773
+http://183.129.255.66:8480/hls/6/index.m3u8
 #EXTINF:-1 tvg-name="CCTV5+" group-title="📺央视",CCTV5+
 http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
-#EXTINF:-1 tvg-name="CCTV5+体育赛事" group-title="📺央视",CCTV5+体育赛事
-http://xch819.cn:7788/641886773
 #EXTINF:-1 tvg-name="CCTV5体育" group-title="📺央视",CCTV5体育
 http://107.150.60.122/live//cctv5hd.m3u8
-#EXTINF:-1 tvg-name="CCTV5体育" group-title="📺央视",CCTV5体育
-http://mg.cttv.vip/641886683
-#EXTINF:-1 tvg-name="CCTV5体育" group-title="📺央视",CCTV5体育
-http://xch819.cn:7788/641886683
 #EXTINF:-1 tvg-name="CCTV-6" group-title="📺央视",CCTV-6
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
 #EXTINF:-1 tvg-name="CCTV-6" group-title="📺央视",CCTV-6
 http://198.204.228.26/live/cctv6hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-6电影" group-title="📺央视",CCTV-6电影
 http://173.208.212.130:8181/1080p/cctv6.m3u8
+#EXTINF:-1 tvg-name="CCTV6" group-title="📺央视",CCTV6
+http://38.75.136.137:98/gslb/dsdqpub/cctv6hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CCTV6" group-title="📺央视",CCTV6
 http://173.208.234.146/live/cctv6.m3u8
 #EXTINF:-1 tvg-name="CCTV6" group-title="📺央视",CCTV6
@@ -1348,8 +1310,6 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv6hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="CCTV6" group-title="📺央视",CCTV6
 http://119.62.24.75:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV6" group-title="📺央视",CCTV6
-http://113.98.11.46:3000/624878396
-#EXTINF:-1 tvg-name="CCTV6" group-title="📺央视",CCTV6
 http://101.66.199.175:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV6" group-title="📺央视",CCTV6
 http://feiniu-nas.xipinju.top:8767/cctv6.m3u8
@@ -1359,6 +1319,8 @@ http://120.70.60.179:85/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 http://116.237.170.51:7788/624878396
 #EXTINF:-1 tvg-name="CCTV6" group-title="📺央视",CCTV6
 http://154.8.225.238:9991/migu/migu.php?id=624878396
+#EXTINF:-1 tvg-name="CCTV6" group-title="📺央视",CCTV6
+http://222.169.85.8:9901/tsfile/live/0006_1.m3u8
 #EXTINF:-1 tvg-name="CCTV6" group-title="📺央视",CCTV6
 http://112.123.243.37:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV6" group-title="📺央视",CCTV6
@@ -1370,13 +1332,9 @@ http://107.150.60.122/live//cctv6hd.m3u8
 #EXTINF:-1 tvg-name="CCTV6电影" group-title="📺央视",CCTV6电影
 http://74.91.26.218:82/live/cctv6hd.m3u8
 #EXTINF:-1 tvg-name="CCTV6电影" group-title="📺央视",CCTV6电影
-http://mg.cttv.vip/624878396
-#EXTINF:-1 tvg-name="CCTV6电影" group-title="📺央视",CCTV6电影
 http://xch819.cn:7788/624878396
 #EXTINF:-1 tvg-name="CCTV-7" group-title="📺央视",CCTV-7
 http://107.150.60.122/live/cctv7hd.m3u8
-#EXTINF:-1 tvg-name="CCTV-7" group-title="📺央视",CCTV-7
-http://69.30.245.50/live/cctv7.m3u8
 #EXTINF:-1 tvg-name="CCTV-7 (720p)" group-title="📺央视",CCTV-7 (720p)
 http://74.91.26.218:82/live/cctv7hd.m3u8
 #EXTINF:-1 tvg-name="CCTV7" group-title="📺央视",CCTV7
@@ -1390,10 +1348,6 @@ http://192.151.150.154/live/cctv7hd.m3u8
 #EXTINF:-1 tvg-name="CCTV7" group-title="📺央视",CCTV7
 http://38.75.136.137:98/gslb/dsdqbv/cctv7hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="CCTV7" group-title="📺央视",CCTV7
-http://113.98.11.46:3000/673168121
-#EXTINF:-1 tvg-name="CCTV7" group-title="📺央视",CCTV7
-http://mg.cttv.vip/673168121
-#EXTINF:-1 tvg-name="CCTV7" group-title="📺央视",CCTV7
 http://221.7.175.154:8445/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV7" group-title="📺央视",CCTV7
 http://110.72.84.44:808/hls/5/index.m3u8
@@ -1401,6 +1355,8 @@ http://110.72.84.44:808/hls/5/index.m3u8
 http://119.62.24.75:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV7" group-title="📺央视",CCTV7
 http://218.13.139.26:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV7" group-title="📺央视",CCTV7
+http://118.193.115.2:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV7" group-title="📺央视",CCTV7
 http://116.237.170.51:7788/673168121
 #EXTINF:-1 tvg-name="CCTV7" group-title="📺央视",CCTV7
@@ -1436,17 +1392,11 @@ http://173.208.234.146/live/cctv8.m3u8
 #EXTINF:-1 tvg-name="CCTV8" group-title="📺央视",CCTV8
 http://204.12.221.218:8181/3m1080p/cctv8.m3u8
 #EXTINF:-1 tvg-name="CCTV8" group-title="📺央视",CCTV8
-http://mg.cttv.vip/624878356
-#EXTINF:-1 tvg-name="CCTV8" group-title="📺央视",CCTV8
 http://221.7.175.154:8445/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV8" group-title="📺央视",CCTV8
 http://113.90.154.189:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV8" group-title="📺央视",CCTV8
-http://113.98.11.46:3000/624878356
-#EXTINF:-1 tvg-name="CCTV8" group-title="📺央视",CCTV8
 http://112.123.243.37:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="CCTV8" group-title="📺央视",CCTV8
-http://118.193.115.2:9901/tsfile/live/0008_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="CCTV8" group-title="📺央视",CCTV8
 http://183.62.8.58:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV8" group-title="📺央视",CCTV8
@@ -1462,6 +1412,8 @@ http://153.0.171.163:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV8" group-title="📺央视",CCTV8
 http://120.70.60.179:85/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV8" group-title="📺央视",CCTV8
+http://60.187.246.195:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV8" group-title="📺央视",CCTV8
 http://112.99.195.122:65000/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV8" group-title="📺央视",CCTV8
 http://38.75.136.137:98/gslb/dsdqbv/cctv8hd.m3u8?auth=test20251009
@@ -1471,8 +1423,6 @@ http://192.151.150.154/live/cctv8k.m3u8
 http://107.150.52.50:82/live/cctv8k.m3u8
 #EXTINF:-1 tvg-name="CCTV8K" group-title="📺央视",CCTV8K
 http://107.150.60.122/live/cctv8k.m3u8
-#EXTINF:-1 tvg-name="CCTV8K" group-title="📺央视",CCTV8K
-http://104.152.209.49:8181/720p/cctv8k.m3u8
 #EXTINF:-1 tvg-name="CCTV8K" group-title="📺央视",CCTV8K
 http://198.204.228.26/live/cctv8k.m3u8
 #EXTINF:-1 tvg-name="CCTV8电视剧" group-title="📺央视",CCTV8电视剧
@@ -1491,8 +1441,6 @@ http://192.151.150.154/live/cctv9hd.m3u8
 http://173.208.234.146/live/cctv9.m3u8
 #EXTINF:-1 tvg-name="CCTV9" group-title="📺央视",CCTV9
 http://104.152.209.49:8181/720p/cctv9.m3u8
-#EXTINF:-1 tvg-name="CCTV9" group-title="📺央视",CCTV9
-http://113.98.11.46:3000/673168140
 #EXTINF:-1 tvg-name="CCTV9" group-title="📺央视",CCTV9
 http://58.54.146.106:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV9" group-title="📺央视",CCTV9
@@ -1524,11 +1472,7 @@ http://60.223.94.153:9003/hls/9/index.m3u8
 #EXTINF:-1 tvg-name="CCTV9" group-title="📺央视",CCTV9
 http://feiniu-nas.xipinju.top:8767/cctv9.m3u8
 #EXTINF:-1 tvg-name="CCTV9" group-title="📺央视",CCTV9
-http://221.226.51.220:50081/newlive/live/hls/9/live.m3u8
-#EXTINF:-1 tvg-name="CCTV9" group-title="📺央视",CCTV9
 http://113.90.154.189:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV9纪录" group-title="📺央视",CCTV9纪录
-http://mg.cttv.vip/673168140
 #EXTINF:-1 tvg-name="CCTV9纪录" group-title="📺央视",CCTV9纪录
 http://xch819.cn:7788/673168140
 #EXTINF:-1 tvg-name="CCTV-10 (576i)" group-title="📺央视",CCTV-10 (576i)
@@ -1548,8 +1492,6 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="CCTV10" group-title="📺央视",CCTV10
 http://38.75.136.137:98/gslb/dsdqpub/cctv10hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CCTV10" group-title="📺央视",CCTV10
-http://113.98.11.46:3000/624878405
-#EXTINF:-1 tvg-name="CCTV10" group-title="📺央视",CCTV10
 http://113.90.154.189:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV10" group-title="📺央视",CCTV10
 http://119.62.24.75:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -1564,19 +1506,15 @@ http://153.0.171.163:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV10" group-title="📺央视",CCTV10
 http://116.237.170.51:7788/624878405
 #EXTINF:-1 tvg-name="CCTV10" group-title="📺央视",CCTV10
-http://154.8.225.238:9991/migu/migu.php?id=624878405
-#EXTINF:-1 tvg-name="CCTV10" group-title="📺央视",CCTV10
 http://118.193.115.2:9901/tsfile/live/0010_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="CCTV10" group-title="📺央视",CCTV10
+http://60.187.246.195:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV10" group-title="📺央视",CCTV10
 http://120.70.60.179:85/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV10" group-title="📺央视",CCTV10
-http://118.193.115.2:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+http://183.223.157.33:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV10" group-title="📺央视",CCTV10
 http://112.99.195.122:65000/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV10" group-title="📺央视",CCTV10
-http://183.62.8.58:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV10科教" group-title="📺央视",CCTV10科教
-http://mg.cttv.vip/624878405
 #EXTINF:-1 tvg-name="CCTV10科教" group-title="📺央视",CCTV10科教
 http://xch819.cn:7788/624878405
 #EXTINF:-1 tvg-name="CCTV-11" group-title="📺央视",CCTV-11
@@ -1594,8 +1532,6 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv11hd
 #EXTINF:-1 tvg-name="CCTV11" group-title="📺央视",CCTV11
 http://107.150.60.122/live/cctv11hd.m3u8
 #EXTINF:-1 tvg-name="CCTV11" group-title="📺央视",CCTV11
-http://mg.cttv.vip/667987558
-#EXTINF:-1 tvg-name="CCTV11" group-title="📺央视",CCTV11
 http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CCTV11" group-title="📺央视",CCTV11
 http://113.90.154.189:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1606,6 +1542,8 @@ http://154.8.225.238:9991/migu/migu.php?id=667987558
 #EXTINF:-1 tvg-name="CCTV11" group-title="📺央视",CCTV11
 http://116.237.170.51:7788/667987558
 #EXTINF:-1 tvg-name="CCTV11" group-title="📺央视",CCTV11
+http://118.193.115.2:9901/tsfile/live/0011_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="CCTV11" group-title="📺央视",CCTV11
 http://101.66.194.79:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV11" group-title="📺央视",CCTV11
 http://153.0.171.163:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1613,8 +1551,6 @@ http://153.0.171.163:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 http://183.129.255.66:8480/hls/12/index.m3u8
 #EXTINF:-1 tvg-name="CCTV11" group-title="📺央视",CCTV11
 http://60.223.94.153:9003/hls/11/index.m3u8
-#EXTINF:-1 tvg-name="CCTV11" group-title="📺央视",CCTV11
-http://feiniu-nas.xipinju.top:8767/cctv11.m3u8
 #EXTINF:-1 tvg-name="CCTV11" group-title="📺央视",CCTV11
 http://59.39.89.130:60901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV11" group-title="📺央视",CCTV11
@@ -1627,8 +1563,6 @@ http://107.150.60.122/live/cctv12hd.m3u8
 http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="CCTV-12" group-title="📺央视",CCTV-12
 http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="CCTV-12高清" group-title="📺央视",CCTV-12高清
-http://tv.zhangzp.top:4022/udp/239.125.2.60:4120
 #EXTINF:-1 tvg-name="CCTV12" group-title="📺央视",CCTV12
 http://192.151.150.154/live/cctv12hd.m3u8
 #EXTINF:-1 tvg-name="CCTV12" group-title="📺央视",CCTV12
@@ -1638,21 +1572,13 @@ http://173.208.234.146/live/cctv12.m3u8
 #EXTINF:-1 tvg-name="CCTV12" group-title="📺央视",CCTV12
 http://107.150.60.122/live//cctv12hd.m3u8
 #EXTINF:-1 tvg-name="CCTV12" group-title="📺央视",CCTV12
-http://104.152.209.49:8181/720p/cctv12.m3u8
-#EXTINF:-1 tvg-name="CCTV12" group-title="📺央视",CCTV12
-http://mg.cttv.vip/673168185
-#EXTINF:-1 tvg-name="CCTV12" group-title="📺央视",CCTV12
 http://183.223.157.33:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV12" group-title="📺央视",CCTV12
 http://113.90.154.189:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV12" group-title="📺央视",CCTV12
 http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV12" group-title="📺央视",CCTV12
-http://154.8.225.238:9991/migu/migu.php?id=673168185
-#EXTINF:-1 tvg-name="CCTV12" group-title="📺央视",CCTV12
 http://222.89.19.13:808/hls/12/index.m3u8
-#EXTINF:-1 tvg-name="CCTV12" group-title="📺央视",CCTV12
-http://116.237.170.51:7788/673168185
 #EXTINF:-1 tvg-name="CCTV12" group-title="📺央视",CCTV12
 http://153.0.171.163:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV12" group-title="📺央视",CCTV12
@@ -1662,15 +1588,11 @@ http://183.129.255.66:8480/hls/13/index.m3u8
 #EXTINF:-1 tvg-name="CCTV12社会与法" group-title="📺央视",CCTV12社会与法
 http://74.91.26.218:82/live/cctv12hd.m3u8
 #EXTINF:-1 tvg-name="CCTV12社会与法" group-title="📺央视",CCTV12社会与法
-http://xch819.cn:7788/673168185
-#EXTINF:-1 tvg-name="CCTV12社会与法" group-title="📺央视",CCTV12社会与法
 http://112.123.243.37:50085/tsfile/live/0013_1.m3u8
 #EXTINF:-1 tvg-name="CCTV-13" group-title="📺央视",CCTV-13
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd
 #EXTINF:-1 tvg-name="CCTV-13" group-title="📺央视",CCTV-13
 http://118.122.144.115:8888/newlive/live/hls/14/live.m3u8
-#EXTINF:-1 tvg-name="CCTV-13" group-title="📺央视",CCTV-13
-http://tv.zhangzp.top:4022/udp/239.125.2.100:8003
 #EXTINF:-1 tvg-name="CCTV-13 (720p)" group-title="📺央视",CCTV-13 (720p)
 http://74.91.26.218:82/live/cctv13hd.m3u8
 #EXTINF:-1 tvg-name="CCTV13" group-title="📺央视",CCTV13
@@ -1687,10 +1609,6 @@ http://221.7.175.154:8445/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 http://119.62.24.75:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV13" group-title="📺央视",CCTV13
 http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
-#EXTINF:-1 tvg-name="CCTV13" group-title="📺央视",CCTV13
-http://mg.cttv.vip/608807423
-#EXTINF:-1 tvg-name="CCTV13" group-title="📺央视",CCTV13
-http://113.98.11.46:3000/608807423
 #EXTINF:-1 tvg-name="CCTV13" group-title="📺央视",CCTV13
 http://113.90.154.189:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV13" group-title="📺央视",CCTV13
@@ -1740,8 +1658,6 @@ http://119.62.24.75:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV14" group-title="📺央视",CCTV14
 http://183.223.157.33:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV14" group-title="📺央视",CCTV14
-http://mg.cttv.vip/624878440
-#EXTINF:-1 tvg-name="CCTV14" group-title="📺央视",CCTV14
 http://113.98.11.46:3000/624878440
 #EXTINF:-1 tvg-name="CCTV14" group-title="📺央视",CCTV14
 http://107.150.60.122/live//cctv14hd.m3u8
@@ -1749,10 +1665,6 @@ http://107.150.60.122/live//cctv14hd.m3u8
 http://153.0.171.163:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV14" group-title="📺央视",CCTV14
 http://153.0.171.163:85/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV14" group-title="📺央视",CCTV14
-http://154.8.225.238:9991/migu/migu.php?id=624878440
-#EXTINF:-1 tvg-name="CCTV14" group-title="📺央视",CCTV14
-http://116.237.170.51:7788/624878440
 #EXTINF:-1 tvg-name="CCTV14" group-title="📺央视",CCTV14
 http://feiniu-nas.xipinju.top:8767/cctv14.m3u8
 #EXTINF:-1 tvg-name="CCTV14" group-title="📺央视",CCTV14
@@ -1769,8 +1681,6 @@ http://107.150.60.122/live/cctv14hd.m3u8
 http://218.13.139.26:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV14少儿" group-title="📺央视",CCTV14少儿
 http://74.91.26.218:82/live/cctv14hd.m3u8
-#EXTINF:-1 tvg-name="CCTV14少儿" group-title="📺央视",CCTV14少儿
-http://xch819.cn:7788/624878440
 #EXTINF:-1 tvg-name="CCTV-15音乐" group-title="📺央视",CCTV-15音乐
 http://sagrad.org:8181/3m1080p/cctv15.m3u8
 #EXTINF:-1 tvg-name="CCTV15" group-title="📺央视",CCTV15
@@ -1796,8 +1706,6 @@ http://173.208.234.146/live/cctv15.m3u8
 #EXTINF:-1 tvg-name="CCTV15" group-title="📺央视",CCTV15
 http://173.208.212.130:8181/720p/cctv15.m3u8
 #EXTINF:-1 tvg-name="CCTV15" group-title="📺央视",CCTV15
-http://mg.cttv.vip/673168223
-#EXTINF:-1 tvg-name="CCTV15" group-title="📺央视",CCTV15
 http://113.98.11.46:3000/673168223
 #EXTINF:-1 tvg-name="CCTV15" group-title="📺央视",CCTV15
 http://115.57.90.137:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1806,9 +1714,7 @@ http://113.90.154.189:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 tvg-name="CCTV15" group-title="📺央视",CCTV15
 http://58.54.146.106:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV15" group-title="📺央视",CCTV15
-http://154.8.225.238:9991/migu/migu.php?id=673168223
-#EXTINF:-1 tvg-name="CCTV15" group-title="📺央视",CCTV15
-http://116.237.170.51:7788/673168223
+http://118.193.115.2:9901/tsfile/live/0015_1.m3u8?key=txiptv
 #EXTINF:-1 tvg-name="CCTV15" group-title="📺央视",CCTV15
 http://120.198.84.146:9901/tsfile/live/1037_1.m3u8
 #EXTINF:-1 tvg-name="CCTV15" group-title="📺央视",CCTV15
@@ -1821,8 +1727,6 @@ http://feiniu-nas.xipinju.top:8767/cctv15.m3u8
 http://101.66.195.24:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV15" group-title="📺央视",CCTV15
 http://49.70.189.149:60001/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="CCTV15音乐" group-title="📺央视",CCTV15音乐
-http://xch819.cn:7788/673168223
 #EXTINF:-1 tvg-name="CCTV-16奥林匹克" group-title="📺央视",CCTV-16奥林匹克
 http://173.208.212.130:8181/720p/cctv16.m3u8
 #EXTINF:-1 tvg-name="CCTV16" group-title="📺央视",CCTV16
@@ -1855,8 +1759,6 @@ http://120.198.84.146:9901/tsfile/live/1087_1.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd
 #EXTINF:-1 tvg-name="CCTV-17" group-title="📺央视",CCTV-17
 http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009
-#EXTINF:-1 tvg-name="CCTV-17" group-title="📺央视",CCTV-17
-http://tv.zhangzp.top:4022/udp/239.125.1.100:5000
 #EXTINF:-1 tvg-name="CCTV-17HD" group-title="📺央视",CCTV-17HD
 http://107.150.60.122/live/cctv17hd.m3u8
 #EXTINF:-1 tvg-name="CCTV17" group-title="📺央视",CCTV17
@@ -1870,21 +1772,15 @@ http://221.7.175.154:8445/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV17" group-title="📺央视",CCTV17
 http://120.198.84.146:9901/tsfile/live/1080_1.m3u8
 #EXTINF:-1 tvg-name="CCTV17" group-title="📺央视",CCTV17
-http://mg.cttv.vip/673168256
-#EXTINF:-1 tvg-name="CCTV17" group-title="📺央视",CCTV17
 http://113.98.11.46:3000/673168256
 #EXTINF:-1 tvg-name="CCTV17" group-title="📺央视",CCTV17
 http://feiniu-nas.xipinju.top:8767/cctv17.m3u8
 #EXTINF:-1 tvg-name="CCTV17" group-title="📺央视",CCTV17
 http://218.104.239.114:9901/tsfile/live/0019_2.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV17" group-title="📺央视",CCTV17
-http://116.237.170.51:7788/673168256
-#EXTINF:-1 tvg-name="CCTV17" group-title="📺央视",CCTV17
 http://38.75.136.137:98/gslb/dsdqpub/cctv17hd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CCTV17" group-title="📺央视",CCTV17
 http://173.208.212.130:8181/1080p/cctv17.m3u8
-#EXTINF:-1 tvg-name="CCTV17" group-title="📺央视",CCTV17
-http://154.8.225.238:9991/migu/migu.php?id=673168256
 #EXTINF:-1 tvg-name="CCTV17" group-title="📺央视",CCTV17
 http://198.204.228.26/live/cctv17hd.m3u8
 #EXTINF:-1 tvg-name="CCTV17" group-title="📺央视",CCTV17
@@ -1903,8 +1799,6 @@ http://218.13.139.26:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
 http://183.223.157.33:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV17农业农村" group-title="📺央视",CCTV17农业农村
 http://74.91.26.218:82/live/cctv17hd.m3u8
-#EXTINF:-1 tvg-name="CCTV17农业农村" group-title="📺央视",CCTV17农业农村
-http://xch819.cn:7788/673168256
 #EXTINF:-1 tvg-name="CCTV 戏曲" group-title="📺央视",CCTV 戏曲
 http://mtayeh.ottb.xyz/live/774710333494/659822672281/58619.ts
 #EXTINF:-1 tvg-name="CCTV+ 2 (600p) [Not 24/7]" group-title="📺央视",CCTV+ 2 (600p) [Not 24/7]
@@ -2029,8 +1923,6 @@ http://204.12.221.218:8181/3m1080p/lgs.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gefwq
 #EXTINF:-1 tvg-name="央视文化精品" group-title="📺央视",央视文化精品
 http://47.97.252.137:8088/daili/ysjp.m3u8?line=0
-#EXTINF:-1 tvg-name="央视文化精品" group-title="📺央视",央视文化精品
-http://60.4.28.14:8077/rtp/239.253.93.175:6439
 #EXTINF:-1 tvg-name="文化精品" group-title="📺央视",文化精品
 http://107.150.60.122/live/ysjp.m3u8
 #EXTINF:-1 tvg-name="央视台球" group-title="📺央视",央视台球
@@ -2044,8 +1936,6 @@ http://107.150.60.122/live/ystq.m3u8
 #EXTINF:-1 tvg-name="央视台球" group-title="📺央视",央视台球
 http://47.97.252.137:8088/daili/ystq.m3u8?line=0
 #EXTINF:-1 tvg-name="央视台球" group-title="📺央视",央视台球
-http://60.4.28.14:8077/rtp/239.253.93.231:6409
-#EXTINF:-1 tvg-name="央视台球" group-title="📺央视",央视台球
 http://183.237.95.108:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="风云音乐" group-title="📺央视",风云音乐
 http://204.12.221.218:8181/3m1080p/fyyy.m3u8
@@ -2053,6 +1943,8 @@ http://204.12.221.218:8181/3m1080p/fyyy.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="风云音乐" group-title="📺央视",风云音乐
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyyy
+#EXTINF:-1 tvg-name="风云音乐" group-title="📺央视",风云音乐
+http://60.4.28.14:8077/rtp/239.253.93.253:6431
 #EXTINF:-1 tvg-name="第一剧场" group-title="📺央视",第一剧场
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc
 #EXTINF:-1 tvg-name="第一剧场" group-title="📺央视",第一剧场
@@ -2069,6 +1961,8 @@ http://173.208.212.130:8181/720p/fyjc.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyjc
 #EXTINF:-1 tvg-name="风云剧场" group-title="📺央视",风云剧场
 http://204.12.221.218:8181/3m1080p/fyjc.m3u8
+#EXTINF:-1 tvg-name="风云剧场" group-title="📺央视",风云剧场
+https://yshipin.pages.dev/play/cctvfyjc
 #EXTINF:-1 tvg-name="风云剧场" group-title="📺央视",风云剧场
 http://60.4.28.14:8077/rtp/239.253.93.251:6429
 #EXTINF:-1 tvg-name="怀旧剧场" group-title="📺央视",怀旧剧场
@@ -2178,10 +2072,6 @@ http://107.150.60.122/live/chchd.m3u8
 #EXTINF:-1 tvg-name="CHC影迷电影" group-title="📺央视",CHC影迷电影
 http://110.40.170.5:8890/diai/live_iptv.php?id=52&token=sfjfd78tfk
 #EXTINF:-1 tvg-name="CHC影迷电影" group-title="📺央视",CHC影迷电影
-http://mg.cttv.vip/952383261
-#EXTINF:-1 tvg-name="CHC影迷电影" group-title="📺央视",CHC影迷电影
-http://my1nas.dpdns.org:1234/952383261
-#EXTINF:-1 tvg-name="CHC影迷电影" group-title="📺央视",CHC影迷电影
 http://xch819.cn:7788/952383261
 #EXTINF:-1 tvg-name="CHC影迷电影" group-title="📺央视",CHC影迷电影
 http://116.237.170.51:7788/952383261
@@ -2202,17 +2092,9 @@ http://110.40.170.5:8890/diai/live_iptv.php?id=18&token=sfjfd78tfk
 #EXTINF:-1 tvg-name="三沙卫视" group-title="📡卫视",三沙卫视
 http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="三沙卫视" group-title="📡卫视",三沙卫视
-http://mg.cttv.vip/961023778
-#EXTINF:-1 tvg-name="三沙卫视" group-title="📡卫视",三沙卫视
-http://xch819.cn:7788/961023778
-#EXTINF:-1 tvg-name="三沙卫视" group-title="📡卫视",三沙卫视
 http://192.151.150.154/live/ssws.m3u8
 #EXTINF:-1 tvg-name="三沙卫视" group-title="📡卫视",三沙卫视
-http://116.237.170.51:7788/961023778
-#EXTINF:-1 tvg-name="三沙卫视" group-title="📡卫视",三沙卫视
 http://198.204.228.26/live/ssws.m3u8
-#EXTINF:-1 tvg-name="三沙卫视" group-title="📡卫视",三沙卫视
-http://my1nas.dpdns.org:1234/961023778
 #EXTINF:-1 tvg-name="东南卫视" group-title="📡卫视",东南卫视
 http://192.151.150.154/live/dnwshd.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="📡卫视",东南卫视
@@ -2244,6 +2126,8 @@ http://112.99.195.122:65000/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid
 #EXTINF:-1 tvg-name="东南卫视" group-title="📡卫视",东南卫视
 http://39.150.102.131:19901/tsfile/live/0137_1.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="📡卫视",东南卫视
+http://60.187.246.195:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="东南卫视" group-title="📡卫视",东南卫视
 http://118.122.144.115:8888/newlive/live/hls/20/live.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="📡卫视",东方卫视
 http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009
@@ -2272,15 +2156,11 @@ http://183.94.146.79:9901/tsfile/live/0125_2.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="东方卫视" group-title="📡卫视",东方卫视
 http://119.62.24.75:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="东方卫视" group-title="📡卫视",东方卫视
-http://mg.cttv.vip/651632648
-#EXTINF:-1 tvg-name="东方卫视" group-title="📡卫视",东方卫视
 http://113.98.11.46:3000/651632648
 #EXTINF:-1 tvg-name="东方卫视" group-title="📡卫视",东方卫视
 http://27.129.145.110:4433/hls/40/index.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="📡卫视",东方卫视
-http://xch819.cn:7788/651632648
-#EXTINF:-1 tvg-name="东方卫视" group-title="📡卫视",东方卫视
-http://116.237.170.51:7788/651632648
+http://feiniu-nas.xipinju.top:8767/dfws.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="📡卫视",东方卫视
 http://39.150.102.131:19901/tsfile/live/0107_1.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="📡卫视",东方卫视
@@ -2289,10 +2169,6 @@ http://112.99.195.122:65000/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid
 http://110.72.84.44:808/hls/1004/index.m3u8
 #EXTINF:-1 tvg-name="东方卫视4K" group-title="📡卫视",东方卫视4K
 http://60.220.167.102:9003/hls/24/index.m3u8
-#EXTINF:-1 tvg-name="东方卫视高清" group-title="📡卫视",东方卫视高清
-http://tv.zhangzp.top:4022/udp/239.125.2.82:4120
-#EXTINF:-1 tvg-name="中国农林卫视" group-title="📡卫视",中国农林卫视
-http://xch819.cn:7788/956904896
 #EXTINF:-1 tvg-name="云南卫视" group-title="📡卫视",云南卫视
 http://107.150.60.122/live/ynwshd.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="📡卫视",云南卫视
@@ -2332,10 +2208,6 @@ http://111.61.236.247:9081/hls/32/index.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="📡卫视",云南卫视
 http://101.66.199.175:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="云南卫视" group-title="📡卫视",云南卫视
-http://183.62.8.58:50085/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="云南卫视" group-title="📡卫视",云南卫视
-http://tv.zhangzp.top:4022/udp/234.1.3.23:5000
-#EXTINF:-1 tvg-name="云南卫视" group-title="📡卫视",云南卫视
 http://60.13.52.236:65500/newlive/live/hls/43/live.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="📡卫视",云南卫视
 http://221.7.49.226:50085/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2354,13 +2226,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btws
 #EXTINF:-1 tvg-name="兵团卫视" group-title="📡卫视",兵团卫视
 http://107.150.60.122/live/btws.m3u8
 #EXTINF:-1 tvg-name="兵团卫视" group-title="📡卫视",兵团卫视
-http://my1nas.dpdns.org:1234/956923145
-#EXTINF:-1 tvg-name="兵团卫视" group-title="📡卫视",兵团卫视
 http://221.7.175.154:8445/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="兵团卫视" group-title="📡卫视",兵团卫视
-http://113.98.11.46:3000/956923145
-#EXTINF:-1 tvg-name="兵团卫视" group-title="📡卫视",兵团卫视
-http://mg.cttv.vip/956923145
 #EXTINF:-1 tvg-name="兵团卫视" group-title="📡卫视",兵团卫视
 http://60.220.167.102:9003/hls/26/index.m3u8
 #EXTINF:-1 tvg-name="兵团卫视" group-title="📡卫视",兵团卫视
@@ -2377,8 +2243,6 @@ http://38.75.136.137:98/gslb/dsdqpub/btws.m3u8?auth=testpub
 http://218.13.170.98:9901/tsfile/live/0115_1.m3u8
 #EXTINF:-1 tvg-name="兵团卫视" group-title="📡卫视",兵团卫视
 http://tv.zhangzp.top:4022/udp/234.1.3.60:5000
-#EXTINF:-1 tvg-name="兵团卫视" group-title="📡卫视",兵团卫视
-http://183.62.8.58:50085/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="📡卫视",内蒙古卫视
 http://107.150.60.122/live/nmgws.m3u8
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="📡卫视",内蒙古卫视
@@ -2405,18 +2269,12 @@ http://39.150.102.131:19901/tsfile/live/0109_1.m3u8
 http://59.39.89.130:60901/tsfile/live/0125_21.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="内蒙古卫视" group-title="📡卫视",内蒙古卫视
 http://tv.zhangzp.top:4022/udp/239.125.1.58:5000
-#EXTINF:-1 tvg-name="内蒙古卫视高清" group-title="📡卫视",内蒙古卫视高清
-http://tv.zhangzp.top:4022/udp/239.125.1.59:5000
 #EXTINF:-1 tvg-name="农林卫视" group-title="📡卫视",农林卫视
 http://sagrad.org:8181/3m1080p/snnl.m3u8
 #EXTINF:-1 tvg-name="农林卫视" group-title="📡卫视",农林卫视
 http://204.12.221.218:8181/3m1080p/snnl.m3u8
 #EXTINF:-1 tvg-name="农林卫视" group-title="📡卫视",农林卫视
 http://113.98.11.46:3000/956904896
-#EXTINF:-1 tvg-name="农林卫视" group-title="📡卫视",农林卫视
-http://my1nas.dpdns.org:1234/956904896
-#EXTINF:-1 tvg-name="农林卫视" group-title="📡卫视",农林卫视
-http://mg.cttv.vip/956904896
 #EXTINF:-1 tvg-name="农林卫视" group-title="📡卫视",农林卫视
 http://110.72.84.64:808/hls/18/index.m3u8
 #EXTINF:-1 tvg-name="农林卫视" group-title="📡卫视",农林卫视
@@ -2430,19 +2288,15 @@ http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="北京卫视" group-title="📡卫视",北京卫视
 http://192.151.150.154/live/bjwshd.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="📡卫视",北京卫视
-http://mg.cttv.vip/630287636
-#EXTINF:-1 tvg-name="北京卫视" group-title="📡卫视",北京卫视
 http://113.98.11.46:3000/630287636
 #EXTINF:-1 tvg-name="北京卫视" group-title="📡卫视",北京卫视
 http://183.94.146.79:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="北京卫视" group-title="📡卫视",北京卫视
 http://58.54.146.106:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="北京卫视" group-title="📡卫视",北京卫视
+http://118.193.115.2:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="北京卫视" group-title="📡卫视",北京卫视
 http://39.150.102.131:19901/tsfile/live/0122_1.m3u8
-#EXTINF:-1 tvg-name="北京卫视" group-title="📡卫视",北京卫视
-http://xch819.cn:7788/630287636
-#EXTINF:-1 tvg-name="北京卫视" group-title="📡卫视",北京卫视
-http://116.237.170.51:7788/630287636
 #EXTINF:-1 tvg-name="北京卫视" group-title="📡卫视",北京卫视
 http://173.208.212.130:8181/720p/bjws.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="📡卫视",北京卫视
@@ -2455,8 +2309,6 @@ http://204.12.221.218:8181/3m1080p/bjws.m3u8
 http://sagrad.org:8181/3m1080p/bjws.m3u8
 #EXTINF:-1 tvg-name="北京卫视" group-title="📡卫视",北京卫视
 http://222.169.85.8:9901/tsfile/live/0017_1.m3u8
-#EXTINF:-1 tvg-name="北京卫视" group-title="📡卫视",北京卫视
-http://112.99.195.122:65000/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="北京卫视4K" group-title="📡卫视",北京卫视4K
 http://110.72.84.44:808/hls/137/index.m3u8
 #EXTINF:-1 tvg-name="北京卫视4K" group-title="📡卫视",北京卫视4K
@@ -2465,10 +2317,10 @@ http://60.220.167.102:9003/hls/20/index.m3u8
 http://110.72.84.44:808/hls/1005/index.m3u8
 #EXTINF:-1 tvg-name="北京卫视4K" group-title="📡卫视",北京卫视4K
 http://218.13.139.26:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="北京卫视高清" group-title="📡卫视",北京卫视高清
-http://tv.zhangzp.top:4022/udp/239.125.2.73:4120
 #EXTINF:-1 tvg-name="华藏卫视（净空老法师）" group-title="📡卫视",华藏卫视（净空老法师）
 https://sg1.amtb.de/liveedge/_definst_/smil:livetv.smil/chunklist_w1071093527_b828000.m3u8
+#EXTINF:-1 tvg-name="南方卫视" group-title="📡卫视",南方卫视
+http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 tvg-name="厦门卫视" group-title="📡卫视",厦门卫视
 http://192.151.150.154/live/xmws.m3u8
 #EXTINF:-1 tvg-name="厦门卫视" group-title="📡卫视",厦门卫视
@@ -2503,8 +2355,6 @@ http://111.61.236.247:9081/hls/45/index.m3u8
 http://116.237.170.51:7788/947472500
 #EXTINF:-1 tvg-name="吉林卫视" group-title="📡卫视",吉林卫视
 http://222.89.19.13:808/hls/51/index.m3u8
-#EXTINF:-1 tvg-name="吉林卫视" group-title="📡卫视",吉林卫视
-http://mg.cttv.vip/947472500
 #EXTINF:-1 tvg-name="吉林卫视" group-title="📡卫视",吉林卫视
 http://101.66.199.175:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="吉林卫视" group-title="📡卫视",吉林卫视
@@ -2544,19 +2394,15 @@ http://118.193.115.2:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="四川卫视" group-title="📡卫视",四川卫视
 http://119.39.9.8:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="四川卫视" group-title="📡卫视",四川卫视
-http://183.62.8.58:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+http://60.187.246.195:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="四川卫视" group-title="📡卫视",四川卫视
 http://112.99.195.122:65000/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="四川卫视" group-title="📡卫视",四川卫视
 http://39.150.102.131:19901/tsfile/live/0123_1.m3u8
 #EXTINF:-1 tvg-name="四川卫视" group-title="📡卫视",四川卫视
 http://101.66.195.24:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="四川卫视" group-title="📡卫视",四川卫视
-http://tv.zhangzp.top:4022/udp/234.1.3.49:5000
 #EXTINF:-1 tvg-name="四川卫视4k" group-title="📡卫视",四川卫视4k
 http://198.204.228.26/live/scws4k.m3u8
-#EXTINF:-1 tvg-name="四川卫视高清" group-title="📡卫视",四川卫视高清
-http://tv.zhangzp.top:4022/udp/239.125.2.79:4120
 #EXTINF:-1 tvg-name="天津卫视" group-title="📡卫视",天津卫视
 http://107.150.60.122/live/tjwshd.m3u8
 #EXTINF:-1 tvg-name="天津卫视" group-title="📡卫视",天津卫视
@@ -2569,8 +2415,6 @@ http://192.151.150.154/live/tjwshd.m3u8
 http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="天津卫视" group-title="📡卫视",天津卫视
 http://198.204.228.26/live/tjwshd.m3u8
-#EXTINF:-1 tvg-name="天津卫视" group-title="📡卫视",天津卫视
-http://115.57.90.137:85/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="天津卫视" group-title="📡卫视",天津卫视
 http://183.94.146.79:9901/tsfile/live/0132_2.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="天津卫视" group-title="📡卫视",天津卫视
@@ -2616,12 +2460,6 @@ http://112.123.243.37:50085/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="📡卫视",宁夏卫视
 http://39.150.102.131:19901/tsfile/live/0112_1.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="📡卫视",宁夏卫视
-http://116.237.170.51:7788/738910535
-#EXTINF:-1 tvg-name="宁夏卫视" group-title="📡卫视",宁夏卫视
-http://mg.cttv.vip/738910535
-#EXTINF:-1 tvg-name="宁夏卫视" group-title="📡卫视",宁夏卫视
-http://xch819.cn:7788/738910535
-#EXTINF:-1 tvg-name="宁夏卫视" group-title="📡卫视",宁夏卫视
 http://feiniu-nas.xipinju.top:8767/nxws.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="📡卫视",宁夏卫视
 http://222.71.55.147:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -2629,8 +2467,6 @@ http://222.71.55.147:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0
 http://61.138.99.166:10080/hls/93/index.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="📡卫视",宁夏卫视
 http://118.193.115.2:9901/tsfile/live/0112_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="宁夏卫视" group-title="📡卫视",宁夏卫视
-http://tv.zhangzp.top:4022/udp/234.1.3.27:5000
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="📡卫视",宁夏卫视
 http://60.13.52.236:65500/newlive/live/hls/46/live.m3u8
 #EXTINF:-1 tvg-name="宁夏卫视" group-title="📡卫视",宁夏卫视
@@ -2694,10 +2530,6 @@ http://221.7.49.226:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="山东卫视" group-title="📡卫视",山东卫视
 http://39.150.102.131:19901/tsfile/live/0131_1.m3u8
 #EXTINF:-1 tvg-name="山东卫视" group-title="📡卫视",山东卫视
-http://feiniu-nas.xipinju.top:8767/sdws.m3u8
-#EXTINF:-1 tvg-name="山东卫视" group-title="📡卫视",山东卫视
-http://58.56.162.102:4466/newlive/live/hls/47/live.m3u8
-#EXTINF:-1 tvg-name="山东卫视" group-title="📡卫视",山东卫视
 http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="山东卫视" group-title="📡卫视",山东卫视
 http://60.187.246.195:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2707,8 +2539,6 @@ http://198.204.228.26/live/sdws4k.m3u8
 http://tv.zhangzp.top:4022/udp/239.125.2.75:4120
 #EXTINF:-1 tvg-name="山东教育卫视" group-title="📡卫视",山东教育卫视
 http://110.72.84.44:808/hls/36/index.m3u8
-#EXTINF:-1 tvg-name="山东教育卫视" group-title="📡卫视",山东教育卫视
-http://mg.cttv.vip/609154353
 #EXTINF:-1 tvg-name="山东教育卫视" group-title="📡卫视",山东教育卫视
 http://116.237.170.51:7788/609154353
 #EXTINF:-1 tvg-name="山西卫视" group-title="📡卫视",山西卫视
@@ -2770,10 +2600,6 @@ http://192.151.150.154/live/gdwshd.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="📡卫视",广东卫视
 http://173.208.212.130:8181/720p/gdws.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="📡卫视",广东卫视
-http://xch819.cn:7788/608831231
-#EXTINF:-1 tvg-name="广东卫视" group-title="📡卫视",广东卫视
-http://116.237.170.51:7788/608831231
-#EXTINF:-1 tvg-name="广东卫视" group-title="📡卫视",广东卫视
 http://221.7.175.154:8445/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东卫视" group-title="📡卫视",广东卫视
 http://183.94.146.79:9901/tsfile/live/0142_2.m3u8?key=txiptv&playlive=1&authid=0
@@ -2783,6 +2609,8 @@ http://113.90.154.189:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=
 http://119.62.24.75:50085/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="广东卫视" group-title="📡卫视",广东卫视
 http://221.7.49.226:50085/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广东卫视" group-title="📡卫视",广东卫视
+http://183.47.2.156:16883/udp/239.77.0.84:5146
 #EXTINF:-1 tvg-name="广东卫视" group-title="📡卫视",广东卫视
 http://39.150.102.131:19901/tsfile/live/0125_1.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="📡卫视",广东卫视
@@ -2813,6 +2641,8 @@ http://119.62.24.75:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
 http://112.123.243.37:50085/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="广西卫视" group-title="📡卫视",广西卫视
 http://118.193.115.2:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="广西卫视" group-title="📡卫视",广西卫视
+http://feiniu-nas.xipinju.top:8767/gxws.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="📡卫视",广西卫视
 http://60.223.94.153:9003/hls/29/index.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="📡卫视",广西卫视
@@ -2865,8 +2695,6 @@ http://198.204.228.26/live/xjws.m3u8
 http://112.123.243.37:50085/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="新疆卫视" group-title="📡卫视",新疆卫视
 http://59.39.89.130:60901/tsfile/live/0125_17.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="新疆卫视" group-title="📡卫视",新疆卫视
-http://tv.zhangzp.top:4022/udp/234.1.3.34:5000
 #EXTINF:-1 tvg-name="新疆卫视-3" group-title="📡卫视",新疆卫视-3
 http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="新疆卫视-3" group-title="📡卫视",新疆卫视-3
@@ -2896,8 +2724,6 @@ http://107.150.60.122/live/jswshd.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" group-title="📡卫视",江苏卫视
 http://192.151.150.154/live/jswshd.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" group-title="📡卫视",江苏卫视
-http://mg.cttv.vip/623899368
-#EXTINF:-1 tvg-name="江苏卫视" group-title="📡卫视",江苏卫视
 http://221.7.175.154:8445/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江苏卫视" group-title="📡卫视",江苏卫视
 http://183.223.157.33:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2910,15 +2736,9 @@ http://116.237.170.51:7788/623899368
 #EXTINF:-1 tvg-name="江苏卫视" group-title="📡卫视",江苏卫视
 http://xch819.cn:7788/623899368
 #EXTINF:-1 tvg-name="江苏卫视" group-title="📡卫视",江苏卫视
-http://113.98.11.46:3000/623899368
-#EXTINF:-1 tvg-name="江苏卫视" group-title="📡卫视",江苏卫视
-http://feiniu-nas.xipinju.top:8767/jsws.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" group-title="📡卫视",江苏卫视
 https://stream2.jlntv.cn/sytv/sd/live.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" group-title="📡卫视",江苏卫视
 http://39.150.102.131:19901/tsfile/live/0127_1.m3u8
-#EXTINF:-1 tvg-name="江苏卫视" group-title="📡卫视",江苏卫视
-http://58.56.162.102:4466/newlive/live/hls/19/live.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" group-title="📡卫视",江苏卫视
 http://60.187.246.195:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江苏卫视" group-title="📡卫视",江苏卫视
@@ -2927,8 +2747,6 @@ http://27.129.145.110:4433/hls/25/index.m3u8
 http://tv.zhangzp.top:4022/udp/234.1.3.46:5000
 #EXTINF:-1 tvg-name="江苏卫视4k" group-title="📡卫视",江苏卫视4k
 http://198.204.228.26/live/jsws4k.m3u8
-#EXTINF:-1 tvg-name="江苏卫视高清" group-title="📡卫视",江苏卫视高清
-http://tv.zhangzp.top:4022/udp/239.125.2.69:4120
 #EXTINF:-1 tvg-name="江西卫视" group-title="📡卫视",江西卫视
 http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="江西卫视" group-title="📡卫视",江西卫视
@@ -2944,10 +2762,6 @@ http://198.204.228.26/live/jxwshd.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="📡卫视",江西卫视
 http://204.12.221.218:8181/3m1080p/jxws.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="📡卫视",江西卫视
-http://mg.cttv.vip/783847495
-#EXTINF:-1 tvg-name="江西卫视" group-title="📡卫视",江西卫视
-http://113.98.11.46:3000/783847495
-#EXTINF:-1 tvg-name="江西卫视" group-title="📡卫视",江西卫视
 http://119.62.24.75:50085/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="江西卫视" group-title="📡卫视",江西卫视
 http://116.237.170.51:7788/783847495
@@ -2960,8 +2774,6 @@ http://119.39.9.8:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="江西卫视" group-title="📡卫视",江西卫视
 http://39.150.102.131:19901/tsfile/live/0138_1.m3u8
 #EXTINF:-1 tvg-name="江西卫视" group-title="📡卫视",江西卫视
-http://feiniu-nas.xipinju.top:8767/jxws.m3u8
-#EXTINF:-1 tvg-name="江西卫视" group-title="📡卫视",江西卫视
 http://60.187.246.195:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="江西卫视" group-title="📡卫视",江西卫视
 http://221.7.49.226:50085/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -2969,8 +2781,6 @@ http://221.7.49.226:50085/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 http://101.66.195.24:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="江西卫视" group-title="📡卫视",江西卫视
 http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="江西卫视高清" group-title="📡卫视",江西卫视高清
-http://tv.zhangzp.top:4022/udp/239.125.2.101:4129
 #EXTINF:-1 tvg-name="河北卫视" group-title="📡卫视",河北卫视
 http://107.150.60.122/live/hewshd.m3u8
 #EXTINF:-1 tvg-name="河北卫视" group-title="📡卫视",河北卫视
@@ -2986,13 +2796,7 @@ http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="河北卫视" group-title="📡卫视",河北卫视
 https://event.pull.hebtv.com/live/live101.m3u8
 #EXTINF:-1 tvg-name="河北卫视" group-title="📡卫视",河北卫视
-http://mg.cttv.vip/962042070
-#EXTINF:-1 tvg-name="河北卫视" group-title="📡卫视",河北卫视
 http://222.89.19.13:808/hls/42/index.m3u8
-#EXTINF:-1 tvg-name="河北卫视" group-title="📡卫视",河北卫视
-http://113.98.11.46:3000/962042070
-#EXTINF:-1 tvg-name="河北卫视" group-title="📡卫视",河北卫视
-http://feiniu-nas.xipinju.top:8767/hebws.m3u8
 #EXTINF:-1 tvg-name="河北卫视" group-title="📡卫视",河北卫视
 http://39.150.102.131:19901/tsfile/live/0117_1.m3u8
 #EXTINF:-1 tvg-name="河北卫视" group-title="📡卫视",河北卫视
@@ -3017,14 +2821,6 @@ http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
 http://221.7.175.154:8445/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="河南卫视" group-title="📡卫视",河南卫视
 http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-name="河南卫视" group-title="📡卫视",河南卫视
-http://116.237.170.51:7788/790187291
-#EXTINF:-1 tvg-name="河南卫视" group-title="📡卫视",河南卫视
-http://mg.cttv.vip/790187291
-#EXTINF:-1 tvg-name="河南卫视" group-title="📡卫视",河南卫视
-http://xch819.cn:7788/790187291
-#EXTINF:-1 tvg-name="河南卫视" group-title="📡卫视",河南卫视
-http://feiniu-nas.xipinju.top:8767/henanws.m3u8
 #EXTINF:-1 tvg-name="河南卫视" group-title="📡卫视",河南卫视
 http://39.150.102.131:19901/tsfile/live/0139_1.m3u8
 #EXTINF:-1 tvg-name="河南卫视" group-title="📡卫视",河南卫视
@@ -3076,8 +2872,6 @@ http://112.99.195.122:65000/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid
 #EXTINF:-1 tvg-name="浙江卫视" group-title="📡卫视",浙江卫视
 http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
 #EXTINF:-1 tvg-name="浙江卫视" group-title="📡卫视",浙江卫视
-http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8
-#EXTINF:-1 tvg-name="浙江卫视" group-title="📡卫视",浙江卫视
 http://60.187.246.195:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="浙江卫视4K" group-title="📡卫视",浙江卫视4K
 http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
@@ -3090,15 +2884,11 @@ http://60.220.167.102:9003/hls/18/index.m3u8
 #EXTINF:-1 tvg-name="浙江卫视4K" group-title="📡卫视",浙江卫视4K
 http://110.72.84.64:808/hls/1006/index.m3u8
 #EXTINF:-1 tvg-name="浙江卫视4K" group-title="📡卫视",浙江卫视4K
-https://bd-xwl.cztv.com/live/channel4k2160p.m3u8
-#EXTINF:-1 tvg-name="浙江卫视4K" group-title="📡卫视",浙江卫视4K
 http://115.57.90.137:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="浙江卫视4k" group-title="📡卫视",浙江卫视4k
 http://198.204.228.26/live/zjws4k.m3u8
 #EXTINF:-1 tvg-name="浙江卫视超清" group-title="📡卫视",浙江卫视超清
 http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
-#EXTINF:-1 tvg-name="浙江卫视高清" group-title="📡卫视",浙江卫视高清
-http://tv.zhangzp.top:4022/udp/239.125.2.68:4120
 #EXTINF:-1 tvg-name="海南卫视" group-title="📡卫视",海南卫视
 http://110.40.170.5:8890/diai/live_iptv.php?id=32&token=sfjfd78tfk
 #EXTINF:-1 tvg-name="海南卫视" group-title="📡卫视",海南卫视
@@ -3110,21 +2900,13 @@ http://222.89.19.13:808/hls/57/index.m3u8
 #EXTINF:-1 tvg-name="海南卫视" group-title="📡卫视",海南卫视
 http://116.237.170.51:7788/947472502
 #EXTINF:-1 tvg-name="海南卫视" group-title="📡卫视",海南卫视
-http://mg.cttv.vip/947472502
-#EXTINF:-1 tvg-name="海南卫视" group-title="📡卫视",海南卫视
 http://xch819.cn:7788/947472502
 #EXTINF:-1 tvg-name="海南卫视" group-title="📡卫视",海南卫视
-http://my1nas.dpdns.org:1234/947472502
-#EXTINF:-1 tvg-name="海南卫视" group-title="📡卫视",海南卫视
 http://61.138.99.166:10080/hls/99/index.m3u8
-#EXTINF:-1 tvg-name="海南卫视" group-title="📡卫视",海南卫视
-http://feiniu-nas.xipinju.top:8767/hainanws.m3u8
 #EXTINF:-1 tvg-name="海南卫视" group-title="📡卫视",海南卫视
 http://204.12.221.218:8181/3m1080p/lyws.m3u8
 #EXTINF:-1 tvg-name="海南卫视" group-title="📡卫视",海南卫视
 http://sagrad.org:8181/3m1080p/lyws.m3u8
-#EXTINF:-1 tvg-name="海南卫视" group-title="📡卫视",海南卫视
-http://tv.zhangzp.top:4022/udp/234.1.3.53:5000
 #EXTINF:-1 tvg-name="海峡卫视" group-title="📡卫视",海峡卫视
 http://xch819.cn:7788/849119120
 #EXTINF:-1 tvg-name="海峡卫视" group-title="📡卫视",海峡卫视
@@ -3158,6 +2940,8 @@ http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 #EXTINF:-1 tvg-name="深圳卫视" group-title="📡卫视",深圳卫视
 http://39.150.102.131:19901/tsfile/live/0126_1.m3u8
 #EXTINF:-1 tvg-name="深圳卫视" group-title="📡卫视",深圳卫视
+http://58.56.162.102:4466/newlive/live/hls/24/live.m3u8
+#EXTINF:-1 tvg-name="深圳卫视" group-title="📡卫视",深圳卫视
 http://124.228.160.3:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="深圳卫视" group-title="📡卫视",深圳卫视
 http://hmfs.f3322.net:3388/hls/25/index.m3u8
@@ -3165,8 +2949,6 @@ http://hmfs.f3322.net:3388/hls/25/index.m3u8
 http://218.13.139.26:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="深圳卫视" group-title="📡卫视",深圳卫视
 http://221.226.51.220:50081/newlive/live/hls/37/live.m3u8
-#EXTINF:-1 tvg-name="深圳卫视" group-title="📡卫视",深圳卫视
-http://tv.zhangzp.top:4022/udp/234.1.3.54:5000
 #EXTINF:-1 tvg-name="深圳卫视4K" group-title="📡卫视",深圳卫视4K
 http://115.57.90.137:85/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="深圳卫视4k" group-title="📡卫视",深圳卫视4k
@@ -3192,8 +2974,6 @@ http://110.72.84.64:808/hls/1010/index.m3u8
 #EXTINF:-1 tvg-name="湖北卫视" group-title="📡卫视",湖北卫视
 http://110.72.84.44:808/hls/1010/index.m3u8
 #EXTINF:-1 tvg-name="湖北卫视" group-title="📡卫视",湖北卫视
-http://mg.cttv.vip/947472496
-#EXTINF:-1 tvg-name="湖北卫视" group-title="📡卫视",湖北卫视
 http://112.123.243.37:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="湖北卫视" group-title="📡卫视",湖北卫视
 http://113.98.11.46:3000/947472496
@@ -3201,10 +2981,6 @@ http://113.98.11.46:3000/947472496
 http://27.129.145.110:4433/hls/39/index.m3u8
 #EXTINF:-1 tvg-name="湖北卫视" group-title="📡卫视",湖北卫视
 http://221.7.49.226:50085/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="湖北卫视" group-title="📡卫视",湖北卫视
-http://116.237.170.51:7788/947472496
-#EXTINF:-1 tvg-name="湖北卫视" group-title="📡卫视",湖北卫视
-http://xch819.cn:7788/947472496
 #EXTINF:-1 tvg-name="湖北卫视" group-title="📡卫视",湖北卫视
 http://60.187.246.195:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖北卫视" group-title="📡卫视",湖北卫视
@@ -3252,15 +3028,11 @@ http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8
 #EXTINF:-1 tvg-name="湖南卫视" group-title="📡卫视",湖南卫视
 http://183.94.146.79:9901/tsfile/live/0128_2.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖南卫视" group-title="📡卫视",湖南卫视
-http://tv.zhangzp.top:4022/udp/234.1.3.44:5000
-#EXTINF:-1 tvg-name="湖南卫视" group-title="📡卫视",湖南卫视
 http://58.54.146.106:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖南卫视4K" group-title="📡卫视",湖南卫视4K
 http://173.208.234.146/live/hnws.m3u8
 #EXTINF:-1 tvg-name="湖南卫视4K" group-title="📡卫视",湖南卫视4K
 http://60.220.167.102:9003/hls/17/index.m3u8
-#EXTINF:-1 tvg-name="湖南卫视高清" group-title="📡卫视",湖南卫视高清
-http://tv.zhangzp.top:4022/udp/239.125.2.67:4120
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="📡卫视",甘肃卫视
 http://192.151.150.154/live/gswshd.m3u8
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="📡卫视",甘肃卫视
@@ -3277,8 +3049,6 @@ http://sagrad.org:8181/3m1080p/gsws.m3u8
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gswshd
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="📡卫视",甘肃卫视
 http://39.150.102.131:19901/tsfile/live/0141_1.m3u8
-#EXTINF:-1 tvg-name="甘肃卫视" group-title="📡卫视",甘肃卫视
-http://tv.zhangzp.top:4022/udp/234.1.3.39:5000
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="📡卫视",甘肃卫视
 http://120.238.84.45:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="西藏卫视" group-title="📡卫视",西藏卫视
@@ -3322,8 +3092,6 @@ http://101.66.198.117:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=
 #EXTINF:-1 tvg-name="贵州卫视" group-title="📡卫视",贵州卫视
 http://39.150.102.131:19901/tsfile/live/0120_1.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" group-title="📡卫视",贵州卫视
-http://221.226.51.220:50081/newlive/live/hls/39/live.m3u8
-#EXTINF:-1 tvg-name="贵州卫视" group-title="📡卫视",贵州卫视
 http://59.39.89.130:60901/tsfile/live/0125_15.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="📡卫视",辽宁卫视
 http://107.150.60.122/live/lnwshd.m3u8
@@ -3342,25 +3110,17 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="📡卫视",辽宁卫视
 http://183.94.146.79:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="📡卫视",辽宁卫视
-http://mg.cttv.vip/630291707
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="📡卫视",辽宁卫视
 http://221.7.175.154:8445/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="📡卫视",辽宁卫视
 http://113.98.11.46:3000/630291707
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="📡卫视",辽宁卫视
 http://60.220.167.102:9003/hls/34/index.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="📡卫视",辽宁卫视
-http://xch819.cn:7788/630291707
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="📡卫视",辽宁卫视
-http://116.237.170.51:7788/630291707
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="📡卫视",辽宁卫视
 http://39.150.102.131:19901/tsfile/live/0121_1.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="📡卫视",辽宁卫视
 http://119.39.9.8:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="📡卫视",辽宁卫视
 http://59.39.89.130:60901/tsfile/live/0125_13.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="辽宁卫视" group-title="📡卫视",辽宁卫视
-http://feiniu-nas.xipinju.top:8767/lnws.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="📡卫视",辽宁卫视
 http://27.129.145.110:4433/hls/30/index.m3u8
 #EXTINF:-1 tvg-name="辽宁卫视高清" group-title="📡卫视",辽宁卫视高清
@@ -3384,21 +3144,15 @@ http://221.7.175.154:8445/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="重庆卫视" group-title="📡卫视",重庆卫视
 http://39.150.102.131:19901/tsfile/live/0142_1.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="📡卫视",重庆卫视
-http://116.237.170.51:7788/738910914
-#EXTINF:-1 tvg-name="重庆卫视" group-title="📡卫视",重庆卫视
-http://xch819.cn:7788/738910914
-#EXTINF:-1 tvg-name="重庆卫视" group-title="📡卫视",重庆卫视
-http://mg.cttv.vip/738910914
-#EXTINF:-1 tvg-name="重庆卫视" group-title="📡卫视",重庆卫视
 http://119.39.9.8:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-name="重庆卫视" group-title="📡卫视",重庆卫视
+http://feiniu-nas.xipinju.top:8767/cqws.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="📡卫视",重庆卫视
 http://38.75.136.137:98/gslb/dsdqpub/cqwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="重庆卫视" group-title="📡卫视",重庆卫视
 http://sagrad.org:8181/3m1080p/cqws.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="📡卫视",重庆卫视
 http://204.12.221.218:8181/3m1080p/cqws.m3u8
-#EXTINF:-1 tvg-name="重庆卫视" group-title="📡卫视",重庆卫视
-http://60.187.246.195:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="重庆卫视高清" group-title="📡卫视",重庆卫视高清
 http://tv.zhangzp.top:4022/udp/239.125.2.102:4130
 #EXTINF:-1 tvg-name="陕西卫视" group-title="📡卫视",陕西卫视
@@ -3412,17 +3166,9 @@ http://110.40.170.5:8890/diai/live_iptv.php?id=37&token=sfjfd78tfk
 #EXTINF:-1 tvg-name="陕西卫视" group-title="📡卫视",陕西卫视
 http://218.13.139.26:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="陕西卫视" group-title="📡卫视",陕西卫视
-http://my1nas.dpdns.org:1234/738910838
-#EXTINF:-1 tvg-name="陕西卫视" group-title="📡卫视",陕西卫视
-http://mg.cttv.vip/738910838
-#EXTINF:-1 tvg-name="陕西卫视" group-title="📡卫视",陕西卫视
 http://113.98.11.46:3000/738910838
 #EXTINF:-1 tvg-name="陕西卫视" group-title="📡卫视",陕西卫视
 http://110.72.84.47:808/hls/17/index.m3u8
-#EXTINF:-1 tvg-name="陕西卫视" group-title="📡卫视",陕西卫视
-http://xch819.cn:7788/738910838
-#EXTINF:-1 tvg-name="陕西卫视" group-title="📡卫视",陕西卫视
-http://116.237.170.51:7788/738910838
 #EXTINF:-1 tvg-name="陕西卫视" group-title="📡卫视",陕西卫视
 http://60.223.94.153:9003/hls/21/index.m3u8
 #EXTINF:-1 tvg-name="陕西卫视" group-title="📡卫视",陕西卫视
@@ -3454,19 +3200,11 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws
 #EXTINF:-1 tvg-name="青海卫视" group-title="📡卫视",青海卫视
 http://107.150.60.122/live/qhws.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="📡卫视",青海卫视
-http://mg.cttv.vip/947472506
-#EXTINF:-1 tvg-name="青海卫视" group-title="📡卫视",青海卫视
 http://38.75.136.137:98/gslb/dsdqpub/qhws.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="青海卫视" group-title="📡卫视",青海卫视
 http://198.204.228.26/live/qhws.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="📡卫视",青海卫视
-http://58.56.162.102:4466/newlive/live/hls/42/live.m3u8
-#EXTINF:-1 tvg-name="青海卫视" group-title="📡卫视",青海卫视
-http://xch819.cn:7788/947472506
-#EXTINF:-1 tvg-name="青海卫视" group-title="📡卫视",青海卫视
 http://39.150.102.131:19901/tsfile/live/0140_1.m3u8
-#EXTINF:-1 tvg-name="青海卫视" group-title="📡卫视",青海卫视
-http://116.237.170.51:7788/947472506
 #EXTINF:-1 tvg-name="青海卫视" group-title="📡卫视",青海卫视
 http://feiniu-nas.xipinju.top:8767/qhws.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="📡卫视",青海卫视
@@ -3492,13 +3230,11 @@ http://183.94.146.79:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="📡卫视",黑龙江卫视
 http://113.98.11.46:3000/738906901
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="📡卫视",黑龙江卫视
-http://mg.cttv.vip/738906901
-#EXTINF:-1 tvg-name="黑龙江卫视" group-title="📡卫视",黑龙江卫视
 http://119.62.24.75:50085/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="📡卫视",黑龙江卫视
 http://60.220.167.102:9003/hls/40/index.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="📡卫视",黑龙江卫视
-http://xch819.cn:7788/738906901
+http://feiniu-nas.xipinju.top:8767/hljws.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="📡卫视",黑龙江卫视
 http://39.150.102.131:19901/tsfile/live/0143_1.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="📡卫视",黑龙江卫视
@@ -3585,12 +3321,8 @@ http://113.195.172.192:1808/hls/149/index.m3u8
 http://112.92.129.96:9898/hls/119/index.m3u8
 #EXTINF:-1 tvg-name="动作电影咪咕" group-title="🎬其它",动作电影咪咕
 http://113.195.172.192:1808/hls/15/index.m3u8
-#EXTINF:-1 tvg-name="新片映厅咪咕" group-title="🎬其它",新片映厅咪咕
-http://my1nas.dpdns.org:1234/619495952
-#EXTINF:-1 tvg-name="新片映厅咪咕" group-title="🎬其它",新片映厅咪咕
-http://mg.cttv.vip/619495952
-#EXTINF:-1 tvg-name="新片映厅咪咕" group-title="🎬其它",新片映厅咪咕
-http://xch819.cn:7788/619495952
+#EXTINF:-1 tvg-name="NewTV (1080p)" group-title="🎬其它",NewTV (1080p)
+https://1409502578.rsc.cdn77.org/live/stream-1/chunklist.m3u8
 #EXTINF:-1 tvg-name="Best of Paradise Hotel: Finalveckan" group-title="🎬其它",Best of Paradise Hotel: Finalveckan
 https://jmp2.uk/plu-65e97d41f7f0af0008da2543.m3u8
 #EXTINF:-1 tvg-name="Best of Paradise Hotel: Kyssar & karlek" group-title="🎬其它",Best of Paradise Hotel: Kyssar & karlek
@@ -3659,8 +3391,6 @@ http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8?zzhed
 https://live.metshop.top/huya/11352897
 #EXTINF:-1 tvg-name="电影_不挤影院" group-title="🎬其它",电影_不挤影院
 https://lbds.us.ci/11352897
-#EXTINF:-1 tvg-name="电影_不挤影院" group-title="🎬其它",电影_不挤影院
-https://mursor.ottiptv.cc/huya/11352897?cdn=txcdn
 #EXTINF:-1 tvg-name="电影_喜乐影院" group-title="🎬其它",电影_喜乐影院
 https://mursor.ottiptv.cc/huya/21059580
 #EXTINF:-1 tvg-name="电影_喜乐影院" group-title="🎬其它",电影_喜乐影院
@@ -3671,10 +3401,12 @@ https://lbds.us.ci/21059580
 https://mursor.ottiptv.cc/huya/11352894?cdn=txcdn
 #EXTINF:-1 tvg-name="电影_欢笑影院" group-title="🎬其它",电影_欢笑影院
 http://cfss.cc/cdn/huya/11352894.flv
-#EXTINF:-1 tvg-name="电影_欢笑影院" group-title="🎬其它",电影_欢笑影院
-http://footyun.top:35455/huya/11352894
 #EXTINF:-1 tvg-name="短剧电影院" group-title="🎬其它",短剧电影院
 https://mursor.ottiptv.cc/huya/31002899
+#EXTINF:-1 tvg-name="米尼影院" group-title="🎬其它",米尼影院
+https://live.ottiptv.cc/douyu/7642724
+#EXTINF:-1 tvg-name="米尼影院" group-title="🎬其它",米尼影院
+https://mursor.ottiptv.cc/douyu/7642724
 #EXTINF:-1 tvg-name="虎牙影院" group-title="🎬其它",虎牙影院
 https://mursor.ottiptv.cc/huya/11601968
 #EXTINF:-1 tvg-name="1930年代经典电影" group-title="🎬其它",1930年代经典电影
@@ -3691,22 +3423,6 @@ https://mursor.ottiptv.cc/douyu/9444320
 https://mursor.ottiptv.cc/yy/1354932420
 #EXTINF:-1 tvg-name="一代经典电影，我很快乐" group-title="🎬其它",一代经典电影，我很快乐
 https://live.ottiptv.cc/yy/1354932420
-#EXTINF:-1 tvg-name="三七电影V" group-title="🎬其它",三七电影V
-https://mursor.ottiptv.cc/douyu/9457792
-#EXTINF:-1 tvg-name="三七电影V" group-title="🎬其它",三七电影V
-https://live.ottiptv.cc/douyu/9457792
-#EXTINF:-1 tvg-name="丽姐说电影" group-title="🎬其它",丽姐说电影
-https://mursor.ottiptv.cc/douyu/9437283
-#EXTINF:-1 tvg-name="丽姐说电影" group-title="🎬其它",丽姐说电影
-https://live.ottiptv.cc/douyu/9437283
-#EXTINF:-1 tvg-name="九叔说电影v" group-title="🎬其它",九叔说电影v
-https://live.ottiptv.cc/douyu/9348282
-#EXTINF:-1 tvg-name="九叔说电影v" group-title="🎬其它",九叔说电影v
-https://mursor.ottiptv.cc/douyu/9348282
-#EXTINF:-1 tvg-name="五分钟电影汇" group-title="🎬其它",五分钟电影汇
-https://live.ottiptv.cc/douyu/8443438
-#EXTINF:-1 tvg-name="五分钟电影汇" group-title="🎬其它",五分钟电影汇
-https://mursor.ottiptv.cc/douyu/8443438
 #EXTINF:-1 tvg-name="亮哥讲电影" group-title="🎬其它",亮哥讲电影
 https://mursor.ottiptv.cc/huya/16144175
 #EXTINF:-1 tvg-name="亮哥讲电影2" group-title="🎬其它",亮哥讲电影2
@@ -3717,10 +3433,6 @@ https://mursor.ottiptv.cc/huya/21059622
 https://live.ottiptv.cc/douyu/9368091
 #EXTINF:-1 tvg-name="伦帝电影说" group-title="🎬其它",伦帝电影说
 https://mursor.ottiptv.cc/douyu/9368091
-#EXTINF:-1 tvg-name="伯乐说电影V" group-title="🎬其它",伯乐说电影V
-https://mursor.ottiptv.cc/douyu/9386057
-#EXTINF:-1 tvg-name="伯乐说电影V" group-title="🎬其它",伯乐说电影V
-https://live.ottiptv.cc/douyu/9386057
 #EXTINF:-1 tvg-name="冒险电影放映厅" group-title="🎬其它",冒险电影放映厅
 https://mursor.ottiptv.cc/huya/21059566
 #EXTINF:-1 tvg-name="凤凰电影" group-title="🎬其它",凤凰电影
@@ -3729,10 +3441,16 @@ http://221.7.175.154:8445/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=3ea54960d444c595&t=53584109018891260&line=0&token=xxx
 #EXTINF:-1 tvg-name="凤凰电影" group-title="🎬其它",凤凰电影
 http://zby.lskk.top/cdnlive.php?mode=play&id=3ea54960d444c5950872b58000eeef4b&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
+#EXTINF:-1 tvg-name="刘哔电影" group-title="🎬其它",刘哔电影
+https://live.ottiptv.cc/douyu/2632223
+#EXTINF:-1 tvg-name="刘哔电影" group-title="🎬其它",刘哔电影
+https://mursor.ottiptv.cc/douyu/2632223
 #EXTINF:-1 tvg-name="刘德华电影" group-title="🎬其它",刘德华电影
 https://live.metshop.top/huya/11342424
 #EXTINF:-1 tvg-name="刘德华电影" group-title="🎬其它",刘德华电影
 http://footyun.top:35455/huya/11342424
+#EXTINF:-1 tvg-name="刘老师说电影" group-title="🎬其它",刘老师说电影
+https://mursor.ottiptv.cc/douyu/8317926
 #EXTINF:-1 tvg-name="功夫电影" group-title="🎬其它",功夫电影
 http://footyun.top:35455/huya/11352941
 #EXTINF:-1 tvg-name="功夫电影" group-title="🎬其它",功夫电影
@@ -3827,30 +3545,14 @@ https://mursor.ottiptv.cc/douyu/9440966
 https://mursor.ottiptv.cc/douyu/2104744
 #EXTINF:-1 tvg-name="宇哥讲电影" group-title="🎬其它",宇哥讲电影
 https://live.ottiptv.cc/douyu/2104744
-#EXTINF:-1 tvg-name="安小闫说电影x" group-title="🎬其它",安小闫说电影x
-https://mursor.ottiptv.cc/douyu/1842621
-#EXTINF:-1 tvg-name="安小闫说电影x" group-title="🎬其它",安小闫说电影x
-https://live.ottiptv.cc/douyu/1842621
 #EXTINF:-1 tvg-name="小丑讲电影" group-title="🎬其它",小丑讲电影
 https://mursor.ottiptv.cc/huya/16857432
-#EXTINF:-1 tvg-name="小儛电影嘚啵嘚" group-title="🎬其它",小儛电影嘚啵嘚
-https://mursor.ottiptv.cc/douyu/8362978
-#EXTINF:-1 tvg-name="小儛电影嘚啵嘚" group-title="🎬其它",小儛电影嘚啵嘚
-https://live.ottiptv.cc/douyu/8362978
 #EXTINF:-1 tvg-name="小岛讲电影" group-title="🎬其它",小岛讲电影
 https://live.ottiptv.cc/douyu/9390955
 #EXTINF:-1 tvg-name="小岛讲电影" group-title="🎬其它",小岛讲电影
 https://mursor.ottiptv.cc/douyu/9390955
 #EXTINF:-1 tvg-name="小川侃电影" group-title="🎬其它",小川侃电影
 https://mursor.ottiptv.cc/huya/15870999
-#EXTINF:-1 tvg-name="小浅说电影" group-title="🎬其它",小浅说电影
-https://live.ottiptv.cc/douyu/9665834
-#EXTINF:-1 tvg-name="小浅说电影" group-title="🎬其它",小浅说电影
-https://mursor.ottiptv.cc/douyu/9665834
-#EXTINF:-1 tvg-name="小涛讲电影V" group-title="🎬其它",小涛讲电影V
-https://mursor.ottiptv.cc/douyu/8415464
-#EXTINF:-1 tvg-name="小涛讲电影V" group-title="🎬其它",小涛讲电影V
-https://live.ottiptv.cc/douyu/8415464
 #EXTINF:-1 tvg-name="小超讲电影" group-title="🎬其它",小超讲电影
 https://mursor.ottiptv.cc/douyu/3432645
 #EXTINF:-1 tvg-name="小超讲电影" group-title="🎬其它",小超讲电影
@@ -3871,8 +3573,6 @@ https://mursor.ottiptv.cc/yy/1354926612
 https://mursor.ottiptv.cc/douyu/8325511
 #EXTINF:-1 tvg-name="崽崽撩电影" group-title="🎬其它",崽崽撩电影
 https://live.ottiptv.cc/douyu/8325511
-#EXTINF:-1 tvg-name="幕撩电影" group-title="🎬其它",幕撩电影
-https://live.ottiptv.cc/douyu/9486015
 #EXTINF:-1 tvg-name="强森电影" group-title="🎬其它",强森电影
 https://live.metshop.top/huya/21059581
 #EXTINF:-1 tvg-name="强森电影" group-title="🎬其它",强森电影
@@ -3911,16 +3611,10 @@ https://mursor.ottiptv.cc/huya/21059618
 https://mursor.ottiptv.cc/huya/16028551
 #EXTINF:-1 tvg-name="扁豆看电影2" group-title="🎬其它",扁豆看电影2
 https://mursor.ottiptv.cc/huya/21059623
-#EXTINF:-1 tvg-name="撩电影8" group-title="🎬其它",撩电影8
-https://mursor.ottiptv.cc/douyu/9351043
-#EXTINF:-1 tvg-name="撩电影8" group-title="🎬其它",撩电影8
-https://live.ottiptv.cc/douyu/9351043
-#EXTINF:-1 tvg-name="无际电影" group-title="🎬其它",无际电影
-https://mursor.ottiptv.cc/douyu/9720498
-#EXTINF:-1 tvg-name="无际电影" group-title="🎬其它",无际电影
-https://live.ottiptv.cc/douyu/9720498
-#EXTINF:-1 tvg-name="晓晓说电影" group-title="🎬其它",晓晓说电影
-https://mursor.ottiptv.cc/douyu/9430717
+#EXTINF:-1 tvg-name="指缝里看电影" group-title="🎬其它",指缝里看电影
+https://mursor.ottiptv.cc/douyu/9647834
+#EXTINF:-1 tvg-name="指缝里看电影" group-title="🎬其它",指缝里看电影
+https://live.ottiptv.cc/douyu/9647834
 #EXTINF:-1 tvg-name="末日电影合集" group-title="🎬其它",末日电影合集
 https://live.metshop.top/yy/1354889019
 #EXTINF:-1 tvg-name="末日系列-外国电影合集" group-title="🎬其它",末日系列-外国电影合集
@@ -3946,25 +3640,29 @@ https://live.metshop.top/huya/11342427
 #EXTINF:-1 tvg-name="武侠电影放映厅" group-title="🎬其它",武侠电影放映厅
 https://mursor.ottiptv.cc/huya/29982611
 #EXTINF:-1 tvg-name="沈腾电影" group-title="🎬其它",沈腾电影
+http://footyun.top:35455/huya/11601968
+#EXTINF:-1 tvg-name="沈腾电影" group-title="🎬其它",沈腾电影
 https://live.metshop.top/huya/11601968
-#EXTINF:-1 tvg-name="浅浅爱电影" group-title="🎬其它",浅浅爱电影
-https://mursor.ottiptv.cc/huya/31274232
+#EXTINF:-1 tvg-name="洛克电影" group-title="🎬其它",洛克电影
+https://live.ottiptv.cc/douyu/9414884
+#EXTINF:-1 tvg-name="洛克电影" group-title="🎬其它",洛克电影
+https://mursor.ottiptv.cc/douyu/9414884
+#EXTINF:-1 tvg-name="海湾电影" group-title="🎬其它",海湾电影
+https://mursor.ottiptv.cc/huya/31371694
 #EXTINF:-1 tvg-name="涵哥评电影" group-title="🎬其它",涵哥评电影
 https://mursor.ottiptv.cc/huya/16865726
 #EXTINF:-1 tvg-name="淘电影" group-title="🎬其它",淘电影
 http://36.110.54.118:866/hls/21/index.m3u8
 #EXTINF:-1 tvg-name="淘电影" group-title="🎬其它",淘电影
 http://qqdwtypm.f3322.org:64022/rtp/239.3.1.250:8001
+#EXTINF:-1 tvg-name="淘电影1080p" group-title="🎬其它",淘电影1080p
+http://ydl.yueyaoxian.top:8686/rtp/239.3.1.250:8001
 #EXTINF:-1 tvg-name="湖南电影" group-title="🎬其它",湖南电影
 https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNDYMPP360.m3u8
 #EXTINF:-1 tvg-name="湖南电影" group-title="🎬其它",湖南电影
 http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="湖南电影" group-title="🎬其它",湖南电影
 http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv
-#EXTINF:-1 tvg-name="火龙果讲电影本人" group-title="🎬其它",火龙果讲电影本人
-https://live.ottiptv.cc/douyu/2039501
-#EXTINF:-1 tvg-name="火龙果讲电影本人" group-title="🎬其它",火龙果讲电影本人
-https://mursor.ottiptv.cc/douyu/2039501
 #EXTINF:-1 tvg-name="烧脑悬疑电影" group-title="🎬其它",烧脑悬疑电影
 https://mursor.ottiptv.cc/yy/1382735571
 #EXTINF:-1 tvg-name="熊妹撩电影" group-title="🎬其它",熊妹撩电影
@@ -3983,10 +3681,6 @@ https://live.metshop.top/huya/30080229
 https://mursor.ottiptv.cc/douyu/9356637
 #EXTINF:-1 tvg-name="狗毛电影" group-title="🎬其它",狗毛电影
 https://live.ottiptv.cc/douyu/9356637
-#EXTINF:-1 tvg-name="独立鱼电影" group-title="🎬其它",独立鱼电影
-https://mursor.ottiptv.cc/douyu/2413555
-#EXTINF:-1 tvg-name="独立鱼电影" group-title="🎬其它",独立鱼电影
-https://live.ottiptv.cc/douyu/2413555
 #EXTINF:-1 tvg-name="猫叔说电影" group-title="🎬其它",猫叔说电影
 https://live.ottiptv.cc/douyu/9820039
 #EXTINF:-1 tvg-name="猫叔说电影" group-title="🎬其它",猫叔说电影
@@ -4001,10 +3695,6 @@ http://cfss.cc/cdn/huya/11602058.flv
 https://mursor.ottiptv.cc/yy/1354936234
 #EXTINF:-1 tvg-name="珍珠港-电影" group-title="🎬其它",珍珠港-电影
 https://live.ottiptv.cc/yy/1354936234
-#EXTINF:-1 tvg-name="珞珞说电影" group-title="🎬其它",珞珞说电影
-https://mursor.ottiptv.cc/douyu/3718888
-#EXTINF:-1 tvg-name="珞珞说电影" group-title="🎬其它",珞珞说电影
-https://live.ottiptv.cc/douyu/3718888
 #EXTINF:-1 tvg-name="甄子丹电影" group-title="🎬其它",甄子丹电影
 https://live.metshop.top/huya/11352935
 #EXTINF:-1 tvg-name="生命电影" group-title="🎬其它",生命电影
@@ -4063,8 +3753,6 @@ https://live.metshop.top/huya/11602044
 https://mursor.ottiptv.cc/huya/11352973?cdn=txcdn
 #EXTINF:-1 tvg-name="电影_国产悬疑" group-title="🎬其它",电影_国产悬疑
 https://mursor.ottiptv.cc/huya/11342395
-#EXTINF:-1 tvg-name="电影_国产悬疑" group-title="🎬其它",电影_国产悬疑
-http://footyun.top:35455/huya/11342395
 #EXTINF:-1 tvg-name="电影_嫣然影厅" group-title="🎬其它",电影_嫣然影厅
 https://mursor.ottiptv.cc/huya/11601977?cdn=txcdn
 #EXTINF:-1 tvg-name="电影_宇宙" group-title="🎬其它",电影_宇宙
@@ -4337,6 +4025,8 @@ https://mursor.ottiptv.cc/yy/1354932426
 https://live.ottiptv.cc/yy/1354932426
 #EXTINF:-1 tvg-name="看电影了没V" group-title="🎬其它",看电影了没V
 https://live.ottiptv.cc/douyu/9562616
+#EXTINF:-1 tvg-name="看电影了没V" group-title="🎬其它",看电影了没V
+https://mursor.ottiptv.cc/douyu/9562616
 #EXTINF:-1 tvg-name="碟中谍系列电影" group-title="🎬其它",碟中谍系列电影
 https://live.ottiptv.cc/yy/1382736836
 #EXTINF:-1 tvg-name="碟中谍系列电影" group-title="🎬其它",碟中谍系列电影
@@ -4358,8 +4048,6 @@ https://live.ottiptv.cc/yy/1382736809
 #EXTINF:-1 tvg-name="精彩动作电影享不停" group-title="🎬其它",精彩动作电影享不停
 https://mursor.ottiptv.cc/yy/1382736809
 #EXTINF:-1 tvg-name="经典香港电影" group-title="🎬其它",经典香港电影
-http://mg.cttv.vip/625703337
-#EXTINF:-1 tvg-name="经典香港电影" group-title="🎬其它",经典香港电影
 http://xch819.cn:7788/625703337
 #EXTINF:-1 tvg-name="维立方电影" group-title="🎬其它",维立方电影
 https://mursor.ottiptv.cc/douyu/8706393
@@ -4367,18 +4055,8 @@ https://mursor.ottiptv.cc/douyu/8706393
 https://live.ottiptv.cc/douyu/8706393
 #EXTINF:-1 tvg-name="罪犯电影" group-title="🎬其它",罪犯电影
 https://live.metshop.top/huya/11352962
-#EXTINF:-1 tvg-name="胶片看电影" group-title="🎬其它",胶片看电影
-https://live.ottiptv.cc/douyu/3715426
-#EXTINF:-1 tvg-name="胶片看电影" group-title="🎬其它",胶片看电影
-https://mursor.ottiptv.cc/douyu/3715426
-#EXTINF:-1 tvg-name="腹黑电影" group-title="🎬其它",腹黑电影
-https://live.ottiptv.cc/douyu/8867878
-#EXTINF:-1 tvg-name="腹黑电影" group-title="🎬其它",腹黑电影
-https://mursor.ottiptv.cc/douyu/8867878
 #EXTINF:-1 tvg-name="苏州电影娱乐信息" group-title="🎬其它",苏州电影娱乐信息
 https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
-#EXTINF:-1 tvg-name="莱纳电影" group-title="🎬其它",莱纳电影
-https://live.ottiptv.cc/douyu/9356937
 #EXTINF:-1 tvg-name="莱纳电影" group-title="🎬其它",莱纳电影
 https://mursor.ottiptv.cc/douyu/9356937
 #EXTINF:-1 tvg-name="菠萝说电影" group-title="🎬其它",菠萝说电影
@@ -4387,10 +4065,6 @@ https://live.ottiptv.cc/douyu/3714736
 https://mursor.ottiptv.cc/douyu/3714736
 #EXTINF:-1 tvg-name="蒲公英电影" group-title="🎬其它",蒲公英电影
 https://mursor.ottiptv.cc/huya/28806637
-#EXTINF:-1 tvg-name="西施撩电影" group-title="🎬其它",西施撩电影
-https://live.ottiptv.cc/douyu/7532080
-#EXTINF:-1 tvg-name="西施撩电影" group-title="🎬其它",西施撩电影
-https://mursor.ottiptv.cc/douyu/7532080
 #EXTINF:-1 tvg-name="解说-悬疑电影" group-title="🎬其它",解说-悬疑电影
 https://mursor.ottiptv.cc/douyu/9601429
 #EXTINF:-1 tvg-name="解说_亮哥讲电影" group-title="🎬其它",解说_亮哥讲电影
@@ -4413,8 +4087,6 @@ https://lbds.us.ci/13303478
 https://mursor.ottiptv.cc/huya/13303478?cdn=txcdn
 #EXTINF:-1 tvg-name="说说电影故事" group-title="🎬其它",说说电影故事
 https://mursor.ottiptv.cc/douyu/9444627
-#EXTINF:-1 tvg-name="谁语说电影" group-title="🎬其它",谁语说电影
-https://live.ottiptv.cc/douyu/8705754
 #EXTINF:-1 tvg-name="谍战电影" group-title="🎬其它",谍战电影
 https://live.metshop.top/huya/21059585
 #EXTINF:-1 tvg-name="贰哥电影" group-title="🎬其它",贰哥电影
@@ -4436,8 +4108,6 @@ https://live.ottiptv.cc/douyu/9371407
 #EXTINF:-1 tvg-name="辰哥说电影" group-title="🎬其它",辰哥说电影
 https://mursor.ottiptv.cc/douyu/9371407
 #EXTINF:-1 tvg-name="逐梦电影" group-title="🎬其它",逐梦电影
-https://live.ottiptv.cc/douyu/4058285
-#EXTINF:-1 tvg-name="逐梦电影" group-title="🎬其它",逐梦电影
 https://mursor.ottiptv.cc/douyu/4058285
 #EXTINF:-1 tvg-name="邵氏电影" group-title="🎬其它",邵氏电影
 http://38.75.136.137:98/gslb/dsdqpub/lbssdy.m3u8?auth=testpub
@@ -4447,10 +4117,6 @@ https://mursor.ottiptv.cc/huya/24396474
 https://live.ottiptv.cc/douyu/9368265
 #EXTINF:-1 tvg-name="钱小元说电影" group-title="🎬其它",钱小元说电影
 https://mursor.ottiptv.cc/douyu/9368265
-#EXTINF:-1 tvg-name="阿苏电影" group-title="🎬其它",阿苏电影
-https://mursor.ottiptv.cc/douyu/9037784
-#EXTINF:-1 tvg-name="阿苏电影" group-title="🎬其它",阿苏电影
-https://live.ottiptv.cc/douyu/9037784
 #EXTINF:-1 tvg-name="青年电影馆" group-title="🎬其它",青年电影馆
 https://mursor.ottiptv.cc/huya/21388479
 #EXTINF:-1 tvg-name="韩国电影1 # Tier:A Score:9" group-title="🎬其它",韩国电影1 # Tier:A Score:9
@@ -4463,18 +4129,8 @@ https://mursor.ottiptv.cc/huya/16615910
 https://live.ottiptv.cc/douyu/9544628
 #EXTINF:-1 tvg-name="鲨说电影" group-title="🎬其它",鲨说电影
 https://mursor.ottiptv.cc/douyu/9544628
-#EXTINF:-1 tvg-name="鸡哥聊电影" group-title="🎬其它",鸡哥聊电影
-https://mursor.ottiptv.cc/douyu/5067952
-#EXTINF:-1 tvg-name="鸡哥聊电影" group-title="🎬其它",鸡哥聊电影
-https://live.ottiptv.cc/douyu/5067952
-#EXTINF:-1 tvg-name="鹏友说电影" group-title="🎬其它",鹏友说电影
-https://mursor.ottiptv.cc/douyu/9445244
-#EXTINF:-1 tvg-name="鹏友说电影" group-title="🎬其它",鹏友说电影
-https://live.ottiptv.cc/douyu/9445244
 #EXTINF:-1 tvg-name="黄渤电影" group-title="🎬其它",黄渤电影
 https://live.metshop.top/huya/11352876
-#EXTINF:-1 tvg-name="龙哥盘电影" group-title="🎬其它",龙哥盘电影
-https://live.ottiptv.cc/douyu/9736161
 #EXTINF:-1 tvg-name="龙哥盘电影" group-title="🎬其它",龙哥盘电影
 https://mursor.ottiptv.cc/douyu/9736161
 #EXTINF:-1 tvg-name="孙红雷经典电视剧-二炮手" group-title="🎬其它",孙红雷经典电视剧-二炮手
@@ -4507,8 +4163,6 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjds
 https://live.ottiptv.cc/yy/1354930904
 #EXTINF:-1 tvg-name="黄大妮-电视剧" group-title="🎬其它",黄大妮-电视剧
 https://mursor.ottiptv.cc/yy/1354930904
-#EXTINF:-1 tvg-name="九思剧场" group-title="🎬其它",九思剧场
-https://mursor.ottiptv.cc/huya/30569910
 #EXTINF:-1 tvg-name="名侦探柯南剧场版" group-title="🎬其它",名侦探柯南剧场版
 http://footyun.top:35455/huya/30080236
 #EXTINF:-1 tvg-name="国外黑色喜剧：冷幽默小剧场" group-title="🎬其它",国外黑色喜剧：冷幽默小剧场
@@ -4535,8 +4189,6 @@ http://1.192.243.163:8188/rtp/239.16.20.38:10380
 http://204315.xyz:20204/rtp/233.18.204.48:5140
 #EXTINF:-1 tvg-name="雪儿剧场" group-title="🎬其它",雪儿剧场
 https://mursor.ottiptv.cc/yy/1354143938
-#EXTINF:-1 tvg-name="飞燕剧场" group-title="🎬其它",飞燕剧场
-https://mursor.ottiptv.cc/huya/30705109
 #EXTINF:-1 tvg-name="fans圈娱乐" group-title="🎬其它",fans圈娱乐
 https://live.ottiptv.cc/douyu/9630581
 #EXTINF:-1 tvg-name="fans圈娱乐" group-title="🎬其它",fans圈娱乐
@@ -4547,10 +4199,6 @@ http://1.94.31.214/php/qilu.php?id=jircys
 http://hls.nntv.cn/nnlive/YSYL_244.m3u8
 #EXTINF:-1 tvg-name="娱乐bb机" group-title="🎬其它",娱乐bb机
 https://mursor.ottiptv.cc/huya/29982635
-#EXTINF:-1 tvg-name="娱乐扒叔" group-title="🎬其它",娱乐扒叔
-https://mursor.ottiptv.cc/douyu/9624581
-#EXTINF:-1 tvg-name="娱乐扒叔" group-title="🎬其它",娱乐扒叔
-https://live.ottiptv.cc/douyu/9624581
 #EXTINF:-1 tvg-name="影视娱乐" group-title="🎬其它",影视娱乐
 http://ali-m-l.cztv.com/channels/lantian/channel005/1080p.m3u8
 #EXTINF:-1 tvg-name="湖南娱乐" group-title="🎬其它",湖南娱乐
@@ -4565,18 +4213,18 @@ http://218.77.84.102:85/tsfile/live/151/2007_1.m3u8?key=txiptv
 https://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887
 #EXTINF:-1 tvg-name="湖州文化娱乐" group-title="🎬其它",湖州文化娱乐
 http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887&fbl=
-#EXTINF:-1 tvg-name="秀才侃娱乐" group-title="🎬其它",秀才侃娱乐
-https://mursor.ottiptv.cc/douyu/9382873
-#EXTINF:-1 tvg-name="秀才侃娱乐" group-title="🎬其它",秀才侃娱乐
-https://live.ottiptv.cc/douyu/9382873
 #EXTINF:-1 tvg-name="艾尔达娱乐" group-title="🎬其它",艾尔达娱乐
 http://zby.lskk.top//cdnlive.php?mode=play;id=08ce132c534f96ea1f060c635965c1e6;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app
 #EXTINF:-1 tvg-name="重庆文体娱乐" group-title="🎬其它",重庆文体娱乐
 http://38.75.136.137:98/gslb/dsdqpub/cqyl.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="放晴琴音" group-title="🎬其它",放晴琴音
+https://mursor.ottiptv.cc/huya/31371713
 #EXTINF:-1 tvg-name="难与鸣琴弹" group-title="🎬其它",难与鸣琴弹
 https://mursor.ottiptv.cc/huya/21059612
 #EXTINF:-1 tvg-name="韵古琴香" group-title="🎬其它",韵古琴香
 https://mursor.ottiptv.cc/huya/21241772
+#EXTINF:-1 tvg-name="天元围棋" group-title="🎬其它",天元围棋
+http://107.150.60.122/live/gztywq.m3u8
 #EXTINF:-1 tvg-name="天元围棋" group-title="🎬其它",天元围棋
 http://198.204.228.26/live/gztywq.m3u8
 #EXTINF:-1 tvg-name="天元围棋" group-title="🎬其它",天元围棋
@@ -4595,10 +4243,6 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=wxtyhd
 http://38.75.136.137:98/gslb/dsdqpub/wxtyhd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="亚运体育7号台" group-title="🎬其它",亚运体育7号台
 https://mursor.ottiptv.cc/huya/136154
-#EXTINF:-1 tvg-name="体育休闲频道" group-title="🎬其它",体育休闲频道
-http://mg.cttv.vip/626064707
-#EXTINF:-1 tvg-name="体育休闲频道" group-title="🎬其它",体育休闲频道
-http://xch819.cn:7788/626064707
 #EXTINF:-1 tvg-name="劲爆体育" group-title="🎬其它",劲爆体育
 http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
 #EXTINF:-1 tvg-name="劲爆体育" group-title="🎬其它",劲爆体育
@@ -4611,14 +4255,10 @@ http://qqdwtypm.f3322.org:64022/rtp/239.3.1.243:8000
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5
 #EXTINF:-1 tvg-name="天津体育" group-title="🎬其它",天津体育
 http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub
-#EXTINF:-1 tvg-name="屿风体育" group-title="🎬其它",屿风体育
-https://live.ottiptv.cc/douyu/10329889
-#EXTINF:-1 tvg-name="屿风体育" group-title="🎬其它",屿风体育
-https://mursor.ottiptv.cc/douyu/10329889
+#EXTINF:-1 tvg-name="广东体育" group-title="🎬其它",广东体育
+https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="🎬其它",广东体育
 http://198.204.228.26/live/gdty.m3u8
-#EXTINF:-1 tvg-name="广东体育" group-title="🎬其它",广东体育
-http://218.13.138.139:59901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="广东体育" group-title="🎬其它",广东体育
 http://120.238.94.82:9901/tsfile/live/1012_1.m3u8
 #EXTINF:-1 tvg-name="广东体育" group-title="🎬其它",广东体育
@@ -4633,16 +4273,8 @@ http://183.237.95.108:9901/tsfile/live/1033_1.m3u8?key=txiptv&playlive=0&authid=
 https://mursor.ottiptv.cc/yy/1382745169
 #EXTINF:-1 tvg-name="新疆汉语体育健康" group-title="🎬其它",新疆汉语体育健康
 http://107.150.60.122/live/xjtv7.m3u8
-#EXTINF:-1 tvg-name="陕西体育休闲频道" group-title="🎬其它",陕西体育休闲频道
-http://mg.cttv.vip/956909356
-#EXTINF:-1 tvg-name="陕西体育休闲频道" group-title="🎬其它",陕西体育休闲频道
-http://xch819.cn:7788/956909356
 #EXTINF:-1 tvg-name="雨燕体育直播" group-title="🎬其它",雨燕体育直播
 https://mursor.ottiptv.cc/huya/29982618
-#EXTINF:-1 tvg-name="赛事最经典" group-title="🎬其它",赛事最经典
-http://mg.cttv.vip/646596895
-#EXTINF:-1 tvg-name="赛事最经典" group-title="🎬其它",赛事最经典
-http://xch819.cn:7788/646596895
 #EXTINF:-1 tvg-name="“全球最大唱片公司”《宝丽金15周年 1986群星演唱会 完整版》" group-title="🎬其它",“全球最大唱片公司”《宝丽金15周年 1986群星演唱会 完整版》
 https://vd4.bdstatic.com/mda-pbndmfww1uvvr7hh/cae_h264/1677147471612943557/mda-pbndmfww1uvvr7hh.mp4
 #EXTINF:-1 tvg-name="“全球最大唱片公司”宝丽金《成立20周年 1990群星演唱会完整版》" group-title="🎬其它",“全球最大唱片公司”宝丽金《成立20周年 1990群星演唱会完整版》
@@ -4671,10 +4303,6 @@ https://mursor.ottiptv.cc/huya/29982619
 http://newcntv.qcloudcdn.com/asp/hls/850/0303000a/3/default/7a3423af02284c3db48b854ab646993f/850.m3u8
 #EXTINF:-1 tvg-name="大头猴足球" group-title="🎬其它",大头猴足球
 https://mursor.ottiptv.cc/huya/29982605
-#EXTINF:-1 tvg-name="巅峰球迷会" group-title="🎬其它",巅峰球迷会
-https://mursor.ottiptv.cc/douyu/10417360
-#EXTINF:-1 tvg-name="巅峰球迷会" group-title="🎬其它",巅峰球迷会
-https://live.ottiptv.cc/douyu/10417360
 #EXTINF:-1 tvg-name="排球太燃了" group-title="🎬其它",排球太燃了
 https://mursor.ottiptv.cc/huya/30080166
 #EXTINF:-1 tvg-name="排球少年砰砰砰" group-title="🎬其它",排球少年砰砰砰
@@ -4694,33 +4322,33 @@ https://live.ottiptv.cc/yy/1354930181
 #EXTINF:-1 tvg-name="猩球崛起-怪兽片合集" group-title="🎬其它",猩球崛起-怪兽片合集
 https://mursor.ottiptv.cc/yy/1354930181
 #EXTINF:-1 tvg-name="环球旅游" group-title="🎬其它",环球旅游
-http://mg.cttv.vip/958475356
-#EXTINF:-1 tvg-name="环球旅游" group-title="🎬其它",环球旅游
 http://xch819.cn:7788/958475356
 #EXTINF:-1 tvg-name="环球电视频道" group-title="🎬其它",环球电视频道
 http://utv1.hqtvzb.com:9999/hls/world.m3u8
-#EXTINF:-1 tvg-name="皮皮动漫星球" group-title="🎬其它",皮皮动漫星球
-https://mursor.ottiptv.cc/douyu/8841920
-#EXTINF:-1 tvg-name="皮皮动漫星球" group-title="🎬其它",皮皮动漫星球
-https://live.ottiptv.cc/douyu/8841920
 #EXTINF:-1 tvg-name="科幻片：来看神奇的地球" group-title="🎬其它",科幻片：来看神奇的地球
 https://mursor.ottiptv.cc/yy/1354930897
-#EXTINF:-1 tvg-name="篮球小人物" group-title="🎬其它",篮球小人物
-https://live.ottiptv.cc/douyu/9184257
-#EXTINF:-1 tvg-name="篮球小人物" group-title="🎬其它",篮球小人物
-https://mursor.ottiptv.cc/douyu/9184257
+#EXTINF:-1 tvg-name="篮球人物" group-title="🎬其它",篮球人物
+https://live.ottiptv.cc/douyu/8434598
+#EXTINF:-1 tvg-name="篮球人物" group-title="🎬其它",篮球人物
+https://mursor.ottiptv.cc/douyu/8434598
 #EXTINF:-1 tvg-name="篮球的梦想" group-title="🎬其它",篮球的梦想
 https://mursor.ottiptv.cc/yy/1354930894
+#EXTINF:-1 tvg-name="篮球过人技巧" group-title="🎬其它",篮球过人技巧
+https://live.ottiptv.cc/douyu/9406897
+#EXTINF:-1 tvg-name="篮球过人技巧" group-title="🎬其它",篮球过人技巧
+https://mursor.ottiptv.cc/douyu/9406897
 #EXTINF:-1 tvg-name="篮球长镜头" group-title="🎬其它",篮球长镜头
 https://live.ottiptv.cc/douyu/9399887
 #EXTINF:-1 tvg-name="篮球长镜头" group-title="🎬其它",篮球长镜头
 https://mursor.ottiptv.cc/douyu/9399887
+#EXTINF:-1 tvg-name="绘说篮球C" group-title="🎬其它",绘说篮球C
+https://live.ottiptv.cc/douyu/9401305
+#EXTINF:-1 tvg-name="绘说篮球C" group-title="🎬其它",绘说篮球C
+https://mursor.ottiptv.cc/douyu/9401305
 #EXTINF:-1 tvg-name="美食星球" group-title="🎬其它",美食星球
 http://167.88.62.43:64017/0.ts
 #EXTINF:-1 tvg-name="聚鲨环球" group-title="🎬其它",聚鲨环球
 http://tv.zhangzp.top:4022/udp/234.1.3.184:5000
-#EXTINF:-1 tvg-name="虎牙中式台球比赛" group-title="🎬其它",虎牙中式台球比赛
-https://mursor.ottiptv.cc/huya/29588938
 #EXTINF:-1 tvg-name="足球超级猎食者(上)" group-title="🎬其它",足球超级猎食者(上)
 http://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/4d0dc6b22b8e48efa4a984ec990a4faf/1200.m3u8
 #EXTINF:-1 tvg-name="足球超级猎食者(下)" group-title="🎬其它",足球超级猎食者(下)
@@ -4862,11 +4490,7 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv5
 #EXTINF:-1 tvg-name="第一财经" group-title="🎬其它",第一财经
 http://38.75.136.137:98/gslb/dsdqpub/dycjhd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="第一财经" group-title="🎬其它",第一财经
-http://mg.cttv.vip/608780988
-#EXTINF:-1 tvg-name="第一财经" group-title="🎬其它",第一财经
 http://xch819.cn:7788/608780988
-#EXTINF:-1 tvg-name="第一财经" group-title="🎬其它",第一财经
-http://my1nas.dpdns.org:1234/608780988
 #EXTINF:-1 tvg-name="第一财经" group-title="🎬其它",第一财经
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dycjhd
 #EXTINF:-1 tvg-name="第一财经" group-title="🎬其它",第一财经
@@ -4887,10 +4511,6 @@ http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8?zzhed
 http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="七台河新闻综合" group-title="🎬其它",七台河新闻综合
 http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
-#EXTINF:-1 tvg-name="上海新闻综合" group-title="🎬其它",上海新闻综合
-http://mg.cttv.vip/651632657
-#EXTINF:-1 tvg-name="上海新闻综合" group-title="🎬其它",上海新闻综合
-http://xch819.cn:7788/651632657
 #EXTINF:-1 tvg-name="上虞1新闻综合 (576p)" group-title="🎬其它",上虞1新闻综合 (576p)
 http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 #EXTINF:-1 tvg-name="上饶新闻综合" group-title="🎬其它",上饶新闻综合
@@ -4930,19 +4550,17 @@ http://1.94.31.214/php/qilu.php?id=jircxw
 #EXTINF:-1 tvg-name="余姚新闻综合" group-title="🎬其它",余姚新闻综合
 http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="余姚新闻综合" group-title="🎬其它",余姚新闻综合
-http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl
-#EXTINF:-1 tvg-name="余姚新闻综合" group-title="🎬其它",余姚新闻综合
 http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8
 #EXTINF:-1 tvg-name="余杭新闻综合频道" group-title="🎬其它",余杭新闻综合频道
 http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
 #EXTINF:-1 tvg-name="兖州新闻|澜露直播" group-title="🎬其它",兖州新闻|澜露直播
 http://1.94.31.214/php/qilu.php?id=jiyzxw
 #EXTINF:-1 tvg-name="公共新闻频道" group-title="🎬其它",公共新闻频道
-http://mg.cttv.vip/626064693
-#EXTINF:-1 tvg-name="公共新闻频道" group-title="🎬其它",公共新闻频道
 http://xch819.cn:7788/626064693
 #EXTINF:-1 tvg-name="内蒙乌海新闻综合|澜露直播" group-title="🎬其它",内蒙乌海新闻综合|澜露直播
 http://play1-qk.nmtv.cn/live/1735546358166026.m3u8
+#EXTINF:-1 tvg-name="内蒙兴安盟新闻综合|澜露直播" group-title="🎬其它",内蒙兴安盟新闻综合|澜露直播
+http://play1-qk.nmtv.cn/live/1735546886977046.m3u8
 #EXTINF:-1 tvg-name="内蒙包头新闻综合|澜露直播" group-title="🎬其它",内蒙包头新闻综合|澜露直播
 http://play1-qk.nmtv.cn/live/1735546150395017.m3u8
 #EXTINF:-1 tvg-name="内蒙古新闻综合高清" group-title="🎬其它",内蒙古新闻综合高清
@@ -4961,8 +4579,6 @@ http://player.cntv.cn/standard/live_HLSDRM20180524.swf?ChannelID=btv9&videoTVCha
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=btv9
 #EXTINF:-1 tvg-name="北京新闻" group-title="🎬其它",北京新闻
 http://qqdwtypm.f3322.org:64022/rtp/239.3.1.159:8000
-#EXTINF:-1 tvg-name="十堰新闻" group-title="🎬其它",十堰新闻
-http://61.184.94.75:83/hls/stream0.m3u8
 #EXTINF:-1 tvg-name="半岛新闻" group-title="🎬其它",半岛新闻
 http://live-hls-web-aja.getaj.net/AJA/02.m3u8?zshijd
 #EXTINF:-1 tvg-name="半岛新闻" group-title="🎬其它",半岛新闻
@@ -4970,21 +4586,11 @@ http://live-hls-web-aja.getaj.net/AJA/02.m3u8
 #EXTINF:-1 tvg-name="南京新闻综合" group-title="🎬其它",南京新闻综合
 http://110.40.170.5:8890/diai/live_iptv.php?id=62&token=sfjfd78tfk
 #EXTINF:-1 tvg-name="南京新闻综合" group-title="🎬其它",南京新闻综合
-http://mg.cttv.vip/838109047
-#EXTINF:-1 tvg-name="南京新闻综合" group-title="🎬其它",南京新闻综合
 http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8
-#EXTINF:-1 tvg-name="南京新闻综合频道" group-title="🎬其它",南京新闻综合频道
-http://xch819.cn:7788/838109047
 #EXTINF:-1 tvg-name="南宁新闻综合" group-title="🎬其它",南宁新闻综合
 http://hls.nntv.cn/nnlive/XWZH_24.m3u8
 #EXTINF:-1 tvg-name="南宁新闻综合" group-title="🎬其它",南宁新闻综合
 http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2598844eaee8a4265e706fc14b3fc11d
-#EXTINF:-1 tvg-name="南通新闻综合" group-title="🎬其它",南通新闻综合
-http://my1nas.dpdns.org:1234/955227985
-#EXTINF:-1 tvg-name="南通新闻综合" group-title="🎬其它",南通新闻综合
-http://mg.cttv.vip/955227985
-#EXTINF:-1 tvg-name="南通新闻综合" group-title="🎬其它",南通新闻综合
-http://xch819.cn:7788/955227985
 #EXTINF:-1 tvg-name="博山新闻|澜露直播" group-title="🎬其它",博山新闻|澜露直播
 http://1.94.31.214/php/qilu.php?id=zbbsxw
 #EXTINF:-1 tvg-name="双滦新闻|澜露直播" group-title="🎬其它",双滦新闻|澜露直播
@@ -5000,13 +4606,13 @@ http://play1-qk.nmtv.cn/live/1735546791130040.m3u8
 #EXTINF:-1 tvg-name="嘉兴新闻综合" group-title="🎬其它",嘉兴新闻综合
 https://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
 #EXTINF:-1 tvg-name="嘉兴新闻综合" group-title="🎬其它",嘉兴新闻综合
-https://l.cztvcloud.com/channels/lantian/sxchannel06/1080p.m3u8
-#EXTINF:-1 tvg-name="嘉兴新闻综合" group-title="🎬其它",嘉兴新闻综合
 https://ali-xwl.cztv.com/live/jiaxingds.m3u8
 #EXTINF:-1 tvg-name="固镇新闻" group-title="🎬其它",固镇新闻
 http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 #EXTINF:-1 tvg-name="固镇新闻" group-title="🎬其它",固镇新闻
 http://www.guzhenm.com:7001/hls/hd-live.m3u8?zanhd
+#EXTINF:-1 tvg-name="固镇新闻" group-title="🎬其它",固镇新闻
+http://www.guzhenm.com:7001/hls/hd-live.m3u8
 #EXTINF:-1 tvg-name="大竹新闻综合" group-title="🎬其它",大竹新闻综合
 https://lmt.dazhutv.cn/live1/live1.m3u8
 #EXTINF:-1 tvg-name="天津新闻" group-title="🎬其它",天津新闻
@@ -5022,15 +4628,9 @@ http://1.94.31.214/php/qilu.php?id=whxwzh
 #EXTINF:-1 tvg-name="安庆新闻|澜露直播" group-title="🎬其它",安庆新闻|澜露直播
 https://aq-live.media.xinhuamm.net/r/252b77197b104e1aa2456481204fb656.m3u8?auth_key=2341308330-0-0-4e8ffbdb0c0dcfab23e1b8962730f59d
 #EXTINF:-1 tvg-name="宜兴新闻综合" group-title="🎬其它",宜兴新闻综合
-http://mg.cttv.vip/955227996
-#EXTINF:-1 tvg-name="宜兴新闻综合" group-title="🎬其它",宜兴新闻综合
 http://xch819.cn:7788/955227996
 #EXTINF:-1 tvg-name="宣汉新闻综合|澜露直播" group-title="🎬其它",宣汉新闻综合|澜露直播
 http://livexuanhan.chinamcache.com:80/live/push1.m3u8
-#EXTINF:-1 tvg-name="宿迁新闻综合" group-title="🎬其它",宿迁新闻综合
-http://mg.cttv.vip/639731832
-#EXTINF:-1 tvg-name="宿迁新闻综合" group-title="🎬其它",宿迁新闻综合
-http://xch819.cn:7788/639731832
 #EXTINF:-1 tvg-name="寰宇新闻" group-title="🎬其它",寰宇新闻
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
 #EXTINF:-1 tvg-name="山东｜菏泽新闻综合" group-title="🎬其它",山东｜菏泽新闻综合
@@ -5101,10 +4701,6 @@ http://1.94.31.214/php/qilu.php?id=dygrzh
 http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl=
 #EXTINF:-1 tvg-name="徐州新闻综合" group-title="🎬其它",徐州新闻综合
 http://xch819.cn:7788/639731747
-#EXTINF:-1 tvg-name="徐州新闻综合" group-title="🎬其它",徐州新闻综合
-http://my1nas.dpdns.org:1234/639731747
-#EXTINF:-1 tvg-name="徐州新闻综合" group-title="🎬其它",徐州新闻综合
-http://mg.cttv.vip/639731747
 #EXTINF:-1 tvg-name="德州新闻综合" group-title="🎬其它",德州新闻综合
 http://1.94.31.214/php/qilu.php?id=dzxwzh
 #EXTINF:-1 tvg-name="文成新闻综合" group-title="🎬其它",文成新闻综合
@@ -5114,7 +4710,7 @@ http://38.75.136.137:98/gslb/dsdqpub/shxwhd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="新闻综合" group-title="🎬其它",新闻综合
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=shxwhd
 #EXTINF:-1 tvg-name="新闻综合" group-title="🎬其它",新闻综合
-http://my1nas.dpdns.org:1234/651632657
+http://p2.vzan.com/slowlive/596867413819827251/live.m3u8
 #EXTINF:-1 tvg-name="新闻综合" group-title="🎬其它",新闻综合
 https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
 #EXTINF:-1 tvg-name="新闻综合" group-title="🎬其它",新闻综合
@@ -5155,10 +4751,6 @@ http://198.204.228.26/live/jxtv7.m3u8
 http://1.94.31.214/php/qilu.php?id=jissxw
 #EXTINF:-1 tvg-name="泰国|新闻" group-title="🎬其它",泰国|新闻
 http://news1.live14.com/stream/news1_hi.m3u8
-#EXTINF:-1 tvg-name="泰州新闻综合" group-title="🎬其它",泰州新闻综合
-http://xch819.cn:7788/639731818
-#EXTINF:-1 tvg-name="泰州新闻综合" group-title="🎬其它",泰州新闻综合
-http://mg.cttv.vip/639731818
 #EXTINF:-1 tvg-name="泸州新闻综合" group-title="🎬其它",泸州新闻综合
 http://m3u8.channel.luzhoubs.com/nmip-media/channellive/channel106011/playlist.m3u8?zsicd
 #EXTINF:-1 tvg-name="泸州新闻综合|澜露直播" group-title="🎬其它",泸州新闻综合|澜露直播
@@ -5191,8 +4783,6 @@ http://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
 https://ali-xwl.cztv.com/live/channel071080Plxw.m3u8
 #EXTINF:-1 tvg-name="浙江新闻" group-title="🎬其它",浙江新闻
 http://ali-xwl.cztv.com/live/channel07720Plxw.m3u8
-#EXTINF:-1 tvg-name="浙江新闻" group-title="🎬其它",浙江新闻
-http://ali-vl.cztv.com/channels/lantian/channel007/360p.m3u8
 #EXTINF:-1 tvg-name="海南广播电视总台新闻频道" group-title="🎬其它",海南广播电视总台新闻频道
 http://mg.cttv.vip/962067517
 #EXTINF:-1 tvg-name="海南广播电视总台新闻频道" group-title="🎬其它",海南广播电视总台新闻频道
@@ -5207,12 +4797,6 @@ http://220.180.124.18:888/live/ch2.m3u8
 http://220.180.124.18:888/live/ch0.m3u8
 #EXTINF:-1 tvg-name="淄川新闻" group-title="🎬其它",淄川新闻
 http://1.94.31.214/php/qilu.php?id=zbzcxw
-#EXTINF:-1 tvg-name="淮安新闻综合" group-title="🎬其它",淮安新闻综合
-http://xch819.cn:7788/639731826
-#EXTINF:-1 tvg-name="淮安新闻综合" group-title="🎬其它",淮安新闻综合
-http://my1nas.dpdns.org:1234/639731826
-#EXTINF:-1 tvg-name="淮安新闻综合" group-title="🎬其它",淮安新闻综合
-http://mg.cttv.vip/639731826
 #EXTINF:-1 tvg-name="清苑新闻频道" group-title="🎬其它",清苑新闻频道
 https://jwcdnqx.hebyun.com.cn/live/qyxwpd/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="温州新闻综合" group-title="🎬其它",温州新闻综合
@@ -5221,10 +4805,6 @@ http://play-qk.wzrb.com.cn/live/1728463192330572.m3u8?auth_key=2044351793-fa66d1
 https://l.cztvcloud.com/channels/lantian/sxchannel05/1080p.m3u8
 #EXTINF:-1 tvg-name="湖州新闻综合" group-title="🎬其它",湖州新闻综合
 https://ali-xwl.cztv.com/live/huzhouds.m3u8
-#EXTINF:-1 tvg-name="溧水新闻综合" group-title="🎬其它",溧水新闻综合
-http://mg.cttv.vip/639737327
-#EXTINF:-1 tvg-name="溧水新闻综合" group-title="🎬其它",溧水新闻综合
-http://my1nas.dpdns.org:1234/639737327
 #EXTINF:-1 tvg-name="溧水新闻综合" group-title="🎬其它",溧水新闻综合
 http://xch819.cn:7788/639737327
 #EXTINF:-1 tvg-name="潍坊新闻综合" group-title="🎬其它",潍坊新闻综合
@@ -5237,10 +4817,6 @@ http://stream8.jlntv.cn/hctv/sd/live.m3u8
 http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild&amp;amp;quot;
 #EXTINF:-1 tvg-name="白山新闻综合 [Geo-blocked]" group-title="🎬其它",白山新闻综合 [Geo-blocked]
 https://stream2.jlntv.cn/baishan1/sd/live.m3u8
-#EXTINF:-1 tvg-name="盐城新闻综合" group-title="🎬其它",盐城新闻综合
-http://mg.cttv.vip/639731825
-#EXTINF:-1 tvg-name="盐城新闻综合" group-title="🎬其它",盐城新闻综合
-http://xch819.cn:7788/639731825
 #EXTINF:-1 tvg-name="石家庄新闻综合" group-title="🎬其它",石家庄新闻综合
 https://live.sjzntv.cn/rftlive/809631088acd4294b547de1b96bb0001/809631088acd4294b547de1b96bb0001.m3u8
 #EXTINF:-1 tvg-name="福建新闻" group-title="🎬其它",福建新闻
@@ -5267,8 +4843,6 @@ http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?cWlkPSZzPTg3OWMwYm
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8?zzhed
 #EXTINF:-1 tvg-name="萧山新闻综合" group-title="🎬其它",萧山新闻综合
 http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
-#EXTINF:-1 tvg-name="萧山新闻综合 (720p) [Not 24/7]" group-title="🎬其它",萧山新闻综合 (720p) [Not 24/7]
-https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 #EXTINF:-1 tvg-name="薛城新闻|澜露直播" group-title="🎬其它",薛城新闻|澜露直播
 http://1.94.31.214/php/qilu.php?id=zzxcxw
 #EXTINF:-1 tvg-name="衢州新闻综合" group-title="🎬其它",衢州新闻综合
@@ -5291,18 +4865,12 @@ http://stream5.jlntv.cn/hn/sd/live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%
 http://stream5.jlntv.cn/hn/sd/live.m3u8
 #EXTINF:-1 tvg-name="辽源新闻综合 [Geo-blocked]" group-title="🎬其它",辽源新闻综合 [Geo-blocked]
 https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8
-#EXTINF:-1 tvg-name="连云港新闻综合" group-title="🎬其它",连云港新闻综合
-http://mg.cttv.vip/639731715
-#EXTINF:-1 tvg-name="连云港新闻综合" group-title="🎬其它",连云港新闻综合
-http://xch819.cn:7788/639731715
 #EXTINF:-1 tvg-name="遂宁蓬溪新闻综合" group-title="🎬其它",遂宁蓬溪新闻综合
 http://pxpull.pengxiyun.cn/live/03c29776018f10002512b07f00000000/playlist.m3u8?wsSecret=4b8511b5e9f31ec0478debd6664c2711&wsTime=2019657600
 #EXTINF:-1 tvg-name="遂宁蓬溪新闻综合" group-title="🎬其它",遂宁蓬溪新闻综合
 http://pxpull.pengxiyun.cn/live/03c29776018f10002512b07f00000000.flv?wsSecret=877689e6c85cd2f605fb24acd551c0c1&wsTime=2019657600
 #EXTINF:-1 tvg-name="邯郸新闻" group-title="🎬其它",邯郸新闻
 https://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
-#EXTINF:-1 tvg-name="郓城新闻" group-title="🎬其它",郓城新闻
-http://1.94.31.214/php/qilu.php?id=hzycxw
 #EXTINF:-1 tvg-name="重庆新闻" group-title="🎬其它",重庆新闻
 http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="金华新闻综合" group-title="🎬其它",金华新闻综合
@@ -5317,10 +4885,6 @@ http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd
 http://139.203.180.9:90/live/zhxw.m3u8
 #EXTINF:-1 tvg-name="铜陵新闻综合" group-title="🎬其它",铜陵新闻综合
 https://p8.vzan.com/slowlive/536089074155663092/live.m3u8?zbid=639013&tpid=814175747
-#EXTINF:-1 tvg-name="镇江新闻综合" group-title="🎬其它",镇江新闻综合
-http://xch819.cn:7788/639731783
-#EXTINF:-1 tvg-name="镇江新闻综合" group-title="🎬其它",镇江新闻综合
-http://mg.cttv.vip/639731783
 #EXTINF:-1 tvg-name="长清新闻|澜露直播" group-title="🎬其它",长清新闻|澜露直播
 http://play-a11.quklive.com/live/1689126294179076.m3u8
 #EXTINF:-1 tvg-name="阳信新闻综合" group-title="🎬其它",阳信新闻综合
@@ -5328,11 +4892,7 @@ http://1.94.31.214/php/qilu.php?id=bzyxxw
 #EXTINF:-1 tvg-name="陕西新闻咨询" group-title="🎬其它",陕西新闻咨询
 http://112.46.105.20:8009/hls/18/index.m3u8
 #EXTINF:-1 tvg-name="陕西新闻资讯频道" group-title="🎬其它",陕西新闻资讯频道
-http://mg.cttv.vip/956909289
-#EXTINF:-1 tvg-name="陕西新闻资讯频道" group-title="🎬其它",陕西新闻资讯频道
 http://xch819.cn:7788/956909289
-#EXTINF:-1 tvg-name="青县新闻" group-title="🎬其它",青县新闻
-https://jwcdnqx.hebyun.com.cn/live/qxtvlive1/1500k/tzwj_video.m3u8
 #EXTINF:-1 tvg-name="青川新闻综合|澜露直播" group-title="🎬其它",青川新闻综合|澜露直播
 http://qcfile.qcrmt.com:80/nmip-media/channellive/channel100933/playlist.m3u8
 #EXTINF:-1 tvg-name="非凡新闻" group-title="🎬其它",非凡新闻
@@ -5691,10 +5251,6 @@ https://live.ottiptv.cc/douyu/425809
 https://mursor.ottiptv.cc/douyu/425809
 #EXTINF:-1 tvg-name="昔日女神柳清茶-" group-title="🎬其它",昔日女神柳清茶-
 https://mursor.ottiptv.cc/huya/11279247
-#EXTINF:-1 tvg-name="暴躁少女零九" group-title="🎬其它",暴躁少女零九
-https://mursor.ottiptv.cc/douyu/9065302
-#EXTINF:-1 tvg-name="暴躁少女零九" group-title="🎬其它",暴躁少女零九
-https://live.ottiptv.cc/douyu/9065302
 #EXTINF:-1 tvg-name="李玲玉女儿情" group-title="🎬其它",李玲玉女儿情
 http://vd4.bdstatic.com/mda-jiqh0kcd7kgpwnmb/sc/mda-jiqh0kcd7kgpwnmb.mp4
 #EXTINF:-1 tvg-name="杨千嬅-少女的祈祷" group-title="🎬其它",杨千嬅-少女的祈祷
@@ -5753,12 +5309,8 @@ http://xjj2.716888.xyz/fenlei/zj/heji1/heji1.php
 http://xjj2.716888.xyz/fenlei/zj/jipinll/jipinll.php
 #EXTINF:-1 tvg-name="🔄美女展示13[刷新就是新内容]" group-title="🎬其它",🔄美女展示13[刷新就是新内容]
 http://xjj2.716888.xyz/fenlei/zj/nideym/nideym.php
-#EXTINF:-1 tvg-name="🔄美女展示16[刷新就是新内容]" group-title="🎬其它",🔄美女展示16[刷新就是新内容]
-http://xjj2.716888.xyz/fenlei/tkxjj/tk.php
 #EXTINF:-1 tvg-name="🔄美女展示17[刷新就是新内容]" group-title="🎬其它",🔄美女展示17[刷新就是新内容]
 http://xjj2.716888.xyz/fenlei/zj/rewu/rewu.php
-#EXTINF:-1 tvg-name="🔄美女展示18[刷新就是新内容]" group-title="🎬其它",🔄美女展示18[刷新就是新内容]
-http://xjj2.716888.xyz/fenlei/zj/jingpinsc/jingpinsc.php
 #EXTINF:-1 tvg-name="🔄美女展示22[刷新就是新内容]" group-title="🎬其它",🔄美女展示22[刷新就是新内容]
 https://v.nrzj.vip/video.php
 #EXTINF:-1 tvg-name="🔄美女展示23[刷新就是新内容]" group-title="🎬其它",🔄美女展示23[刷新就是新内容]
@@ -5903,8 +5455,14 @@ https://dash2.antik.sk/live/1plus1_marathon/playlist.m3u8
 https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8
 #EXTINF:-1 tvg-name="12tv (1080p)" group-title="🎬其它1080p",12tv (1080p)
 https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8
-#EXTINF:-1 tvg-name="13 Realities (1080p)" group-title="🎬其它1080p",13 Realities (1080p)
-https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
+#EXTINF:-1 tvg-name="13 Festival (1080p)" group-title="🎬其它1080p",13 Festival (1080p)
+https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
+#EXTINF:-1 tvg-name="13 Kids (1080p)" group-title="🎬其它1080p",13 Kids (1080p)
+https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
+#EXTINF:-1 tvg-name="13C (1080p)" group-title="🎬其它1080p",13C (1080p)
+https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
+#EXTINF:-1 tvg-name="1Twente TV (1080p)" group-title="🎬其它1080p",1Twente TV (1080p)
+https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8
 #EXTINF:-1 tvg-name="20 Minutes TV (1080p)" group-title="🎬其它1080p",20 Minutes TV (1080p)
 https://live-20minutestv.digiteka.com/1961167769/index.m3u8
 #EXTINF:-1 tvg-name="2M Monde +1 (1080p)" group-title="🎬其它1080p",2M Monde +1 (1080p)
@@ -6003,6 +5561,8 @@ https://ardbtv.ardb.com.kh:8443/tv-live/tv-online.m3u8
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 #EXTINF:-1 tvg-name="AT5 (1080p)" group-title="🎬其它1080p",AT5 (1080p)
 https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live
+#EXTINF:-1 tvg-name="ATN Samachar (1080p)" group-title="🎬其它1080p",ATN Samachar (1080p)
+https://newsliveindia.com:4433/atn/index.m3u8
 #EXTINF:-1 tvg-name="ATV (Peru) (1080p)" group-title="🎬其它1080p",ATV (Peru) (1080p)
 http://190.93.224.42/ATV/index.m3u8
 #EXTINF:-1 tvg-name="ATV (Turkiye) (1080p)" group-title="🎬其它1080p",ATV (Turkiye) (1080p)
@@ -6071,6 +5631,8 @@ https://stream.ecable.tv/afrobeats/index.m3u8
 https://ncdn.telewebion.ir/aftab/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Aghapy TV (1080p) [Not 24/7]" group-title="🎬其它1080p",Aghapy TV (1080p) [Not 24/7]
 https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Agricultura TV (1080p)" group-title="🎬其它1080p",Agricultura TV (1080p)
+https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Agrotendencia TV (1080p)" group-title="🎬其它1080p",Agrotendencia TV (1080p)
 https://5fc584f3f19c9.streamlock.net/agrotendencia/videoagrotendencia_hls1/playlist.m3u8
 #EXTINF:-1 tvg-name="Aguacate TV (1080p)" group-title="🎬其它1080p",Aguacate TV (1080p)
@@ -6127,8 +5689,6 @@ https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
 http://185.9.2.18/chid_205/index.m3u8
 #EXTINF:-1 tvg-name="Al Mashhad (1080p)" group-title="🎬其它1080p",Al Mashhad (1080p)
 https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]
-#EXTINF:-1 tvg-name="Al Masriyah (1080p)" group-title="🎬其它1080p",Al Masriyah (1080p)
-http://185.9.2.18/chid_247/index.m3u8
 #EXTINF:-1 tvg-name="Al Qamar TV (1080p)" group-title="🎬其它1080p",Al Qamar TV (1080p)
 https://streamer3.premio.link/alqamar/playlist.m3u8
 #EXTINF:-1 tvg-name="Al Rasheed TV (1080p) [Not 24/7]" group-title="🎬其它1080p",Al Rasheed TV (1080p) [Not 24/7]
@@ -6143,8 +5703,8 @@ https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
 #EXTINF:-1 tvg-name="Al Saudiya Alaan (1080p)" group-title="🎬其它1080p",Al Saudiya Alaan (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8
-#EXTINF:-1 tvg-name="Al Sharqiya (1080p)" group-title="🎬其它1080p",Al Sharqiya (1080p)
-http://185.9.2.18/chid_144/index.m3u8
+#EXTINF:-1 tvg-name="Al Shallal TV (1080p)" group-title="🎬其它1080p",Al Shallal TV (1080p)
+https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Al Sharqiya Min Kabla (1080p)" group-title="🎬其它1080p",Al Sharqiya Min Kabla (1080p)
 https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Al Sharqiya News (1080p)" group-title="🎬其它1080p",Al Sharqiya News (1080p)
@@ -6157,8 +5717,6 @@ https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
 http://202.150.161.117:8000/play/AlBahjahTV
 #EXTINF:-1 tvg-name="Al-Fady TV (1080p) [Not 24/7]" group-title="🎬其它1080p",Al-Fady TV (1080p) [Not 24/7]
 https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Al-Jawadain TV (1080p) [Not 24/7]" group-title="🎬其它1080p",Al-Jawadain TV (1080p) [Not 24/7]
-https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8
 #EXTINF:-1 tvg-name="Al-MahdiTV (1080p)" group-title="🎬其它1080p",Al-MahdiTV (1080p)
 https://iptv.almahditv.com/almahditv/playlist.m3u8
 #EXTINF:-1 tvg-name="Al-Souriya TV (1080p)" group-title="🎬其它1080p",Al-Souriya TV (1080p)
@@ -6273,8 +5831,6 @@ https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playli
 https://live3vox.antenaplay.ro/a3free/a3free.m3u8
 #EXTINF:-1 tvg-name="Antena 7 HD (1080p) [Not 24/7]" group-title="🎬其它1080p",Antena 7 HD (1080p) [Not 24/7]
 https://hls.tvabierta.net/hls/007.m3u8
-#EXTINF:-1 tvg-name="Antena TV (1080p)" group-title="🎬其它1080p",Antena TV (1080p)
-https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
 #EXTINF:-1 tvg-name="Antik Info TV (1080p)" group-title="🎬其它1080p",Antik Info TV (1080p)
 https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="Antiques Road Trip (1080p)" group-title="🎬其它1080p",Antiques Road Trip (1080p)
@@ -6307,8 +5863,6 @@ https://cdn01.setar.aw/Canal49/canal49/playlist.m3u8
 https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
 #EXTINF:-1 tvg-name="Asharq Documentary (1080p)" group-title="🎬其它1080p",Asharq Documentary (1080p)
 https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
-#EXTINF:-1 tvg-name="Asharq News (1080p)" group-title="🎬其它1080p",Asharq News (1080p)
-https://live-news.asharq.com/asharq.m3u8
 #EXTINF:-1 tvg-name="Asharq Radio (1080p)" group-title="🎬其它1080p",Asharq Radio (1080p)
 https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8
 #EXTINF:-1 tvg-name="Asian Culture TV (1080p)" group-title="🎬其它1080p",Asian Culture TV (1080p)
@@ -6385,8 +5939,6 @@ http://bst.bratsk.ru/hls/bst2/index.m3u8
 https://emisja.btb.j00r.us/iptv/session/1/hls.m3u8
 #EXTINF:-1 tvg-name="BTB 2 (1080p)" group-title="🎬其它1080p",BTB 2 (1080p)
 https://emisja.btb.j00r.us/iptv/session/2/hls.m3u8
-#EXTINF:-1 tvg-name="BTB 3 (1080p)" group-title="🎬其它1080p",BTB 3 (1080p)
-https://emisja3.btb.j00r.us/iptv/session/3/live.m3u8
 #EXTINF:-1 tvg-name="BTB Info (1080p)" group-title="🎬其它1080p",BTB Info (1080p)
 https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8
 #EXTINF:-1 tvg-name="BTN TV (South Korea) (1080p)" group-title="🎬其它1080p",BTN TV (South Korea) (1080p)
@@ -6405,8 +5957,6 @@ http://168.196.127.137:6001/play/a06j/index.m3u8
 https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8
 #EXTINF:-1 tvg-name="Bajo Techo TV (1080p) [Not 24/7]" group-title="🎬其它1080p",Bajo Techo TV (1080p) [Not 24/7]
 https://fox.hostlagarto.com:8081/bajotechotv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Balapan International (1080p)" group-title="🎬其它1080p",Balapan International (1080p)
-https://live-3.otcnet.ru/Balapan/index.m3u8
 #EXTINF:-1 tvg-name="Balle Balle (1080p)" group-title="🎬其它1080p",Balle Balle (1080p)
 https://mcncdndigital.com/worldpunjabitv/index.m3u8
 #EXTINF:-1 tvg-name="Bandamax (1080p)" group-title="🎬其它1080p",Bandamax (1080p)
@@ -6427,18 +5977,10 @@ https://dash4.antik.sk/live/test_barrandov_plus_atk_1200/playlist.m3u8
 https://stream.paroledivita.org/bejoy.m3u8
 #EXTINF:-1 tvg-name="Bebeto TV (1080p)" group-title="🎬其它1080p",Bebeto TV (1080p)
 https://cloud5.livescast.com:19360/bebetotv/bebetotv.m3u8
-#EXTINF:-1 tvg-name="Belarus-1 (1080p)" group-title="🎬其它1080p",Belarus-1 (1080p)
-https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Belarus-1 HD (1080p)" group-title="🎬其它1080p",Belarus-1 HD (1080p)
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Belarus-24 HD (1080p)" group-title="🎬其它1080p",Belarus-24 HD (1080p)
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Belarus-4 Gomel (1080p)" group-title="🎬其它1080p",Belarus-4 Gomel (1080p)
-https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Belarus-4 Vitebsk (1080p)" group-title="🎬其它1080p",Belarus-4 Vitebsk (1080p)
 https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Belgorod 24 (1080p)" group-title="🎬其它1080p",Belgorod 24 (1080p)
-https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
 #EXTINF:-1 tvg-name="Bellavision (1080p) [Not 24/7]" group-title="🎬其它1080p",Bellavision (1080p) [Not 24/7]
 https://fox.hostlagarto.com:8081/bellavision8hd/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Bem Mais TV (1080p)" group-title="🎬其它1080p",Bem Mais TV (1080p)
@@ -6473,14 +6015,14 @@ https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
 https://streams2.sofast.tv/WiseM3U8_18/sofast/cleanhls/master.m3u8
 #EXTINF:-1 tvg-name="Bilyonaryo News Channel (1080p) [Geo-blocked]" group-title="🎬其它1080p",Bilyonaryo News Channel (1080p) [Geo-blocked]
 https://amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c11-amgplt0352/playlist.m3u8
-#EXTINF:-1 tvg-name="Bio Bio TV (1080p)" group-title="🎬其它1080p",Bio Bio TV (1080p)
-https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Biz TV (1080p)" group-title="🎬其它1080p",Biz TV (1080p)
 https://thegateway.app/BizAndYou/BizTV/playlist.m3u8
 #EXTINF:-1 tvg-name="Biz TV (1080p)" group-title="🎬其它1080p",Biz TV (1080p)
 https://2-fss-1.streamhoster.com/pl_154/205722-2251224-1/playlist.m3u8
 #EXTINF:-1 tvg-name="Bless TV (1080p)" group-title="🎬其它1080p",Bless TV (1080p)
 https://932y483pdjv8-hls-live.5centscdn.com/blesstv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Boas Novas (1080p)" group-title="🎬其它1080p",Boas Novas (1080p)
+https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-name="Boing (Italy) HD (1080p)" group-title="🎬其它1080p",Boing (Italy) HD (1080p)
 https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
 #EXTINF:-1 tvg-name="Bolivia TV (1080p)" group-title="🎬其它1080p",Bolivia TV (1080p)
@@ -6579,8 +6121,6 @@ https://cmc-ono.amagi.tv/playlist.m3u8
 https://cmc-ono.amagi.tv/hls/amagi_hls_data_cmcAAAAAA-cmc-ono/CDN/playlist.m3u8
 #EXTINF:-1 tvg-name="CMC TV (1080p)" group-title="🎬其它1080p",CMC TV (1080p)
 https://stream.cmctv.hr:49998/cmc/live.m3u8
-#EXTINF:-1 tvg-name="CMM TV HD (1080p)" group-title="🎬其它1080p",CMM TV HD (1080p)
-https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/flavorIds/1_a9gxgxzy,1_v71ryg4b,1_vbfvtjw6,1_obo1bqsx,1_3shk3s5d/a.m3u8
 #EXTINF:-1 tvg-name="CNA (Albania) (1080p)" group-title="🎬其它1080p",CNA (Albania) (1080p)
 https://live1.mediadesk.al/cnatvlive.m3u8
 #EXTINF:-1 tvg-name="CNA (Singapore) (1080p) [Geo-blocked]" group-title="🎬其它1080p",CNA (Singapore) (1080p) [Geo-blocked]
@@ -6597,8 +6137,6 @@ https://cnbc-live.akamaized.net/cnbc/master.m3u8
 https://freem3u.xyz/api/live/play.m3u8?vid=9855
 #EXTINF:-1 tvg-name="CNBC TV18 (1080p)" group-title="🎬其它1080p",CNBC TV18 (1080p)
 https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
-#EXTINF:-1 tvg-name="CNBC UK (1080p)" group-title="🎬其它1080p",CNBC UK (1080p)
-https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="CNBC-e (1080p)" group-title="🎬其它1080p",CNBC-e (1080p)
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 #EXTINF:-1 tvg-name="CNN Brasil (1080p)" group-title="🎬其它1080p",CNN Brasil (1080p)
@@ -6635,8 +6173,6 @@ https://5b622f07944df.streamlock.net/csat.tv/csat.smil/playlist.m3u8
 http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="CT24 (1080p)" group-title="🎬其它1080p",CT24 (1080p)
 http://88.212.15.50/live/test_ct24_hevc/playlist.m3u8
-#EXTINF:-1 tvg-name="CTT Canal 49 (1080p) [Not 24/7]" group-title="🎬其它1080p",CTT Canal 49 (1080p) [Not 24/7]
-https://cdnfox.hostlagarto.com/cct49/index.m3u8
 #EXTINF:-1 tvg-name="CTV 9 (1080p)" group-title="🎬其它1080p",CTV 9 (1080p)
 http://43.252.18.195:5080/live/streams/ctv9_hd_playlist.m3u8
 #EXTINF:-1 tvg-name="CTVN AKD Plus (1080p)" group-title="🎬其它1080p",CTVN AKD Plus (1080p)
@@ -6677,10 +6213,14 @@ http://15.204.246.24:8080/Canal13HD/index.m3u8
 https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 2 Gualeguay (1080p)" group-title="🎬其它1080p",Canal 2 Gualeguay (1080p)
 https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 2 Misiones (1080p)" group-title="🎬其它1080p",Canal 2 Misiones (1080p)
+https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
 #EXTINF:-1 tvg-name="Canal 2 Quellon (1080p) [Not 24/7]" group-title="🎬其它1080p",Canal 2 Quellon (1080p) [Not 24/7]
 https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 20 Villa Maria (1080p)" group-title="🎬其它1080p",Canal 20 Villa Maria (1080p)
 https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8
+#EXTINF:-1 tvg-name="Canal 21 TV (1080p)" group-title="🎬其它1080p",Canal 21 TV (1080p)
+https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 26 (Argentina) (1080p)" group-title="🎬其它1080p",Canal 26 (Argentina) (1080p)
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1 tvg-name="Canal 26 (Mexico) (1080p)" group-title="🎬其它1080p",Canal 26 (Mexico) (1080p)
@@ -6697,10 +6237,6 @@ https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
 http://45.5.118.152:8000/play/a03i/index.m3u8
 #EXTINF:-1 tvg-name="Canal 5 TV Cozumel (1080p)" group-title="🎬其它1080p",Canal 5 TV Cozumel (1080p)
 https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
-#EXTINF:-1 tvg-name="Canal 5 TV Max (1080p)" group-title="🎬其它1080p",Canal 5 TV Max (1080p)
-https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8
-#EXTINF:-1 tvg-name="Canal 6 Posadas (1080p)" group-title="🎬其它1080p",Canal 6 Posadas (1080p)
-https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 7 Neuquen (1080p)" group-title="🎬其它1080p",Canal 7 Neuquen (1080p)
 https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 7 Salta (1080p)" group-title="🎬其它1080p",Canal 7 Salta (1080p)
@@ -6809,6 +6345,8 @@ http://45.70.201.81:8000/play/a00p/index.m3u8
 http://15.204.246.24:8080/CHVHD/index.m3u8
 #EXTINF:-1 tvg-name="China Travel (1080p)" group-title="🎬其它1080p",China Travel (1080p)
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+#EXTINF:-1 tvg-name="Choluteca TV (1080p)" group-title="🎬其它1080p",Choluteca TV (1080p)
+https://s.emisoras.tv:8081/cholutecatv/index.m3u8
 #EXTINF:-1 tvg-name="Christian Youth Channel (CYC) (1080p)" group-title="🎬其它1080p",Christian Youth Channel (CYC) (1080p)
 http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Christian Youth Channel (CYC) (1080p)" group-title="🎬其它1080p",Christian Youth Channel (CYC) (1080p)
@@ -6831,8 +6369,6 @@ https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
 https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-name="Cine Western (Spain) (1080p)" group-title="🎬其它1080p",Cine Western (Spain) (1080p)
 https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
-#EXTINF:-1 tvg-name="Cine+ Classic (1080p)" group-title="🎬其它1080p",Cine+ Classic (1080p)
-https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
 #EXTINF:-1 tvg-name="Cinecanal (1080p)" group-title="🎬其它1080p",Cinecanal (1080p)
 http://15.204.246.24:8080/CinecanalHD/index.m3u8
 #EXTINF:-1 tvg-name="Cinema (Russia) (1080p)" group-title="🎬其它1080p",Cinema (Russia) (1080p)
@@ -6885,6 +6421,8 @@ http://45.70.201.81:8000/play/a014/index.m3u8
 https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
 #EXTINF:-1 tvg-name="Cool TV (1080p) [Not 24/7]" group-title="🎬其它1080p",Cool TV (1080p) [Not 24/7]
 https://stream.nasatv.com.mk/cooltv/hls/cooltv_live.m3u8
+#EXTINF:-1 tvg-name="Coral 39 (1080p) [Not 24/7]" group-title="🎬其它1080p",Coral 39 (1080p) [Not 24/7]
+https://hls.tvabierta.net/hls/039.m3u8
 #EXTINF:-1 tvg-name="Costa Noroeste TV (1080p) [Not 24/7]" group-title="🎬其它1080p",Costa Noroeste TV (1080p) [Not 24/7]
 https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8
 #EXTINF:-1 tvg-name="Cotubanama TV (1080p)" group-title="🎬其它1080p",Cotubanama TV (1080p)
@@ -6963,6 +6501,8 @@ https://cdn-live.dltv.ac.th/dltv13.m3u8
 https://cdn-live.dltv.ac.th/dltv14.m3u8
 #EXTINF:-1 tvg-name="DLTV 15 (1080p)" group-title="🎬其它1080p",DLTV 15 (1080p)
 https://cdn-live.dltv.ac.th/dltv15.m3u8
+#EXTINF:-1 tvg-name="DLTV 2 (1080p)" group-title="🎬其它1080p",DLTV 2 (1080p)
+https://cdn-live.dltv.ac.th/dltv02.m3u8
 #EXTINF:-1 tvg-name="DLTV 3 (1080p)" group-title="🎬其它1080p",DLTV 3 (1080p)
 https://cdn-live.dltv.ac.th/dltv03.m3u8
 #EXTINF:-1 tvg-name="DLTV 4 (1080p)" group-title="🎬其它1080p",DLTV 4 (1080p)
@@ -6975,6 +6515,8 @@ https://cdn-live.dltv.ac.th/dltv06.m3u8
 https://cdn-live.dltv.ac.th/dltv07.m3u8
 #EXTINF:-1 tvg-name="DLTV 8 (1080p)" group-title="🎬其它1080p",DLTV 8 (1080p)
 https://cdn-live.dltv.ac.th/dltv08.m3u8
+#EXTINF:-1 tvg-name="DLTV 9 (1080p)" group-title="🎬其它1080p",DLTV 9 (1080p)
+https://cdn-live.dltv.ac.th/dltv09.m3u8
 #EXTINF:-1 tvg-name="DMAX (Italy) (1080p)" group-title="🎬其它1080p",DMAX (Italy) (1080p)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
 #EXTINF:-1 tvg-name="DMF (1080p) [Not 24/7]" group-title="🎬其它1080p",DMF (1080p) [Not 24/7]
@@ -7001,8 +6543,6 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 #EXTINF:-1 tvg-name="DW Russian (1080p)" group-title="🎬其它1080p",DW Russian (1080p)
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
-#EXTINF:-1 tvg-name="Da Nang TV 1 (1080p) [Not 24/7]" group-title="🎬其它1080p",Da Nang TV 1 (1080p) [Not 24/7]
-https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8
 #EXTINF:-1 tvg-name="Da Vinci (1080p)" group-title="🎬其它1080p",Da Vinci (1080p)
 https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Dabanga TV (1080p)" group-title="🎬其它1080p",Dabanga TV (1080p)
@@ -7067,6 +6607,8 @@ http://45.171.64.30:6060/play/a032/index.m3u8
 http://181.224.200.5:2277/play/a00o/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Kids Latin America Chile (1080p)" group-title="🎬其它1080p",Discovery Kids Latin America Chile (1080p)
 http://38.224.231.176:8000/play/a01j/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Kids Latin America Colombia (1080p)" group-title="🎬其它1080p",Discovery Kids Latin America Colombia (1080p)
+http://38.134.250.110:8000/play/a003/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Theater Latin America (1080p)" group-title="🎬其它1080p",Discovery Theater Latin America (1080p)
 http://181.224.200.5:2277/play/a0bj/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Turbo (Italy) (1080p)" group-title="🎬其它1080p",Discovery Turbo (Italy) (1080p)
@@ -7157,8 +6699,6 @@ https://rpn.bozztv.com/ebstv/ebstv/index.m3u8
 https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8
 #EXTINF:-1 tvg-name="EET TV (1080p) [Not 24/7]" group-title="🎬其它1080p",EET TV (1080p) [Not 24/7]
 https://eu.streamjo.com/eetlive/eettv.m3u8
-#EXTINF:-1 tvg-name="EL DEBER (1080p)" group-title="🎬其它1080p",EL DEBER (1080p)
-https://master.tucableip.com/eldebertv/index.m3u8
 #EXTINF:-1 tvg-name="ENA Channel (1080p)" group-title="🎬其它1080p",ENA Channel (1080p)
 https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8
 #EXTINF:-1 tvg-name="ERT Cosmos (1080p)" group-title="🎬其它1080p",ERT Cosmos (1080p)
@@ -7217,8 +6757,6 @@ https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8
 https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Economy Channel (1080p)" group-title="🎬其它1080p",Economy Channel (1080p)
 https://r.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="Ecos Canal 57 (1080p) [Not 24/7]" group-title="🎬其它1080p",Ecos Canal 57 (1080p) [Not 24/7]
-https://2-fss-2.streamhoster.com/pl_138/206532-6829872-1/playlist.m3u8
 #EXTINF:-1 tvg-name="Ecuavisa Guayaquil (1080p) [Not 24/7]" group-title="🎬其它1080p",Ecuavisa Guayaquil (1080p) [Not 24/7]
 https://dai.google.com/linear/hls/event/GyPkTVDZSXGhpOvxPK7m2g/master.m3u8
 #EXTINF:-1 tvg-name="Edessa TV (1080p)" group-title="🎬其它1080p",Edessa TV (1080p)
@@ -7265,6 +6803,8 @@ https://5eaccbab48461.streamlock.net:1936/8074/8074/playlist.m3u8
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a5e9aebd-1df4-4e56-be4f-33a891756f9b/manifest.m3u8
 #EXTINF:-1 tvg-name="Enlace (1080p)" group-title="🎬其它1080p",Enlace (1080p)
 http://45.5.117.57:8999/play/a01c/index.m3u8
+#EXTINF:-1 tvg-name="Enlace Television (1080p)" group-title="🎬其它1080p",Enlace Television (1080p)
+http://181.78.12.119:16123/play/ch33/index.m3u8
 #EXTINF:-1 tvg-name="Enterate RD (1080p) [Not 24/7]" group-title="🎬其它1080p",Enterate RD (1080p) [Not 24/7]
 https://5790d294af2dc.streamlock.net/enteraterd/enteraterd/playlist.m3u8
 #EXTINF:-1 tvg-name="Entertainment Tonight (1080p)" group-title="🎬其它1080p",Entertainment Tonight (1080p)
@@ -7355,8 +6895,6 @@ https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fuel
 https://amg01074-fueltv-amg01074c1-firetv-us-3150.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="FUSION TV (1080p)" group-title="🎬其它1080p",FUSION TV (1080p)
 https://edge20.vedge.infomaniak.com/livecast/ik:fusiontv/manifest.m3u8
-#EXTINF:-1 tvg-name="FUTV (1080p)" group-title="🎬其它1080p",FUTV (1080p)
-http://45.228.234.9:8000/play/a06o/index.m3u8
 #EXTINF:-1 tvg-name="FX Latin America (1080p)" group-title="🎬其它1080p",FX Latin America (1080p)
 http://15.204.246.24:8080/FXHD/index.m3u8
 #EXTINF:-1 tvg-name="FX Latin America (1080p)" group-title="🎬其它1080p",FX Latin America (1080p)
@@ -7467,6 +7005,8 @@ https://funradiovisionhd.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manif
 http://23.237.104.106:8080/USA_FUSE/index.m3u8
 #EXTINF:-1 tvg-name="Futbol (1080p)" group-title="🎬其它1080p",Futbol (1080p)
 http://185.121.1.163:8083/FootballHD/index.m3u8
+#EXTINF:-1 tvg-name="Futbol TV (1080p)" group-title="🎬其它1080p",Futbol TV (1080p)
+http://stream3.cinerama.uz/1010/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Future TV (1080p)" group-title="🎬其它1080p",Future TV (1080p)
 https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="GEB Network KBPX-LD (1080p)" group-title="🎬其它1080p",GEB Network KBPX-LD (1080p)
@@ -7639,6 +7179,8 @@ https://amg00353-lionsgatestudios-amg00353c3-vizio-us-802.playouts.now.amagi.tv/
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cff3309e-ded1-40dd-a6dc-e3a6d0a92d72/manifest.m3u8
 #EXTINF:-1 tvg-name="Heritage+ (1080p)" group-title="🎬其它1080p",Heritage+ (1080p)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e4523706-f2a8-4b0f-b081-40fe59a46f81/manifest.m3u8
+#EXTINF:-1 tvg-name="Hevizi TV (1080p)" group-title="🎬其它1080p",Hevizi TV (1080p)
+https://cloudfront44.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="Hi-YAH! (1080p)" group-title="🎬其它1080p",Hi-YAH! (1080p)
 https://linear-59.frequency.stream/dist/plex/59/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-name="Hidabroot (1080p)" group-title="🎬其它1080p",Hidabroot (1080p)
@@ -7825,8 +7367,6 @@ https://5f22d76e220e1.streamlock.net/iuniortv/iuniortv/chunklist_w774879328.m3u8
 http://88.212.7.14/live/izaura/index.m3u8
 #EXTINF:-1 tvg-name="Izvestia (1080p)" group-title="🎬其它1080p",Izvestia (1080p)
 http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
-#EXTINF:-1 tvg-name="JARABACOA TV (1080p) [Not 24/7]" group-title="🎬其它1080p",JARABACOA TV (1080p) [Not 24/7]
-https://streaming.jarabacoatv.com/Jarabacoa_tv/playlist.m3u8
 #EXTINF:-1 tvg-name="JBN TV (1080p)" group-title="🎬其它1080p",JBN TV (1080p)
 https://tv.webmedialive.com/jbn_live/enlace/playlist.m3u8
 #EXTINF:-1 tvg-name="JC1 (1080p)" group-title="🎬其它1080p",JC1 (1080p)
@@ -7949,6 +7489,8 @@ http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
 https://stream.logichost.in/kannurvision/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Kent Turk (1080p) [Not 24/7]" group-title="🎬其它1080p",Kent Turk (1080p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8
+#EXTINF:-1 tvg-name="Kerala Today TV (1080p)" group-title="🎬其它1080p",Kerala Today TV (1080p)
+https://live.skystream.in/live/krlatoday/index.m3u8
 #EXTINF:-1 tvg-name="Kerman TV (1080p)" group-title="🎬其它1080p",Kerman TV (1080p)
 https://ncdn.telewebion.ir/kerman/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Khozestan TV (1080p)" group-title="🎬其它1080p",Khozestan TV (1080p)
@@ -8079,8 +7621,6 @@ http://190.93.224.42/LATINA/index.m3u8
 http://45.171.108.253:8888/LATINA/index.m3u8
 #EXTINF:-1 tvg-name="Latina Noticias 24/7 (1080p)" group-title="🎬其它1080p",Latina Noticias 24/7 (1080p)
 https://dai.google.com/linear/hls/event/oYQGDqEGTmGdHE_fz9oLlg/master.m3u8
-#EXTINF:-1 tvg-name="Latino Channel TV (1080p)" group-title="🎬其它1080p",Latino Channel TV (1080p)
-https://cdn.vegasplus.us/vegas/latch/playlist.m3u8
 #EXTINF:-1 tvg-name="Latino Classic TV (1080p)" group-title="🎬其它1080p",Latino Classic TV (1080p)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d419a88-a62c-496f-b8a1-984e746f8259/manifest.m3u8
 #EXTINF:-1 tvg-name="Lausitzwelle (1080p)" group-title="🎬其它1080p",Lausitzwelle (1080p)
@@ -8089,8 +7629,6 @@ https://h056.video-stream-hosting.de/easycast11-live/_definst_/mp4:livestreamhd2
 https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8
 #EXTINF:-1 tvg-name="Lego Channel (1080p)" group-title="🎬其它1080p",Lego Channel (1080p)
 https://dltiqboxjw21d.cloudfront.net/index.m3u8
-#EXTINF:-1 tvg-name="Lepanto TV (1080p)" group-title="🎬其它1080p",Lepanto TV (1080p)
-https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 #EXTINF:-1 tvg-name="Lietuvos Rytas TV (1080p)" group-title="🎬其它1080p",Lietuvos Rytas TV (1080p)
 https://live.lietuvosryto.tv/live/hls/eteris.m3u8
 #EXTINF:-1 tvg-name="Lifetime Latin America Mexico (1080p)" group-title="🎬其它1080p",Lifetime Latin America Mexico (1080p)
@@ -8281,8 +7819,6 @@ https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="MakroDigital Television (1080p)" group-title="🎬其它1080p",MakroDigital Television (1080p)
 http://205.235.6.29:8000/play/a0wp/index.m3u8
-#EXTINF:-1 tvg-name="Malappuram Cable Vision (1080p)" group-title="🎬其它1080p",Malappuram Cable Vision (1080p)
-http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8
 #EXTINF:-1 tvg-name="Mama Benz TV (1080p)" group-title="🎬其它1080p",Mama Benz TV (1080p)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65f99e10-8d57-460a-a6be-731d90cfe7b1/manifest.m3u8
 #EXTINF:-1 tvg-name="Mana Church Online (1080p) [Not 24/7]" group-title="🎬其它1080p",Mana Church Online (1080p) [Not 24/7]
@@ -8551,6 +8087,8 @@ https://jmp2.uk/stvp-IN46000140Q
 https://jmp2.uk/stvp-IN460001373
 #EXTINF:-1 tvg-name="NH Tamil Gold (1080p)" group-title="🎬其它1080p",NH Tamil Gold (1080p)
 https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf
+#EXTINF:-1 tvg-name="NHK World-Japan (1080p)" group-title="🎬其它1080p",NHK World-Japan (1080p)
+https://cdn.pishow.tv/ott/live/455/master.m3u8
 #EXTINF:-1 tvg-name="NHL (1080p)" group-title="🎬其它1080p",NHL (1080p)
 https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playlist.m3u8
 #EXTINF:-1 tvg-name="NHL Network (1080p)" group-title="🎬其它1080p",NHL Network (1080p)
@@ -8569,6 +8107,8 @@ https://fms.nrwision.de/live/ngrp:livestreamHD.stream/playlist.m3u8
 https://legitpro.co.in/nsc9/index.m3u8
 #EXTINF:-1 tvg-name="NSTV (1080p)" group-title="🎬其它1080p",NSTV (1080p)
 https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8
+#EXTINF:-1 tvg-name="NTK TV (1080p) [Not 24/7]" group-title="🎬其它1080p",NTK TV (1080p) [Not 24/7]
+https://stream.ntktv.ua/s/ntk/ntk.m3u8
 #EXTINF:-1 tvg-name="NTN24 (1080p)" group-title="🎬其它1080p",NTN24 (1080p)
 https://stream1.bitred.cl/ntn24/index.m3u8
 #EXTINF:-1 tvg-name="NTS (1080p) [Not 24/7]" group-title="🎬其它1080p",NTS (1080p) [Not 24/7]
@@ -8637,16 +8177,10 @@ https://jmp2.uk/stvp-IN4000012ML
 https://jmp2.uk/stvp-IN300083R1
 #EXTINF:-1 tvg-name="News State UP & UK (1080p)" group-title="🎬其它1080p",News State UP & UK (1080p)
 https://jmp2.uk/stvp-IN3000846P
-#EXTINF:-1 tvg-name="News12 Bronx (1080p) [Geo-blocked]" group-title="🎬其它1080p",News12 Bronx (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https
 #EXTINF:-1 tvg-name="News12 New York (1080p)" group-title="🎬其它1080p",News12 New York (1080p)
 https://cda7bae2.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTmV3czEyTmV3WW9ya19ITFM/playlist.m3u8
-#EXTINF:-1 tvg-name="News12+ Hudson Valley (1080p) [Geo-blocked]" group-title="🎬其它1080p",News12+ Hudson Valley (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_WC_A1/index_new.m3u8
 #EXTINF:-1 tvg-name="News12+ Long Island (1080p) [Geo-blocked]" group-title="🎬其它1080p",News12+ Long Island (1080p) [Geo-blocked]
 https://mdc4.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8
-#EXTINF:-1 tvg-name="News12+ New York (1080p) [Geo-blocked]" group-title="🎬其它1080p",News12+ New York (1080p) [Geo-blocked]
-https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8
 #EXTINF:-1 tvg-name="News24 (1080p)" group-title="🎬其它1080p",News24 (1080p)
 https://skynewsau-live-premium.akamaized.net/hls/live/2105299/skynews/live.m3u8
 #EXTINF:-1 tvg-name="News9Live (1080p)" group-title="🎬其它1080p",News9Live (1080p)
@@ -8699,8 +8233,6 @@ http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 #EXTINF:-1 tvg-name="Novelisima (1080p)" group-title="🎬其它1080p",Novelisima (1080p)
 http://138.59.177.78:9999/play/a0gg/index.m3u8
-#EXTINF:-1 tvg-name="Novorossiya TV (1080p) [Geo-blocked]" group-title="🎬其它1080p",Novorossiya TV (1080p) [Geo-blocked]
-http://31.131.139.253:9002/novoros/index.m3u8
 #EXTINF:-1 tvg-name="Novosadska TV (1080p)" group-title="🎬其它1080p",Novosadska TV (1080p)
 https://live.novosadska.tv/hls/mystream.m3u8
 #EXTINF:-1 tvg-name="Now 14 (1080p)" group-title="🎬其它1080p",Now 14 (1080p)
@@ -8755,8 +8287,6 @@ https://oberpfalztv.iptv-playoutcenter.de/oberpfalztv/oberpfalztv.stream_1/playl
 https://ncdn.telewebion.ir/ofogh/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Okhota i rybalka (1080p)" group-title="🎬其它1080p",Okhota i rybalka (1080p)
 https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Oli TV (Chile) (1080p)" group-title="🎬其它1080p",Oli TV (Chile) (1080p)
-https://v4.tustreaming.cl/retroplaytv/index.m3u8
 #EXTINF:-1 tvg-name="Oli TV (India) (1080p)" group-title="🎬其它1080p",Oli TV (India) (1080p)
 https://hlslive.olidigital.in/olitv/olitv/index.m3u8
 #EXTINF:-1 tvg-name="Oman Sports TV (1080p) [Not 24/7]" group-title="🎬其它1080p",Oman Sports TV (1080p) [Not 24/7]
@@ -8789,8 +8319,6 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="One TV E-School Cambodia (1080p)" group-title="🎬其它1080p",One TV E-School Cambodia (1080p)
 http://49.156.33.114:5080/live/streams/elearning.playlist.m3u8
-#EXTINF:-1 tvg-name="Oplot TV SD (1080p) [Geo-blocked]" group-title="🎬其它1080p",Oplot TV SD (1080p) [Geo-blocked]
-http://31.131.139.253:9002/oplot_hd/index.m3u8
 #EXTINF:-1 tvg-name="Outdoor America (1080p)" group-title="🎬其它1080p",Outdoor America (1080p)
 https://d1e354daam8g5r.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-name="OuterSphere (1080p)" group-title="🎬其它1080p",OuterSphere (1080p)
@@ -8823,6 +8351,8 @@ https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u
 https://d3hqevbyoxtkoi.cloudfront.net/PBS_Travel.m3u8
 #EXTINF:-1 tvg-name="PGA Tour (1080p)" group-title="🎬其它1080p",PGA Tour (1080p)
 https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-name="PI MEDIA TV (1080p)" group-title="🎬其它1080p",PI MEDIA TV (1080p)
+https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8
 #EXTINF:-1 tvg-name="PMC Royale (1080p)" group-title="🎬其它1080p",PMC Royale (1080p)
 https://pmcrohls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="PRO TV HD (1080p)" group-title="🎬其它1080p",PRO TV HD (1080p)
@@ -8883,8 +8413,6 @@ https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8
 https://streams2.sofast.tv/WiseM3U8_26/sofast/cleanhls/master.m3u8
 #EXTINF:-1 tvg-name="Peer TV Sudtirol (1080p)" group-title="🎬其它1080p",Peer TV Sudtirol (1080p)
 https://iptv.peer.biz/live/peertv.m3u8
-#EXTINF:-1 tvg-name="People Are Awesome (1080p)" group-title="🎬其它1080p",People Are Awesome (1080p)
-https://mumbai-edge.smartplaytv.in/PeopleAreAwesome/index.m3u8
 #EXTINF:-1 tvg-name="Pershyi (1080p)" group-title="🎬其它1080p",Pershyi (1080p)
 https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 #EXTINF:-1 tvg-name="Perviy Informationniy HD (1080p)" group-title="🎬其它1080p",Perviy Informationniy HD (1080p)
@@ -8953,8 +8481,6 @@ https://amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv/playlist.m3
 https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="PowerTurk Slow (1080p)" group-title="🎬其它1080p",PowerTurk Slow (1080p)
 https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="PowerTurk Taptaze (1080p)" group-title="🎬其它1080p",PowerTurk Taptaze (1080p)
-https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Powertube TV (1080p)" group-title="🎬其它1080p",Powertube TV (1080p)
 https://streams2.sofast.tv/powertube_live/master.m3u8
 #EXTINF:-1 tvg-name="Pravasi Channel (1080p)" group-title="🎬其它1080p",Pravasi Channel (1080p)
@@ -9027,6 +8553,10 @@ https://653db23c.wurl.com/v1/qvc_samsung/vizio_us/latest/main/hls/playlist.m3u8
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
 #EXTINF:-1 tvg-name="Qatar TV The Holy Quran (1080p)" group-title="🎬其它1080p",Qatar TV The Holy Quran (1080p)
 https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8
+#EXTINF:-1 tvg-name="Qatar Television (1080p)" group-title="🎬其它1080p",Qatar Television (1080p)
+https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Qatar Television 2 (1080p)" group-title="🎬其它1080p",Qatar Television 2 (1080p)
+https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Qazaqstan (1080p)" group-title="🎬其它1080p",Qazaqstan (1080p)
 https://vs137.vcdn.biz/6aa0d03eb8d337c5a12c8275477af53a_megogo/live/hls/b/700_2490_4000/u_sid/0/o/229009131/rsid/15fbd560-a86a-45ca-8058-baf9f5f61c8e/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/45.80.208.174*asn/u_srvc/84416/u_did/web_MjE7M10AtBKsWN3CHzhzNBgiG7LkULPx/type.live/chunklist-sid8840242905769027046-b4000000.m3u8
 #EXTINF:-1 tvg-name="Qazaqstan International (1080p)" group-title="🎬其它1080p",Qazaqstan International (1080p)
@@ -9131,8 +8661,6 @@ http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
 https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/index.m3u8
 #EXTINF:-1 tvg-name="RTV Noord Extra (1080p) [Not 24/7]" group-title="🎬其它1080p",RTV Noord Extra (1080p) [Not 24/7]
 https://media.rtvnoord.nl/live/rtvnoord/extra/index.m3u8
-#EXTINF:-1 tvg-name="RTV Novi Pazar (1080p)" group-title="🎬其它1080p",RTV Novi Pazar (1080p)
-https://tv.rtvnp.rs/stream.m3u8
 #EXTINF:-1 tvg-name="RTV Nuble (1080p)" group-title="🎬其它1080p",RTV Nuble (1080p)
 https://tv.arkeo.cl:1936/canalrtv/canalrtv/playlist.m3u8
 #EXTINF:-1 tvg-name="RTV Rijnmond (1080p)" group-title="🎬其它1080p",RTV Rijnmond (1080p)
@@ -9173,8 +8701,6 @@ https://panel2.videocontentstreaming.com/live/4fd37e086394ac7e11a87acbc55e8f91.m
 https://radiojnd.cdn.hostin.cc/radiojnd/playlist.m3u8
 #EXTINF:-1 tvg-name="Radio Javan TV (1080p)" group-title="🎬其它1080p",Radio Javan TV (1080p)
 https://rjtvhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Radio Norba TV (1080p)" group-title="🎬其它1080p",Radio Norba TV (1080p)
-https://stream12.xdevel.com/video0s975885-2349/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-name="Radio Onda Digital (1080p)" group-title="🎬其它1080p",Radio Onda Digital (1080p)
 https://live.ondadigitaltv.com/RADIOODTV/index.m3u8
 #EXTINF:-1 tvg-name="Radio SWH TV (1080p)" group-title="🎬其它1080p",Radio SWH TV (1080p)
@@ -9349,6 +8875,8 @@ https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8
 https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8
 #EXTINF:-1 tvg-name="Ryan and Friends (1080p)" group-title="🎬其它1080p",Ryan and Friends (1080p)
 https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Rybalka (1080p)" group-title="🎬其它1080p",Rybalka (1080p)
+https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-name="S1 (1080p) [Not 24/7]" group-title="🎬其它1080p",S1 (1080p) [Not 24/7]
 https://sitv.ru/hls/stv.m3u8
 #EXTINF:-1 tvg-name="SABC Lehae (1080p) [Geo-blocked]" group-title="🎬其它1080p",SABC Lehae (1080p) [Geo-blocked]
@@ -9491,14 +9019,14 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d91
 http://168.196.127.137:6001/play/a04y/index.m3u8
 #EXTINF:-1 tvg-name="Senato TV (1080p)" group-title="🎬其它1080p",Senato TV (1080p)
 https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
+#EXTINF:-1 tvg-name="Sensacion Costa (1080p)" group-title="🎬其它1080p",Sensacion Costa (1080p)
+https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
 #EXTINF:-1 tvg-name="Senses TV (1080p)" group-title="🎬其它1080p",Senses TV (1080p)
 http://31.14.41.69:8080/hls/sensesonline/index.m3u8
 #EXTINF:-1 tvg-name="Sercem TV (1080p)" group-title="🎬其它1080p",Sercem TV (1080p)
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 #EXTINF:-1 tvg-name="Setanta Sports 3 (1080p)" group-title="🎬其它1080p",Setanta Sports 3 (1080p)
 http://85.117.61.84/setanta3/index.m3u8
-#EXTINF:-1 tvg-name="Setanta Sports+ Georgia (1080p)" group-title="🎬其它1080p",Setanta Sports+ Georgia (1080p)
-http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 tvg-name="Sever (1080p)" group-title="🎬其它1080p",Sever (1080p)
 https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Sevimli TV (1080p)" group-title="🎬其它1080p",Sevimli TV (1080p)
@@ -9537,8 +9065,6 @@ http://190.122.104.210:5080/LiveApp/streams/sitv2.m3u8
 https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
 #EXTINF:-1 tvg-name="Silk Way Cinema (1080p) [Geo-blocked]" group-title="🎬其它1080p",Silk Way Cinema (1080p) [Geo-blocked]
 https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
-#EXTINF:-1 tvg-name="Sistema Michoacano de TV (1080p) [Not 24/7]" group-title="🎬其它1080p",Sistema Michoacano de TV (1080p) [Not 24/7]
-https://s5.mexside.net:1936/enlinea/enlinea/playlist.m3u8
 #EXTINF:-1 tvg-name="Sivan TV (1080p)" group-title="🎬其它1080p",Sivan TV (1080p)
 http://sivantv.livebox.co.in/sivantvhls/sivan.m3u8
 #EXTINF:-1 tvg-name="Sky News Arabia (1080p)" group-title="🎬其它1080p",Sky News Arabia (1080p)
@@ -9547,8 +9073,6 @@ https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/ind
 https://stream.skynewsarabia.com/ott/ott.m3u8
 #EXTINF:-1 tvg-name="Sky News Arabia Vertical (1080p)" group-title="🎬其它1080p",Sky News Arabia Vertical (1080p)
 https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8
-#EXTINF:-1 tvg-name="Sky Sports 1 (1080p)" group-title="🎬其它1080p",Sky Sports 1 (1080p)
-http://45.228.234.9:8000/play/a06b/index.m3u8
 #EXTINF:-1 tvg-name="Smotrim 100% Fakty (1080p)" group-title="🎬其它1080p",Smotrim 100% Fakty (1080p)
 https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
 #EXTINF:-1 tvg-name="Smotrim 100% Gorkogo (1080p)" group-title="🎬其它1080p",Smotrim 100% Gorkogo (1080p)
@@ -9633,14 +9157,10 @@ https://aka-live1050.delivery.roku.com/7572d640-7373-4137-8b14-a3afff395349/t2-o
 https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-name="Stingray Classica (1080p)" group-title="🎬其它1080p",Stingray Classica (1080p)
 https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-name="Stingray Cozy Cafe (1080p)" group-title="🎬其它1080p",Stingray Cozy Cafe (1080p)
-https://aka-live1050.delivery.roku.com/372c813e-1fb9-41d4-a4d0-5fbd803659c5/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-name="Stingray Easy Listening (1080p)" group-title="🎬其它1080p",Stingray Easy Listening (1080p)
 https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-name="Stingray Everything '80s (1080p)" group-title="🎬其它1080p",Stingray Everything '80s (1080p)
 https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-name="Stingray Flashback 70's (1080p)" group-title="🎬其它1080p",Stingray Flashback 70's (1080p)
-https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-name="Stingray Hit List (1080p)" group-title="🎬其它1080p",Stingray Hit List (1080p)
 https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-name="Stingray Holiday Hits (1080p)" group-title="🎬其它1080p",Stingray Holiday Hits (1080p)
@@ -9677,10 +9197,14 @@ https://lotus.stingray.com/manifest/ose-190ads-montreal/samsungtvplus/master.m3u
 https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="StreamForce 360 (1080p)" group-title="🎬其它1080p",StreamForce 360 (1080p)
 https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/16.m3u8
+#EXTINF:-1 tvg-name="Streekstad Central (1080p)" group-title="🎬其它1080p",Streekstad Central (1080p)
+https://videostreams.streekstadcentraal.nl/hls/streekstad_alkmaar/streekstad_alkmaar.m3u8
 #EXTINF:-1 tvg-name="Strongman Champions League (1080p)" group-title="🎬其它1080p",Strongman Champions League (1080p)
 https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Stryk TV (1080p)" group-title="🎬其它1080p",Stryk TV (1080p)
 https://fffffff110156200.tvustream.com:8298/ryfy.m3u8
+#EXTINF:-1 tvg-name="StuBru (1080p)" group-title="🎬其它1080p",StuBru (1080p)
+https://live.vrtcdn.be/groupb/live/450aa9d1-7173-47f3-aaaa-9701426f8ddd/live.isml/.m3u8
 #EXTINF:-1 tvg-name="Studio Rheden (1080p)" group-title="🎬其它1080p",Studio Rheden (1080p)
 https://stream.studiorhedenlive.nl/hlstv/stream.m3u8
 #EXTINF:-1 tvg-name="Studio Universal Latin America (1080p)" group-title="🎬其它1080p",Studio Universal Latin America (1080p)
@@ -9749,14 +9273,14 @@ https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8
 https://prx-y5cf8.mediatool.tv/playout/tbn-abr67/index.m3u8
 #EXTINF:-1 tvg-name="TBN UK (1080p)" group-title="🎬其它1080p",TBN UK (1080p)
 https://live-tbn-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/tbn-live/manifest.m3u8
-#EXTINF:-1 tvg-name="TC Television (1080p)" group-title="🎬其它1080p",TC Television (1080p)
-http://45.224.97.181:9999/TC/index.m3u8
 #EXTINF:-1 tvg-name="TCM 10 HD (1080p)" group-title="🎬其它1080p",TCM 10 HD (1080p)
 https://live.tcm10.com.br/tcm10hd/stream.m3u8
 #EXTINF:-1 tvg-name="TCM Latin America Chile (1080p)" group-title="🎬其它1080p",TCM Latin America Chile (1080p)
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="TCM Latin America South (1080p)" group-title="🎬其它1080p",TCM Latin America South (1080p)
 http://45.171.64.30:6060/play/a014/index.m3u8
+#EXTINF:-1 tvg-name="TCT (1080p)" group-title="🎬其它1080p",TCT (1080p)
+https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8
 #EXTINF:-1 tvg-name="TCT (1080p)" group-title="🎬其它1080p",TCT (1080p)
 https://d16yptpbiuldtt.cloudfront.net/0b4ebb8be00f40ee83c024f661a85dcd/index.m3u8
 #EXTINF:-1 tvg-name="TED (1080p)" group-title="🎬其它1080p",TED (1080p)
@@ -9771,6 +9295,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="TFX (1080p)" group-title="🎬其它1080p",TFX (1080p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="TG4 (1080p)" group-title="🎬其它1080p",TG4 (1080p)
+https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODQxOTYyMTMxMTIifQ.Co2xR3kmJBoxTaFTpwU0b37lJ05vNt-y32-SwfM26EA/chunklist.m3u8
 #EXTINF:-1 tvg-name="TJC (1080p)" group-title="🎬其它1080p",TJC (1080p)
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8
 #EXTINF:-1 tvg-name="TJK TV (1080p)" group-title="🎬其它1080p",TJK TV (1080p)
@@ -9943,8 +9469,6 @@ http://217.173.176.107:1935/live/tvk.stream/playlist.m3u8
 https://live-ch1.trwam.cf.insyscd.net/out/v1/b99041a282774d4a8fe84a54243af5de/trwamtv-live-ch1.mpd
 #EXTINF:-1 tvg-name="TV UFOP (1080p)" group-title="🎬其它1080p",TV UFOP (1080p)
 https://app.tvufop.com.br/hls/tvufop.m3u8
-#EXTINF:-1 tvg-name="TV UG (1080p) [Not 24/7]" group-title="🎬其它1080p",TV UG (1080p) [Not 24/7]
-https://5ca3e84a76d30.streamlock.net/universidadgto/videouniversidadgto/playlist.m3u8
 #EXTINF:-1 tvg-name="TV from the Danish Parliament (1080p) [Not 24/7]" group-title="🎬其它1080p",TV from the Danish Parliament (1080p) [Not 24/7]
 https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8
 #EXTINF:-1 tvg-name="TV1.KG (1080p)" group-title="🎬其它1080p",TV1.KG (1080p)
@@ -9953,8 +9477,6 @@ http://212.2.225.30:1935/live/site.stream/playlist.m3u8
 http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 tvg-name="TV27 News (1080p)" group-title="🎬其它1080p",TV27 News (1080p)
 https://stream.ottlive.co.in/tv27/index.m3u8
-#EXTINF:-1 tvg-name="TV30 India (1080p)" group-title="🎬其它1080p",TV30 India (1080p)
-https://stream.tv30bharat.com/hls/shree/bhattji.m3u8
 #EXTINF:-1 tvg-name="TV38 Sudost-Niedersachen (1080p)" group-title="🎬其它1080p",TV38 Sudost-Niedersachen (1080p)
 https://h057.video-stream-hosting.de/tv38-live/_definst_/smil:livestream.smil/playlist.m3u8?ref=
 #EXTINF:-1 tvg-name="TV4 La Vall (1080p)" group-title="🎬其它1080p",TV4 La Vall (1080p)
@@ -9987,8 +9509,6 @@ https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
 http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-name="TVE Internacional America HD (1080p) [Geo-blocked]" group-title="🎬其它1080p",TVE Internacional America HD (1080p) [Geo-blocked]
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
-#EXTINF:-1 tvg-name="TVE RS (1080p)" group-title="🎬其它1080p",TVE RS (1080p)
-https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8
 #EXTINF:-1 tvg-name="TVE Star HD (1080p)" group-title="🎬其它1080p",TVE Star HD (1080p)
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
 #EXTINF:-1 tvg-name="TVK SMNT (1080p)" group-title="🎬其它1080p",TVK SMNT (1080p)
@@ -10137,6 +9657,8 @@ https://televisioncaribe.com/index.m3u8
 https://cdn318.fractalmedia.es/318/live/hls/tvc/master.m3u8
 #EXTINF:-1 tvg-name="Television Metropolis 19.1 (1080p) [Not 24/7]" group-title="🎬其它1080p",Television Metropolis 19.1 (1080p) [Not 24/7]
 https://5e85d90130e77.streamlock.net/6028/6028/playlist.m3u8
+#EXTINF:-1 tvg-name="Television Metropolis 19.2 (1080p) [Not 24/7]" group-title="🎬其它1080p",Television Metropolis 19.2 (1080p) [Not 24/7]
+https://5e85d90130e77.streamlock.net/6014/6014/playlist.m3u8
 #EXTINF:-1 tvg-name="Television Olanchana (1080p)" group-title="🎬其它1080p",Television Olanchana (1080p)
 https://viewhn.com/canal30/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Television Tarapoto (1080p)" group-title="🎬其它1080p",Television Tarapoto (1080p)
@@ -10205,6 +9727,8 @@ https://thefirst-oando.amagi.tv/playlist.m3u8
 https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="The Hill TV (1080p)" group-title="🎬其它1080p",The Hill TV (1080p)
 https://linear-1178.frequency.stream/mt/vizio/1178/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-name="The Indonesia Channel (1080p)" group-title="🎬其它1080p",The Indonesia Channel (1080p)
+https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
 #EXTINF:-1 tvg-name="The Jamie Oliver Channel (1080p)" group-title="🎬其它1080p",The Jamie Oliver Channel (1080p)
 https://d3i68hpvh19xjd.cloudfront.net/JamieOliver_GB.m3u8
 #EXTINF:-1 tvg-name="The Jungle Book (1080p)" group-title="🎬其它1080p",The Jungle Book (1080p)
@@ -10221,6 +9745,8 @@ https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
 https://tgn.bozztv.com/watc57/watc57-2/watc57-2/index.m3u8
 #EXTINF:-1 tvg-name="The Retro Channel (1080p) [Not 24/7]" group-title="🎬其它1080p",The Retro Channel (1080p) [Not 24/7]
 https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
+#EXTINF:-1 tvg-name="The Unmute (1080p)" group-title="🎬其它1080p",The Unmute (1080p)
+https://stream.ottlive.co.in/unmute/index.m3u8
 #EXTINF:-1 tvg-name="The Voice TV (1080p)" group-title="🎬其它1080p",The Voice TV (1080p)
 https://legitpro.co.in/thevoicetv/thevoicetv/index.m3u8
 #EXTINF:-1 tvg-name="The Walking Dead Universe (1080p)" group-title="🎬其它1080p",The Walking Dead Universe (1080p)
@@ -10383,8 +9909,6 @@ https://stream8.cinerama.uz/1015/tracks-v1a1/playlist.m3u8
 http://186.148.196.100:8000/play/a02z
 #EXTINF:-1 tvg-name="V gostyakh u skazki (1080p)" group-title="🎬其它1080p",V gostyakh u skazki (1080p)
 https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="VB Media TV (1080p)" group-title="🎬其它1080p",VB Media TV (1080p)
-https://capomo01-enitv.eninetworks.com/locales_vbmedia_publico/index.m3u8
 #EXTINF:-1 tvg-name="VBC News (1080p)" group-title="🎬其它1080p",VBC News (1080p)
 https://live.skystream.in/live/vbcthdpza/index.m3u8
 #EXTINF:-1 tvg-name="VEJA+ TV (1080p)" group-title="🎬其它1080p",VEJA+ TV (1080p)
@@ -10505,8 +10029,6 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/wltv/wltv.isml/hls/wltv.m3u
 https://d368vp0qqzvkid.cloudfront.net/11603/88889709/hls/master.m3u8?ads.xumo_channelId=88889709a&ads.xumo_ifaType=&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY
 #EXTINF:-1 tvg-name="WOS (1080p)" group-title="🎬其它1080p",WOS (1080p)
 https://ms2.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="WOX TV (1080p)" group-title="🎬其它1080p",WOX TV (1080p)
-https://tuvideoonline.com.ar:3332/live/xlevelmedialive.m3u8
 #EXTINF:-1 tvg-name="WPXI-DT1 (1080p)" group-title="🎬其它1080p",WPXI-DT1 (1080p)
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-wpxibreaking-ono/playlist.m3u8
 #EXTINF:-1 tvg-name="WRC-DT1 (1080p)" group-title="🎬其它1080p",WRC-DT1 (1080p)
