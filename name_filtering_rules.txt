@@ -11,6 +11,7 @@ BeIN Sports
 BEK TV
 Bloomberg
 Camp
+CBC
 CBS
 CityNews
 FOX
