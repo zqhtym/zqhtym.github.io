@@ -1,3 +1,6 @@
+https://iptv-org.github.io/iptv/countries/ca.m3u
+https://iptv-org.github.io/iptv/languages/fra.m3u
+https://iptv-org.github.io/iptv/languages/zho.m3u
 http://210.245.166.84:1299/live/live.txt
 http://210.245.166.84:1299/live/live1.txt
 https://5266.kstore.space/xiangxichuanshuo.txt
