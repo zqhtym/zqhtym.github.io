@@ -26,6 +26,7 @@ from concurrent.futures.process import BrokenProcessPool
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
+from urllib.parse import urlsplit
 
 import numpy as np
 
@@ -38,18 +39,19 @@ WIDTH, HEIGHT = 1280, 720
 GRAB_TIMEOUT = 30         # 单个源取帧的时长上限（秒）
 RECHECK_GAPS = (600, 300) # 判为异常的，隔多少秒再查一次，每次都异常才去掉
 
-MIN_GROUP = 5             # 同名源至少有几个能取到画面，才拿来互相比较
+MIN_GROUP = 5             # 同名源至少有几个能取到画面，才拿来互相比较；比对台标时还要来自这么多家服务器
 MIN_AGREE = 0.6           # 至少这个比例的同名源台标一致，样板才可信
 LOGO_SAME = 0.72          # 与样板的相似度：不低于它算台标一致
 LOGO_OTHER = 0.6          # 低于它算台标不同；两者之间不下结论
+LOGO_OBVIOUS = 0.5        # 低于它才可能进黑名单（有的官方源不带台标，得分在 0.6 上下）
 MAX_PEERS_WITH_CODE = 0.25  # 同名源里超过这个比例也有二维码、扫码字样，就当作节目自带的
 MAX_REMOVED = 0.3         # 去掉的超过这个比例，多半是检测环境有问题，全部不去掉
 
 # 占位画面、盗播广告：正常节目里不会一直显示
 _PLACEHOLDER_RE = re.compile(
     r'[QＱ]{1,2}群|加群|进群|入群|交流群|更新(?:直播)?列表|更新订阅|请在电视端|电视端收看|已停播|停止播出|暂停播出|频道(?:已)?(?:下线|关闭|失效)'
-    r'|信号中断|暂无信号|无信号|测试源|(?:失效|异常).{0,6}更新|版权(?:原因|限制|问题)', re.IGNORECASE)
-# 其中不会自己恢复的，加入黑名单；“信号中断”“暂停播出”“版权原因”可能是一时的，不加
+    r'|信号中断|暂无信号|无信号|测试源|(?:失效|异常).{0,6}更新|版权(?:原因|限制|问题)|TOKEN\s*无效|服务已停止', re.IGNORECASE)
+# 其中不会自己恢复的，加入黑名单；“信号中断”“暂停播出”“版权原因”“TOKEN无效”可能是一时的，不加
 _LASTING_RE = re.compile(r'群|列表|订阅|电视端|已停播|频道|测试源|更新', re.IGNORECASE)
 # 扫码、推销：节目里也会有，要和同名源比较
 _CODE_RE = re.compile(
@@ -63,6 +65,7 @@ _SATELLITES = ('北京 天津 河北 山西 内蒙古 辽宁 吉林 黑龙江 �
 _SATELLITE_RE = re.compile(f"({'|'.join(sorted(_SATELLITES, key=len, reverse=True))})卫视")
 _CCTV_RE = re.compile(r'CCTV[-\s·]*(4K|8K|1[0-7]|5\+|[1-9])(?!\d)', re.IGNORECASE)
 _VARIANT_RE = re.compile(r'美洲|欧洲|America|Europe|US\b', re.IGNORECASE)  # CCTV4 美洲版等，节目和台标都不同
+_NO_LOGO_RE = re.compile(r'春晚|周星驰|林正英')  # 点播录像、电影轮播，没有固定的台标，不做台标比对
 _NOISE_RE = re.compile(r'\([^)]*\)|\[[^\]]*\]|超清|高清|超高清|咪咕|\bHD\b|\bSD\b|[\s\-_·]+', re.IGNORECASE)
 
 # 台标在左上角，有的台在右上角。(x0, x1, y0, y1)，按 640x360 算
@@ -83,9 +86,17 @@ def station_of(text: str) -> Optional[str]:
 def group_of(name: str) -> str:
     """同一个频道的不同写法归到一组：CCTV-10 (720p)、CCTV10科教 → CCTV10"""
     station = station_of(name)
-    if station and not _VARIANT_RE.search(name):
+    if station and not _VARIANT_RE.search(name) and not _NO_LOGO_RE.search(name):
         return station + ('4K' if re.search(r'4K', name, re.IGNORECASE) and not station.endswith('K') else '')
     return _NOISE_RE.sub('', name).lower() or name
+
+
+def site_of(url: str) -> str:
+    """网址属于哪一家：域名取注册的那一段，IP 取整个（不看端口）"""
+    host = urlsplit(url).hostname or url
+    if ':' in host or re.fullmatch(r'[\d.]+', host):
+        return host
+    return '.'.join(host.split('.')[-3 if re.search(r'\.(com|net|org|gov|edu)\.\w\w$', host) else -2:])
 
 
 def same_station(seen: str, own: str) -> bool:
@@ -308,8 +319,8 @@ def is_obvious(item: Dict, removed_before: bool) -> bool:
         # 遇到大事，卫视会长时间转播央视：隔天还是这样才算
         relay = 'CCTV' in detail and group_of(item['name']).endswith('卫视')
         return removed_before or not relay
-    # 只是台标不像、认不出是哪个台的，隔天还是这样才算；推销广告每天同一时间都可能播，不算
-    return reason == '与同名源不一致' and removed_before
+    # 只是台标不像、认不出是哪个台的，差得多、隔天还是这样才算；推销广告每天同一时间都可能播，不算
+    return reason == '与同名源不一致' and removed_before and float(detail.split()[-1]) < LOGO_OBVIOUS
 
 
 # ---------------------------------------------------------------- 调度
@@ -362,7 +373,9 @@ def find_abnormal(channels: List[Dict], workers: int, minutes: float) -> List[Di
     with_code: Dict[str, Optional[float]] = {}
     for key, urls in groups.items():
         infos = [first[u] for u in urls if u in first and first[u]['frames']]
-        templates[key] = LogoTemplate(infos)
+        # 一家服务器常有好几个网址，至少要有 MIN_GROUP 家，否则等于它一家说了算
+        sites = {site_of(u) for u in urls if u in first and first[u]['frames']}
+        templates[key] = LogoTemplate(infos if len(sites) >= MIN_GROUP and not _NO_LOGO_RE.search(key) else [])
         with_code[key] = sum(has_code(i) is not None for i in infos) / len(infos) if len(infos) >= MIN_GROUP else None
 
     def verdict(url: str, info: Dict):
