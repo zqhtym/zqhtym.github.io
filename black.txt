@@ -24,3 +24,95 @@ http://dd.ddzb.fun/php/migu.php
 =http://110.40.170.5:8890/diai/live_iptv.php?id=62&token=sfjfd78tfk
 # 2026-12-30 Step9 大湾区卫视：占位或广告画面（失效或异常，请先更新）
 =http://110.40.170.5:8890/diai/live_iptv.php?id=25&token=sfjfd78tfk
+# 2026-12-30 Step9 CCTV6：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=7&token=sfjfd78tfk
+# 2026-12-30 Step9 广东卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=27&token=sfjfd78tfk
+# 2026-12-30 Step9 CCTV14：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=15&token=sfjfd78tfk
+# 2026-12-30 Step9 东方卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=20&token=sfjfd78tfk
+# 2026-12-30 Step9 CCTV17：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=17&token=sfjfd78tfk
+# 2026-12-30 Step9 北京卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=23&token=sfjfd78tfk
+# 2026-12-30 Step9 江西卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=29&token=sfjfd78tfk
+# 2026-12-30 Step9 山东卫视：台标不对（画面是 北京卫视）
+=http://222.90.21.30:9901/hls/26/index.m3u8
+# 2026-12-30 Step9 河南卫视：台标不对（画面是 甘肃卫视）
+=http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
+# 2026-12-30 Step9 河南卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=31&token=sfjfd78tfk
+# 2026-12-30 Step9 重庆卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=36&token=sfjfd78tfk
+# 2026-12-30 Step9 辽宁卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=35&token=sfjfd78tfk
+# 2026-12-30 Step9 湖北卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=34&token=sfjfd78tfk
+# 2026-12-30 Step9 CCTV2：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=2&token=sfjfd78tfk
+# 2026-12-30 Step9 CCTV15：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=16&token=sfjfd78tfk
+# 2026-12-30 Step9 CCTV1：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=1&token=sfjfd78tfk
+# 2026-12-30 Step9 CCTV13：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=14&token=sfjfd78tfk
+# 2026-12-30 Step9 CCTV3：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=3&token=sfjfd78tfk
+# 2026-12-30 Step9 CCTV7：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=8&token=sfjfd78tfk
+# 2026-12-30 Step9 CCTV8：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=9&token=sfjfd78tfk
+# 2026-12-30 Step9 东南卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=19&token=sfjfd78tfk
+# 2026-12-30 Step9 CCTV9：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=10&token=sfjfd78tfk
+# 2026-12-30 Step9 CCTV12：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=13&token=sfjfd78tfk
+# 2026-12-30 Step9 黑龙江卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=39&token=sfjfd78tfk
+# 2026-12-30 Step9 吉林卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=24&token=sfjfd78tfk
+# 2026-12-30 Step9 陕西卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=37&token=sfjfd78tfk
+# 2026-12-30 Step9 CCTV11：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=12&token=sfjfd78tfk
+# 2026-12-30 Step9 吉林卫视：台标不对（画面是 东南卫视）
+=http://218.13.139.26:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+# 2026-12-30 Step9 三沙卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=18&token=sfjfd78tfk
+# 2026-12-30 Step9 CHC动作电影：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=50&token=sfjfd78tfk
+# 2026-12-30 Step9 宁夏卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=26&token=sfjfd78tfk
+# 2026-12-30 Step9 青海卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=38&token=sfjfd78tfk
+# 2026-12-30 Step9 吉林卫视：台标不对（画面是 东南卫视）
+=http://gd.109926.xyz:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0
+# 2026-12-30 Step9 河北卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=30&token=sfjfd78tfk
+# 2026-12-30 Step9 海南卫视：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=32&token=sfjfd78tfk
+# 2026-12-30 Step9 CHC影迷电影：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=52&token=sfjfd78tfk
+# 2026-12-30 Step9 CHC家庭影院：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=51&token=sfjfd78tfk
+# 2026-12-30 Step9 东森电影：占位或广告画面（失效，请更新）
+=https://iptv.yang-1989.xyz/tw/zvtwt6.m3u8
+# 2026-12-30 Step9 CCTV-5：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=5&token=sfjfd78tfk
+# 2026-12-30 Step9 宁夏卫视：台标不对（画面是 内蒙古卫视）
+=http://183.129.255.66:8480/hls/48/index.m3u8
+# 2026-12-30 Step9 第一财经：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=54&token=sfjfd78tfk
+# 2026-12-30 Step9 纬来电影：占位或广告画面（失效，请更新）
+=https://iptv.yang-1989.xyz/tw/s5v4aq.m3u8
+# 2026-12-30 Step9 纬来体育：占位或广告画面（失效，请更新）
+=https://iptv.yang-1989.xyz/tw/kmph6w.m3u8
+# 2026-12-30 Step9 CCTV-5+：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=6&token=sfjfd78tfk
+# 2026-12-30 Step9 雅安新闻综合：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=53&token=sfjfd78tfk
+# 2026-12-30 Step9 快乐垂钓：占位或广告画面（失效或异常，请先更新）
+=http://110.40.170.5:8890/diai/live_iptv.php?id=75&token=sfjfd78tfk
