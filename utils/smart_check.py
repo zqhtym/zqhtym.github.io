@@ -7,7 +7,8 @@ Step9 智能检测：看画面内容，找出播放列表里名不副实的源�
 1. 台标不对：台标位置识别出的是别的台（例如“湖南卫视”里播的是 CCTV5+）
 2. 与同名源不一致：同名源够多时，用多数源的台标做样板，台标明显不同、也认不出本台名称的算异常
 3. 扫码、加群、停播提示等字样或二维码。电视台的节目自己也会放二维码（CCTV2 的新闻角标就有），
-   所以同名源里有不少也带着的不算异常
+   所以同名源里有不少也带着的，以及台标位置认得出是本台的，不算异常
+   （盗播广告会盖掉整个画面，没有台标）
 
 被判为异常的，过一会儿再取画面复查两次，每次都异常才去掉：有的台播广告时会隐藏台标、出现订购电话。
 取不到画面、看不出问题的一律保留。
@@ -53,6 +54,9 @@ _LASTING_RE = re.compile(r'群|列表|订阅|电视端|已停播|频道|测试�
 # 扫码、推销：节目里也会有，要和同名源比较
 _CODE_RE = re.compile(
     r'扫码|揭码|扫一扫|扫描.{0,4}码|二维码|公众号|加微信|微信(?:号|群|搜|扫)|(?:订购|抢购|咨询|购买|销售)(?:电话|热线)|400-?\d{3}-?\d{4}')
+
+# 加在画面上的联系方式：台标对也算异常
+_CONTACT_RE = re.compile(r'加微信|微信(?:号|群|搜)')
 
 _SATELLITES = ('北京 天津 河北 山西 内蒙古 辽宁 吉林 黑龙江 东方 江苏 浙江 安徽 东南 江西 山东 河南 湖北 湖南 广东 广西 海南 重庆 四川 贵州 云南 '
                '西藏 陕西 甘肃 青海 宁夏 新疆 深圳 厦门 三沙 兵团 延边 康巴 农林 海峡 大湾区').split()
@@ -253,8 +257,23 @@ class LogoTemplate:
         return self._match(info, self.corner, self.patch)
 
 
-def judge(name: str, info: Dict, template: Optional[LogoTemplate], peers_with_code: float) -> Optional[Tuple[str, str]]:
-    """返回 (原因, 说明)；没有问题或看不出来时返回 None"""
+def _shows_own_name(name: str, info: Dict) -> bool:
+    """每一帧的台标位置都认得出是本台"""
+    station, plain = station_of(name), _NOISE_RE.sub('', name).lower()
+
+    def shows(logo: str) -> bool:
+        if station:
+            seen = station_of(logo)
+            return bool(seen) and same_station(seen, station)
+        text, size = _NOISE_RE.sub('', logo).lower(), len(plain)
+        # 识别时常认错一个字（睛彩篮球 → 晴彩篮球）
+        return size >= 3 and any(sum(a != b for a, b in zip(plain, text[i:i + size])) <= (size >= 4)
+                                 for i in range(len(text) - size + 1))
+    return bool(info['logos']) and all(shows(logo) for logo in info['logos'])
+
+
+def judge(name: str, info: Dict, template: Optional[LogoTemplate], peers_with_code: Optional[float]) -> Optional[Tuple[str, str]]:
+    """返回 (原因, 说明)；没有问题或看不出来时返回 None。peers_with_code 是同名源里也带着扫码内容的比例，同名源太少时为 None"""
     if not info['frames']:
         return None
     text = _in_every_frame(info, _PLACEHOLDER_RE)
@@ -269,8 +288,12 @@ def judge(name: str, info: Dict, template: Optional[LogoTemplate], peers_with_co
         if not relay:
             return '台标不对', f'画面是 {seen[0]}'
     code = has_code(info)
-    if code and peers_with_code <= MAX_PEERS_WITH_CODE:
-        return '扫码或推销', code
+    if code and (peers_with_code or 0) <= MAX_PEERS_WITH_CODE:
+        # 只有二维码、没有字样的，没有同名源可比时看不出是不是节目自带的
+        unsure = code == '二维码' and peers_with_code is None
+        own_logo = (score is not None and score >= LOGO_SAME) or _shows_own_name(name, info)
+        if not unsure and (_in_every_frame(info, _CONTACT_RE) or not own_logo):
+            return '扫码或推销', code
     if score is not None and score < LOGO_OTHER and not is_own:
         return '与同名源不一致', f'台标相似度 {score:.2f}'
     return None
@@ -336,11 +359,11 @@ def find_abnormal(channels: List[Dict], workers: int, minutes: float) -> List[Di
     first = _inspect_all([(c['url'], needs_edges(c['url'])) for c in channels], workers, started + minutes * 60 * 0.8, '第一次')
 
     templates: Dict[str, LogoTemplate] = {}
-    with_code: Dict[str, float] = {}
+    with_code: Dict[str, Optional[float]] = {}
     for key, urls in groups.items():
         infos = [first[u] for u in urls if u in first and first[u]['frames']]
         templates[key] = LogoTemplate(infos)
-        with_code[key] = sum(has_code(i) is not None for i in infos) / len(infos) if len(infos) >= MIN_GROUP else 0.0
+        with_code[key] = sum(has_code(i) is not None for i in infos) / len(infos) if len(infos) >= MIN_GROUP else None
 
     def verdict(url: str, info: Dict):
         key = group_name[url]
