@@ -116,3 +116,9 @@ http://dd.ddzb.fun/php/migu.php
 =http://110.40.170.5:8890/diai/live_iptv.php?id=53&token=sfjfd78tfk
 # 2026-12-30 Step9 快乐垂钓：占位或广告画面（失效或异常，请先更新）
 =http://110.40.170.5:8890/diai/live_iptv.php?id=75&token=sfjfd78tfk
+# 2026-12-30 Step9 江西卫视：台标不对（画面是 河南卫视）
+=http://119.62.24.75:50085/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0
+# 2026-12-30 Step9 广西卫视：台标不对（画面是 重庆卫视）
+=http://119.62.24.75:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
+# 2026-12-30 Step9 CCTV4K：台标不对（画面是 江西卫视）
+=http://171.83.41.65:4022/rtp/239.69.1.12:9712
