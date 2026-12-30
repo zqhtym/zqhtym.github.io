@@ -1,49 +1,33 @@
 resource_name,url,reason,detail,date,blacklisted
-重庆卫视,http://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=chongqing&videoTVChannel=chongqing&P2PChannelID=pd://cctv_p2p_hdchongqing&tai=chongqing&VideoName=chongqing&channelID=chongqing,与同名源不一致,台标相似度 0.19,2026-12-30,0
-东南卫视,http://player.cntv.cn/standard/live_HLSDRM20180606.swf?ChannelID=dongnan&P2PChannelID=pd://cctv_p2p_dongnan,与同名源不一致,台标相似度 0.51,2026-12-30,0
-湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8,与同名源不一致,台标相似度 0.60,2026-12-30,0
-湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8,与同名源不一致,台标相似度 0.60,2026-12-30,0
-TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd,与同名源不一致,台标相似度 0.10,2026-12-30,0
-TVBS亚洲,http://50.7.38.210:8072/Tvbasia/playlist.m3u8,与同名源不一致,台标相似度 0.20,2026-12-30,0
-广西卫视,https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6.m3u8,与同名源不一致,台标相似度 0.51,2026-12-30,0
-TVBS亚洲,http://50.7.38.210:8072/Tvbasia/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946,与同名源不一致,台标相似度 0.20,2026-12-30,0
-广西卫视,https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8,与同名源不一致,台标相似度 0.46,2026-12-30,0
+重庆卫视,http://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=chongqing&videoTVChannel=chongqing&P2PChannelID=pd://cctv_p2p_hdchongqing&tai=chongqing&VideoName=chongqing&channelID=chongqing,与同名源不一致,台标相似度 0.20,2026-12-30,0
+东南卫视,http://player.cntv.cn/standard/live_HLSDRM20180606.swf?ChannelID=dongnan&P2PChannelID=pd://cctv_p2p_dongnan,与同名源不一致,台标相似度 0.17,2026-12-30,0
 吉林卫视,http://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=jilin&videoTVChannel=jilin&P2PChannelID=pd://cctv_p2p_hdjilin&tai=jilin&VideoName=jilin&channelID=jilin,与同名源不一致,台标相似度 0.15,2026-12-30,0
-江西卫视,http://119.62.24.75:50085/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0,台标不对,画面是 河南卫视,2026-12-30,1
-广西卫视,http://119.62.24.75:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0,台标不对,画面是 重庆卫视,2026-12-30,1
-河北卫视,http://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=hebei&videoTVChannel=hebei&P2PChannelID=pd://cctv_p2p_hebei&tai=hebei&VideoName=hebei&channelID=hebei,与同名源不一致,台标相似度 0.32,2026-12-30,0
-天津卫视,https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8,与同名源不一致,台标相似度 0.55,2026-12-30,0
-CHC动作电影,https://h5cdn3.kylintv.tv/live/gdtvhd_iphone.m3u8,与同名源不一致,台标相似度 0.44,2026-12-30,0
-北京新闻,http://player.cntv.cn/standard/live_HLSDRM20180524.swf?ChannelID=btv9&videoTVChannel=btv9&P2PChannelID=pd://cctv_p2p_hdbtv9&tai=btv9&VideoName=btv9&channelID=btv9,与同名源不一致,台标相似度 0.41,2026-12-30,0
-CCTV17,http://113.195.172.192:1808/hls/42/index.m3u8,与同名源不一致,台标相似度 0.45,2026-12-30,0
-广东卫视,http://222.90.21.30:9901/hls/22/index.m3u8,与同名源不一致,台标相似度 0.43,2026-12-30,0
-CCTV14,https://event.pull.hebtv.com/jishi/cp2.m3u8,与同名源不一致,台标相似度 0.28,2026-12-30,0
-TVBS亚洲,http://zby.lskk.top//cdnlive.php?mode=play;id=fc08860f10f58de933336efe9b950d9b;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,与同名源不一致,台标相似度 0.01,2026-12-30,0
-浙江新闻,http://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8,与同名源不一致,台标相似度 0.42,2026-12-30,0
-浙江新闻,http://45.192.97.170:8880/play/11751.m3u8,与同名源不一致,台标相似度 0.42,2026-12-30,0
-CCTV13,https://event.pull.hebtv.com/jishi/cp1.m3u8,与同名源不一致,台标相似度 0.29,2026-12-30,0
-黑龙江卫视,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8,与同名源不一致,台标相似度 0.39,2026-12-30,0
-浙江新闻,https://ali-m-l.cztv.com/channels/lantian/channel07/720p.m3u8,与同名源不一致,台标相似度 0.42,2026-12-30,0
-CCTV电视指南,http://47.97.252.137:8088/daili/dszn.m3u8?line=0,与同名源不一致,台标相似度 0.49,2026-12-30,0
-周星驰电影,http://107.150.60.122/live/lbzxc.m3u8,与同名源不一致,台标相似度 0.30,2026-12-30,0
-农林卫视,http://222.90.21.30:9901/hls/66/index.m3u8,与同名源不一致,台标相似度 0.46,2026-12-30,0
-风云剧场,http://47.97.252.137:8088/daili/fyjc.m3u8?line=0,扫码或推销,订购电话,2026-12-30,0
-河北卫视,https://event.pull.hebtv.com/live/live101.m3u8,与同名源不一致,台标相似度 0.46,2026-12-30,0
+河北卫视,http://player.cntv.cn/standard/live_HLSDRM20180919.swf?v=180.171.5.8.9.6.3.9&ChannelID=hebei&videoTVChannel=hebei&P2PChannelID=pd://cctv_p2p_hebei&tai=hebei&VideoName=hebei&channelID=hebei,与同名源不一致,台标相似度 0.26,2026-12-30,0
+湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8,与同名源不一致,台标相似度 0.44,2026-12-30,0
+湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8,与同名源不一致,台标相似度 0.44,2026-12-30,0
+天津卫视,https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8,与同名源不一致,台标相似度 0.43,2026-12-30,0
+北京新闻,http://player.cntv.cn/standard/live_HLSDRM20180524.swf?ChannelID=btv9&videoTVChannel=btv9&P2PChannelID=pd://cctv_p2p_hdbtv9&tai=btv9&VideoName=btv9&channelID=btv9,与同名源不一致,台标相似度 0.25,2026-12-30,0
+湖南卫视,http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8,与同名源不一致,台标相似度 0.48,2026-12-30,0
+TVBS亚洲,http://zby.lskk.top//cdnlive.php?mode=play;id=fc08860f10f58de933336efe9b950d9b;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,与同名源不一致,台标相似度 -0.18,2026-12-30,0
+广西卫视,https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6.m3u8,与同名源不一致,台标相似度 0.27,2026-12-30,0
+内蒙古卫视,http://121.57.88.206:898/hls/19/index.m3u8,与同名源不一致,台标相似度 0.54,2026-12-30,0
+TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd,与同名源不一致,台标相似度 0.54,2026-12-30,0
+风云剧场,http://47.97.252.137:8088/daili/fyjc.m3u8?line=0,与同名源不一致,台标相似度 0.51,2026-12-30,0
+CCTV电视指南,http://47.97.252.137:8088/daili/dszn.m3u8?line=0,扫码或推销,咨询热线,2026-12-30,0
 央视台球,http://47.97.252.137:8088/daili/ystq.m3u8?line=0,扫码或推销,订购电话,2026-12-30,0
-CCTV高尔夫网球,http://47.97.252.137:8088/daili/gefwq.m3u8?line=0,与同名源不一致,台标相似度 0.40,2026-12-30,0
-浙江新闻,https://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8,与同名源不一致,台标相似度 0.45,2026-12-30,0
-东森超视,http://zby.lskk.top//cdnlive.php?mode=play;id=163e6c3e3bd21f2beb6af46d4b6b9353;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,与同名源不一致,台标相似度 0.08,2026-12-30,0
-CCTV13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8,与同名源不一致,台标相似度 0.34,2026-12-30,0
-延边卫视,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#,与同名源不一致,台标相似度 0.59,2026-12-30,0
-央视文化精品,http://47.97.252.137:8088/daili/ysjp.m3u8?line=0,扫码或推销,订购电话,2026-12-30,0
-都市剧场,https://pili-live-hls.wdit.com.cn/wditlive/8818dfe5f4df45ba9a3f32964d172fb2b6d3.m3u8,与同名源不一致,台标相似度 0.38,2026-12-30,0
+CCTV14,https://event.pull.hebtv.com/jishi/cp2.m3u8,与同名源不一致,台标相似度 0.29,2026-12-30,0
+CCTV高尔夫网球,http://47.97.252.137:8088/daili/gefwq.m3u8?line=0,扫码或推销,订购电话,2026-12-30,0
+东森超视,http://zby.lskk.top//cdnlive.php?mode=play;id=163e6c3e3bd21f2beb6af46d4b6b9353;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,与同名源不一致,台标相似度 -0.23,2026-12-30,0
+CCTV13,https://event.pull.hebtv.com/jishi/cp1.m3u8,与同名源不一致,台标相似度 0.25,2026-12-30,0
 风云音乐,http://47.97.252.137:8088/daili/fyyy.m3u8?line=0,扫码或推销,订购电话,2026-12-30,0
-2026湖北卫视春晚,https://cdn.yzzy31-play.com/20260217/14693_25989f1d/index.m3u8,与同名源不一致,台标相似度 0.49,2026-12-30,0
-周星驰电影,https://live.metshop.top/huya/11342412,与同名源不一致,台标相似度 0.14,2026-12-30,0
+农林卫视,http://222.90.21.30:9901/hls/66/index.m3u8,与同名源不一致,台标相似度 0.43,2026-12-30,0
+中天新闻台,http://111.0.115.129:8081/live/000ztxw.m3u8,与同名源不一致,台标相似度 0.26,2026-12-30,0
+黑龙江卫视,http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8,与同名源不一致,台标相似度 0.56,2026-12-30,0
 CCTV女性时尚,http://47.97.252.137:8088/daili/nxss.m3u8?line=0,扫码或推销,订购电话,2026-12-30,0
-东方卫视,http://bp-resource-dfl.bestv.cn/155/3/video.m3u8,与同名源不一致,台标相似度 0.43,2026-12-30,0
-东森超视,http://jy.bhzz.today:2026/YY1/WMHS.php?id=163e6c3e3bd21f2b&t=905542040785121269&line=1&token=xxx,与同名源不一致,台标相似度 0.17,2026-12-30,0
-2026北京卫视春晚上,https://cdn.yzzy31-play.com/20260218/14696_f74d6ef8/index.m3u8,与同名源不一致,台标相似度 0.31,2026-12-30,0
-2026北京卫视春晚中,https://cdn.yzzy29-play.com/20260218/20423_35aafd46/index.m3u8,与同名源不一致,台标相似度 0.31,2026-12-30,0
-CCTV4K,http://171.83.41.65:4022/rtp/239.69.1.12:9712,台标不对,画面是 江西卫视,2026-12-30,1
-内蒙古卫视,http://121.57.88.206:898/hls/19/index.m3u8,与同名源不一致,台标相似度 0.47,2026-12-30,0
+凤凰香港,http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx,与同名源不一致,台标相似度 0.28,2026-12-30,0
+CCTV13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8,与同名源不一致,台标相似度 0.45,2026-12-30,0
+都市剧场,https://pili-live-hls.wdit.com.cn/wditlive/8818dfe5f4df45ba9a3f32964d172fb2b6d3.m3u8,与同名源不一致,台标相似度 0.38,2026-12-30,0
+凤凰香港,http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=743958446150567809&line=1&token=xxx,与同名源不一致,台标相似度 0.28,2026-12-30,0
+河北卫视,https://event.pull.hebtv.com/live/live101.m3u8,与同名源不一致,台标相似度 0.27,2026-12-30,0
+中天新闻台,http://111.0.115.129:8081/live/222ztxw.m3u8,与同名源不一致,台标相似度 0.06,2026-12-30,0
+央视文化精品,http://47.97.252.137:8088/daili/ysjp.m3u8?line=0,扫码或推销,订购电话,2026-12-30,0
