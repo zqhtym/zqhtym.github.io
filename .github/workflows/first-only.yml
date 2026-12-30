@@ -7,12 +7,18 @@ on:
         description: '跳过结果骤降检查（确认是正常变化时才勾选）'
         type: boolean
         default: false
+      full_check:
+        description: '检测全部的源，包括已经失效的（平时只检测存活的和新增的）'
+        type: boolean
+        default: false
   push:
     branches: [ main, master ]
     paths:
       - 'first.py'
       - 'utils/step_io.py'
       - 'utils/name_rules.py'
+      - 'utils/blacklist.py'
+      - 'utils/source_state.py'
       - 'resources.txt'
       - 'resources.m3u'
       - 'resources_remote.txt'
@@ -25,6 +31,8 @@ on:
       - 'first.py'
       - 'utils/step_io.py'
       - 'utils/name_rules.py'
+      - 'utils/blacklist.py'
+      - 'utils/source_state.py'
       - 'resources.txt'
       - 'resources.m3u'
       - 'resources_remote.txt'
@@ -32,7 +40,7 @@ on:
       - 'name_filtering_rules.txt'
       - 'requirements.txt'
   schedule:
-    - cron: '0 22 * * 1'  # 每周一22:00 UTC
+    - cron: '0 22 * * 1,4'  # 每周一、周四 22:00 UTC（北京时间周二、周五 06:00）
 
 # 连续修改模板或直播源时，只保留最后一次运行
 concurrency:
@@ -47,6 +55,7 @@ jobs:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
       CACHE_INVALIDATION: $(date +%s)
       SKIP_DROP_CHECK: ${{ inputs.skip_drop_check }}
+      FULL_CHECK: ${{ inputs.full_check }}
     
     steps:
     - name: Checkout code

@@ -13,23 +13,35 @@ on:
       - 'third.py'
       - 'utils/step_io.py'
       - 'utils/name_rules.py'
+      - 'utils/blacklist.py'
+      - 'utils/smart_check.py'
       - 'white.txt'
       - 'requirements.txt'
+      - 'requirements-step9.txt'
   pull_request:
     branches: [ main, master ]
     paths:
       - 'third.py'
       - 'utils/step_io.py'
       - 'utils/name_rules.py'
+      - 'utils/blacklist.py'
+      - 'utils/smart_check.py'
       - 'white.txt'
       - 'requirements.txt'
+      - 'requirements-step9.txt'
   schedule:
     - cron: '0 4 * * *'  # 每天04:00 UTC
 
+# 不重叠运行：Step9 要一两个小时，期间又有 push 触发时排队等待
+concurrency:
+  group: third
+  cancel-in-progress: false
+
 jobs:
   run-third:
-    name: Run third.py (Step7-Step8)
+    name: Run third.py (Step7-Step9)
     runs-on: ubuntu-latest
+    timeout-minutes: 340
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
       SKIP_DROP_CHECK: ${{ inputs.skip_drop_check }}
@@ -38,7 +50,9 @@ jobs:
     steps:
     - name: Checkout code
       uses: actions/checkout@v4
-      
+      with:
+        ref: ${{ github.ref }}  # 排队等到时，触发时的提交可能已经过时
+
     - name: Setup Python environment
       uses: actions/setup-python@v5
       with:
@@ -88,9 +102,24 @@ jobs:
         
         python -c "import gc; gc.set_threshold(400, 4, 4); gc.collect()"
         
-        python third.py
+        python third.py --no-step9
         
-    - name: Upload Step7-8 results
+    # Step9 出问题时照常提交 Step8 的结果，所以都是 continue-on-error
+    - name: Install Step9 dependencies
+      id: step9_deps
+      continue-on-error: true
+      run: pip install -r requirements-step9.txt
+
+    - name: Run third.py (Step9 智能检测)
+      if: steps.step9_deps.outcome == 'success'
+      continue-on-error: true
+      timeout-minutes: 240
+      env:
+        STEP9_MINUTES: 180   # 到时间没检测完的保留
+        STEP9_WORKERS: 12    # 并发数
+      run: python third.py --step9
+
+    - name: Upload Step7-9 results
       uses: actions/upload-artifact@v4
       with:
         name: third-results
@@ -115,7 +144,7 @@ jobs:
         git config --local user.name "GitHub Action"
         
         echo "📦 添加最终文件到Git"
-        git add output/*.csv output/LE.txt output/LU.txt output/LE.m3u output/LU.m3u || echo "添加最终文件失败"
+        git add black.txt output/*.csv output/LE.txt output/LU.txt output/LE.m3u output/LU.m3u || echo "添加最终文件失败"
         
         echo "🔍 检查Git状态"
         git status
@@ -130,6 +159,8 @@ jobs:
         # 结果文件整份以本次运行为准：逐行合并会冲突，或者混入另一次运行的旧结果
         git config --local merge.this-run.driver 'cp -f %B %A'
         echo 'output/* merge=this-run' >> .git/info/attributes
+        # Step9 往 black.txt 里加了内容，期间别人也改了时，两边加的行都保留
+        echo 'black.txt merge=union' >> .git/info/attributes
 
         # 其他工作流可能在这期间推送了新提交，先 rebase 再推送，最多重试 3 次
         for i in 1 2 3; do

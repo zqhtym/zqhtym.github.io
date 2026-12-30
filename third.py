@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-third.py - Step7 ~ Step8
+third.py - Step7 ~ Step9
 
 Step7: 合并 Step6 各部分结果（output/step6_part*.csv），
        按 name_filtering_rules.txt 的分类顺序和关键词顺序，把 Step6 结果和 white.txt 白名单
@@ -10,27 +10,41 @@ Step7: 合并 Step6 各部分结果（output/step6_part*.csv），
 Step8: 把成人分类（分类名以 🔞 开头）从 LE / LU 里过滤掉，单独写到 output/LX.txt，
        再调用 utils/txt_to_m3u8b.py 把 LE / LU / LX 转成 m3u。
        LX 不提交到本仓库，由 third-only.yml 推送到私有仓库
+Step9: 智能检测（utils/smart_check.py）。看 LE / LU 里每个源的画面，去掉台标不对的、与同名源不一致的、
+       一直显示扫码或加群等广告的，重写 LE / LU。去掉的记录在 output/step9_removed.csv。
+       其中明显异常的加入 black.txt，以后不再收录和检测。白名单不检测。没有安装 requirements-step9.txt 里的组件时跳过
+
+    python third.py              # 全部
+    python third.py --no-step9   # 只做 Step7 ~ Step8
+    python third.py --step9      # 只做 Step9（用现有的 output/LE.txt、LU.txt）
 """
 
+import argparse
+import importlib.util
+import os
 import re
 import socket
 import subprocess
 import sys
 import time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from typing import Dict, List, Tuple
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
+from utils.blacklist import BLACK_FILE, BlackList, add_to_blacklist
 from utils.name_rules import NameRules, is_adult_category, keyword_matches, load_template
 from utils.step_io import (
     STEP6_PARTS,
     check_count_drop,
     format_duration,
+    read_csv_rows,
     read_step_resources,
     step6_part_file,
+    write_csv_rows,
 )
 
 for _stream in (sys.stdout, sys.stderr):
@@ -47,6 +61,12 @@ PLAYLISTS = [          # (文件名前缀, 最低速度 MB/s)
     ("LE", 1.0),
     ("LU", 0.2),
 ]
+
+STEP9_REMOVED_FILE = OUTPUT_DIR / "step9_removed.csv"
+STEP9_MINUTES = float(os.environ.get('STEP9_MINUTES', 180))  # Step9 最多用多少分钟，没检测到的保留
+
+# 4k、8k 一律写成大写。前面是字母的不算（CCTV4k 除外），后面是字母数字的也不算（4Kurd）
+_K_RE = re.compile(r'(?:(?<![A-Za-z0-9])|(?<=CCTV)|(?<=CCTV-))([48])k(?![A-Za-z0-9])')
 
 _CCTV_RE = re.compile(r'^(CCTV[-\s]*)(\d+)', re.IGNORECASE)
 
@@ -65,7 +85,11 @@ def load_step6() -> List[Dict]:
         modified = datetime.fromtimestamp(part_file.stat().st_mtime).strftime('%Y-%m-%d %H:%M:%S')
         print(f"📋 Step6 第{part}部分: {len(part_resources)} 个资源（{part_file}，修改时间 {modified}）")
         resources.extend(part_resources)
-    return resources
+    # Step6 的结果可能早于黑名单的改动（例如昨天 Step9 刚加入的）
+    blacklist = BlackList.load()
+    kept = [r for r in resources if not blacklist.blocks(r['url'])]
+    print(f"📋 黑名单过滤: {len(resources) - len(kept)} 个")
+    return kept
 
 
 def load_whitelist() -> List[Dict]:
@@ -122,6 +146,21 @@ def drop_dead_whitelist(resources: List[Dict]) -> List[Dict]:
     for resource in dead:
         print(f"⚠️ 白名单频道已失效，不收录: {resource['name']},{resource['url']}")
     return [r for r, flag in zip(resources, dead_flags) if not flag]
+
+
+def unify_case(resources: List[Dict]) -> None:
+    """只差大小写的频道名统一成一种写法（浙江卫视4k、浙江卫视4K），播放器才会当成同一个频道"""
+    for resource in resources:
+        resource['name'] = _K_RE.sub(r'\1K', resource['name'])
+    counts: Dict[str, Counter] = {}
+    for resource in resources:
+        counts.setdefault(resource['name'].lower(), Counter())[resource['name']] += 1
+    merged = 0
+    for resource in resources:
+        spelling = counts[resource['name'].lower()].most_common(1)[0][0]  # 用得最多的写法
+        merged += spelling != resource['name']
+        resource['name'] = spelling
+    print(f"📋 频道名只差大小写的，统一了 {merged} 条")
 
 
 # ---------------------------------------------------------------- 排序
@@ -199,6 +238,7 @@ def build_playlists(video_resources: List[Dict]) -> Dict[str, List[str]]:
 
     # 白名单在前：同一个 URL 两边都有时，用白名单里的名称
     candidates = load_whitelist() + video_resources
+    unify_case(candidates)
 
     playlists = {}
     for prefix, min_speed in PLAYLISTS:
@@ -261,6 +301,65 @@ def convert_to_m3u(prefixes: List[str]):
         print(f"✅ 转换完成: {m3u_file}")
 
 
+# ---------------------------------------------------------------- Step9
+
+def read_playlist(prefix: str) -> List[str]:
+    with open(OUTPUT_DIR / f"{prefix}.txt", 'r', encoding='utf-8') as f:
+        return f.read().splitlines()
+
+
+def step9_order(lines: List[str]) -> List[Dict]:
+    """要检测的频道。同名源多的排在前面：最容易混进异常的，时间不够时也先检测到"""
+    channels = [dict(zip(('name', 'url'), line.split(',', 1))) for line in lines if '://' in line]
+    counts = Counter(c['name'] for c in channels)
+    return sorted(channels, key=lambda c: -counts[c['name']])
+
+
+def run_step9() -> None:
+    """去掉 LE / LU 里画面异常的源。出任何问题都保留 Step8 的结果"""
+    if not all(importlib.util.find_spec(m) for m in ('cv2', 'rapidocr_onnxruntime')):
+        print("⚠️ 没有安装 Step9 的组件，跳过（pip install -r requirements-step9.txt）")
+        return
+    from utils.smart_check import find_abnormal, is_obvious, worker_count
+
+    whitelist = set()
+    if WHITELIST_FILE.exists():
+        with open(WHITELIST_FILE, 'r', encoding='utf-8') as f:
+            whitelist = {line.split(',', 1)[1].strip() for line in f if ',' in line}
+
+    # LU 的速度下限最低，LE 里的它都有
+    channels = [c for c in step9_order(read_playlist(PLAYLISTS[-1][0])) if c['url'] not in whitelist]
+    workers = worker_count()
+    print(f"📋 检测 {len(channels)} 个源（白名单不检测），并发 {workers}，最多 {STEP9_MINUTES:.0f} 分钟")
+    removed = find_abnormal(channels, workers, STEP9_MINUTES)
+
+    # 前几天因为台标被去掉过的
+    today = str(date.today())
+    before = set()
+    if STEP9_REMOVED_FILE.exists():
+        before = {row[1] for row in read_csv_rows(STEP9_REMOVED_FILE)
+                  if len(row) >= 6 and row[4] < today and row[2] in ('台标不对', '与同名源不一致')}
+    obvious = [item for item in removed if is_obvious(item, item['url'] in before)]
+    obvious_urls = {item['url'] for item in obvious}
+    for item in removed:
+        mark = '，加入黑名单' if item['url'] in obvious_urls else ''
+        print(f"❌ {item['name']} - {item['reason']}（{item['detail']}）{mark} {item['url']}")
+    write_csv_rows(STEP9_REMOVED_FILE, ('resource_name', 'url', 'reason', 'detail', 'date', 'blacklisted'),
+                   ((i['name'], i['url'], i['reason'], i['detail'], today, int(i['url'] in obvious_urls)) for i in removed))
+    print(f"📋 {BLACK_FILE} 新加 {len(add_to_blacklist(obvious))} 个明显异常的")
+    if not removed:
+        return
+    urls = {item['url'] for item in removed}
+    prefixes = [prefix for prefix, _ in PLAYLISTS]
+    for prefix in prefixes:
+        lines = read_playlist(prefix)
+        kept = [line for line in lines if '://' not in line or line.split(',', 1)[1] not in urls]
+        with open(OUTPUT_DIR / f"{prefix}.txt", 'w', encoding='utf-8') as f:
+            f.writelines(line + '\n' for line in kept)
+        print(f"📄 {prefix}: 去掉 {len(lines) - len(kept)} 条，剩 {sum('://' in line for line in kept)} 条")
+    convert_to_m3u(prefixes)
+
+
 def verify_outputs(prefixes: List[str]):
     print("\n🔍 检查生成的文件")
     print("-" * 50)
@@ -277,12 +376,7 @@ def verify_outputs(prefixes: List[str]):
                 print(f"⚠️ {path.name} 是空文件")
 
 
-def run():
-    print("=" * 80)
-    print("IPTV检测工具 - Step7 ~ Step8：按模板分类生成 LE / LU 播放列表")
-    print("=" * 80)
-    start_time = time.time()
-
+def run_step7_8() -> List[str]:
     video_resources = load_step6()
     if not video_resources:
         sys.exit("❌ 没有可用的 Step6 结果（output/step6_part*.csv 都不存在或为空）")
@@ -296,10 +390,29 @@ def run():
     print("-" * 50)
     prefixes = write_playlists(playlists)
     convert_to_m3u(prefixes)
+    return prefixes
+
+
+def run(step7_8: bool = True, step9: bool = True):
+    print("=" * 80)
+    print("IPTV检测工具 - Step7 ~ Step9：按模板分类生成 LE / LU 播放列表，再做智能检测")
+    print("=" * 80)
+    start_time = time.time()
+
+    prefixes = run_step7_8() if step7_8 else [prefix for prefix, _ in PLAYLISTS]
+    if step9:
+        print("\n📊 Step9: 智能检测（台标、同名源比较、扫码广告）")
+        print("-" * 50)
+        run_step9()
 
     print(f"\n🎉 完成！耗时 {format_duration(time.time() - start_time)}")
     verify_outputs(prefixes)
 
 
 if __name__ == "__main__":
-    run()
+    parser = argparse.ArgumentParser(description="Step7 ~ Step9：生成播放列表并做智能检测")
+    only = parser.add_mutually_exclusive_group()
+    only.add_argument('--no-step9', action='store_true', help="只做 Step7 ~ Step8")
+    only.add_argument('--step9', action='store_true', help="只做 Step9，用现有的 LE / LU")
+    args = parser.parse_args()
+    run(step7_8=not args.step9, step9=not args.no_step9)

@@ -4,7 +4,8 @@
 IPTV Resource Processing Pipeline - Step1 ~ Step5
   Step1: 加载 resources.m3u / resources.txt / resources_remote.txt 中的所有资源
   Step2: 拆开“url1#url2”多源写法，按 black.txt 过滤，去掉 URL 中 $ 之后的注释
-  Step3: 只保留名称能匹配 name_filtering_rules.txt 的频道，并按 URL 去重
+  Step3: 只保留名称能匹配 name_filtering_rules.txt 的频道，并按 URL 去重，
+         再挑出这次要检测的：存活的源、新增的源，以及抽查一部分失效的源（规则见 utils/source_state.py）
   Step4: 404 检测
   Step5: 测速（>= 0.2 MB/s 保留）
 
@@ -31,7 +32,9 @@ from functools import partial
 from urllib.parse import urljoin
 from urllib.request import Request, urlopen
 
+from utils.blacklist import BlackList
 from utils.name_rules import NameRules
+from utils.source_state import SourceState, is_full_check
 from utils.step_io import (
     check_count_drop,
     check_pass_rate,
@@ -45,6 +48,8 @@ CSV_HEADER = ['resource_name', 'url']
 # 通过率下限，低于它视为检测环境异常（正常时 Step4、Step5 都在 50% 左右）
 STEP4_MIN_PASS_RATE = 0.2
 STEP5_MIN_PASS_RATE = 0.2
+# 上次通过的源，这次仍然通过的比例下限（正常时在 87% 左右）
+ALIVE_MIN_PASS_RATE = 0.5
 
 # “http://a#http://b” 是一行写多个源
 _MULTI_URL_RE = re.compile(r'#(?=https?://)', re.IGNORECASE)
@@ -354,6 +359,7 @@ class IPTVResourceProcessor:
     def __init__(self):
         self.output_dir = Path("output")
         self.output_dir.mkdir(exist_ok=True)
+        self.untested_urls = set()  # Step5 没来得及测速的
 
     @staticmethod
     def _merge_resources(target, source):
@@ -997,18 +1003,8 @@ class IPTVResourceProcessor:
                 raise FileNotFoundError(step1_file)
             
             # 加载black.txt文件
-            black_patterns = []
-            black_file = Path("black.txt")
-            if black_file.exists():
-                print(f"  Loading black list: {black_file}")
-                with open(black_file, 'r', encoding='utf-8') as f:
-                    for line in f:
-                        line = line.strip()
-                        if line and not line.startswith('#'):
-                            black_patterns.append(line.lower())
-                print(f"  Loaded {len(black_patterns)} black patterns")
-            else:
-                print(f"  Warning: black.txt not found, skipping black filtering")
+            blacklist = BlackList.load()
+            print(f"  Loaded {len(blacklist)} black patterns")
             
             # 加载所有资源
             all_resources = []
@@ -1025,8 +1021,7 @@ class IPTVResourceProcessor:
                 # 1. 拆开多源写法，按IPTV规则去掉URL注释部分（$及以后内容）
                 for original_url, url in split_urls(row[1]):
                     # 2. 过滤black.txt网址特征
-                    url_lower = original_url.lower()
-                    if any(pattern in url_lower for pattern in black_patterns):
+                    if blacklist.blocks(original_url, url):
                         black_filtered += 1
                         continue
 
@@ -1112,6 +1107,7 @@ class IPTVResourceProcessor:
             names_by_url = {}  # {url: {名称: 出现次数}}
             total_urls_before = 0
             forbidden_urls = set()
+            source_urls = set()
             unmatched = 0
 
             print(f"  Loading Step2 output: {step2_file}")
@@ -1119,6 +1115,7 @@ class IPTVResourceProcessor:
                 if len(row) < 2:
                     continue
                 name, url = row[0].strip(), row[1].strip()
+                source_urls.add(url)
                 if rules.is_forbidden(name, url):
                     forbidden_urls.add(url)
                     continue
@@ -1157,11 +1154,33 @@ class IPTVResourceProcessor:
             
             # 打印摘要
             self._print_step3_summary(unique_resources, total_urls_before, total_urls_after, removed_urls)
+
+            self._select_incremental(unique_resources, source_urls, rules)
             
         except Exception as e:
             print(f"  Error in Step3: {e}")
             raise
     
+    def _select_incremental(self, unique_resources, source_urls, rules):
+        """挑出这次要检测的源，写到 step3_check_list.csv，供 Step4、Step5 使用"""
+        state = SourceState.load()
+        resources = [(name, url) for name, urls in unique_resources.items() for url in urls]
+
+        # 来源里已经没有、但上次还能用的源；黑名单和模板改过以后不再收录的除外
+        blacklist = BlackList.load()
+        kept = [
+            (name, url) for name, url in state.missing_alive(source_urls)
+            if not blacklist.blocks(url)
+            and not rules.is_forbidden(name, url) and rules.matches(name, url)
+        ]
+        selected, counts = state.select(resources + kept)
+
+        print(f"\n[Step3] 增量检测{'（FULL_CHECK：检测全部）' if is_full_check() else ''}")
+        print("  " + "，".join(f"{label} {count}" for label, count in counts.items()))
+        print(f"  存活的源里，来源列表已经没有的: {len(kept)}")
+        print(f"  这次检测 {len(selected)} / {len(resources) + len(kept)}")
+        self._save_csv(self.output_dir / "step3_check_list.csv", selected, "check list")
+
     def _print_step3_summary(self, resources, urls_before, urls_after, removed_urls):
         """打印Step3完成摘要"""
         print("\n" + "="*60)
@@ -1196,8 +1215,8 @@ class IPTVResourceProcessor:
             
             print("\n[Step4] Loading Step3 output and performing 404 detection...")
             
-            # 读取Step3的输出文件
-            step3_file = self.output_dir / "step3_unique_resources.csv"
+            # 读取Step3挑出的这次要检测的源
+            step3_file = self.output_dir / "step3_check_list.csv"
             if not step3_file.exists():
                 print("  Please run Step3 first using: python first.py --step3")
                 raise FileNotFoundError(step3_file)
@@ -1358,7 +1377,11 @@ class IPTVResourceProcessor:
             
             # 保存结果
             check_pass_rate("Step5 测速", len(speed_resources), len(valid_resources), STEP5_MIN_PASS_RATE)
+            state, tested, passed = self._check_alive_sources(speed_resources)
             await self._save_step5_output_url_check_style(speed_resources, len(valid_resources))
+            state.update(tested, passed)
+            state.save()
+            print(f" updated source state: {len(state.records)} sources")
             
         except KeyboardInterrupt:
             print("\n  Step5 interrupted by user")
@@ -1367,6 +1390,20 @@ class IPTVResourceProcessor:
             print(f"  Error in Step5: {e}")
             raise
     
+    def _check_alive_sources(self, speed_resources):
+        """上次通过的源大面积失败时，多半是检测环境有问题：不保存结果，也不记成失败"""
+        state = SourceState.load()
+        passed = {r['url'] for r in speed_resources}
+        tested = [(r['name'], r['url'])
+                  for r in self._load_checked_resources(self.output_dir / "step3_check_list.csv")
+                  if r['url'] not in self.untested_urls]
+        alive = [url for _, url in tested if state.passed_last_time(url)]
+        if alive:
+            still = sum(url in passed for url in alive)
+            print(f" sources alive last time: {len(alive)}, still alive: {still} ({still / len(alive):.1%})")
+            check_pass_rate("上次通过的源", still, len(alive), ALIVE_MIN_PASS_RATE)
+        return state, tested, passed
+
     async def _step5_test_speed_url_check_style(self, valid_resources):
         """使用url-check-v-pro.py风格的速度测试"""
         print(f" performing speed testing using url-check-v-pro.py method...")
@@ -1411,6 +1448,9 @@ class IPTVResourceProcessor:
         except Exception as e:
             print(f"\n speed test process pool error: {e}")
         
+        # 超时中断时没测到的，不能记成失败
+        self.untested_urls = {r['url'] for r in valid_resources} - {r['url'] for r in speed_resources}
+
         # 过滤成功的速度测试，阈值 >= 0.2 MB/s
         successful_resources = [r for r in speed_resources if r.get('speed', -1) > 0]
         threshold_resources = [r for r in successful_resources if r.get('speed', -1) >= 0.2]

@@ -1,0 +1,10 @@
+# third.py Step9 智能检测的依赖（只有 third-only.yml 安装；不装时 third.py 会跳过 Step9）
+
+# 台标比对、二维码
+opencv-python-headless>=4.8
+
+# 识别画面上的文字，自带模型
+rapidocr-onnxruntime==1.4.4
+
+# Windows 上如果一导入就崩溃，是系统的 VC++ 运行库太旧：更新运行库，或改装 onnxruntime==1.20.1
+onnxruntime>=1.17
