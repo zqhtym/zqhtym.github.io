@@ -122,3 +122,5 @@ http://dd.ddzb.fun/php/migu.php
 =http://119.62.24.75:50085/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
 # 2026-12-30 Step9 CCTV4K：台标不对（画面是 江西卫视）
 =http://171.83.41.65:4022/rtp/239.69.1.12:9712
+# 2026-12-30 Step9 CCTV-8：台标不对（画面是 CCTV8K）
+=http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k

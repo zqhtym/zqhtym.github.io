@@ -590,6 +590,8 @@ https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="TVBS" group-title="☘️欧美",TVBS
 http://50.7.38.210:8072/tvbs/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-name="TVBS亚洲" group-title="☘️欧美",TVBS亚洲
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
+#EXTINF:-1 tvg-name="TVBS亚洲" group-title="☘️欧美",TVBS亚洲
 http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
 #EXTINF:-1 tvg-name="TVBS亚洲" group-title="☘️欧美",TVBS亚洲
 http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
@@ -628,8 +630,6 @@ http://z2m.eversouthhangzhou.com.cn:8188/rtp/233.50.202.35:5140
 #EXTINF:-1 tvg-name="凤凰中文" group-title="🌊港·澳·台",凤凰中文
 http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 #EXTINF:-1 tvg-name="凤凰中文" group-title="🌊港·澳·台",凤凰中文
-http://zby.lskk.top/cdnlive.php?mode=play&id=20d2d96308e5b86aa632cdb8113b2313&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
-#EXTINF:-1 tvg-name="凤凰中文" group-title="🌊港·澳·台",凤凰中文
 http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.m3u8
 #EXTINF:-1 tvg-name="凤凰中文" group-title="🌊港·澳·台",凤凰中文
 http://49.234.202.57:40004/fhzw/index.m3u8
@@ -639,6 +639,10 @@ http://222.90.21.30:9901/hls/58/index.m3u8
 http://z2m.eversouthhangzhou.com.cn:8188/rtp/233.50.202.36:5140
 #EXTINF:-1 tvg-name="凤凰资讯" group-title="🌊港·澳·台",凤凰资讯
 http://49.234.202.57:40004/fhzx/index.m3u8
+#EXTINF:-1 tvg-name="凤凰香港" group-title="🌊港·澳·台",凤凰香港
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
+#EXTINF:-1 tvg-name="凤凰香港" group-title="🌊港·澳·台",凤凰香港
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=743958446150567809&line=1&token=xxx
 #EXTINF:-1 tvg-name="凤凰香港" group-title="🌊港·澳·台",凤凰香港
 http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.m3u8
 #EXTINF:-1 tvg-name="凤凰香港" group-title="🌊港·澳·台",凤凰香港
@@ -655,8 +659,6 @@ http://122.152.202.33/s/81a8a44f/index.m3u8?id=53
 http://211.97.63.3:3443/hls/541/index.m3u8
 #EXTINF:-1 tvg-name="香港卫视" group-title="🌊港·澳·台",香港卫视
 http://player.cntv.cn/standard/live_HLSDRM20180606.swf?ChannelID=xianggangweishi&P2PChannelID=pd://cctv_p2p_hdxianggangweishi
-#EXTINF:-1 tvg-name="香港卫视" group-title="🌊港·澳·台",香港卫视
-http://zby.lskk.top/cdnlive.php?mode=play&id=1df191b6de196f5d7b043cb03ac4bdec&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 #EXTINF:-1 tvg-name="ViuTV" group-title="🌊港·澳·台",ViuTV
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 #EXTINF:-1 tvg-name="ViuTV" group-title="🌊港·澳·台",ViuTV
@@ -683,10 +685,6 @@ http://38.64.72.148:80/hls/modn/list/4013/playlist.m3u8
 http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
 #EXTINF:-1 tvg-name="三立台湾" group-title="🌊港·澳·台",三立台湾
 http://50.7.38.210:8072/sanlitaiwan/playlist.m3u8
-#EXTINF:-1 tvg-name="三立台湾" group-title="🌊港·澳·台",三立台湾
-http://zby.lskk.top//cdnlive.php?mode=play;id=5bc6e57495b4d08a3ec4fdf5d875d30f;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app
-#EXTINF:-1 tvg-name="无线新闻" group-title="🌊港·澳·台",无线新闻
-http://194.147.100.152/jsy/p3.php/?id=Ym25N977qdnp0mkxM_iOjA&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk
 #EXTINF:-1 tvg-name="无线新闻" group-title="🌊港·澳·台",无线新闻
 https://amg01868-amg01868c2-tvbanywhere-us-4490.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbnews-tvbanywhereus/playlist.m3u8
 #EXTINF:-1 tvg-name="无线新闻" group-title="🌊港·澳·台",无线新闻
@@ -783,16 +781,6 @@ http://192.151.150.154/live/nfws.m3u8
 http://167.88.62.43:64011/0.ts
 #EXTINF:-1 tvg-name="靖天戏剧" group-title="🌊港·澳·台",靖天戏剧
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=bb25bf263bfafa5c&t=210327458131707676&line=0&token=xxx
-#EXTINF:-1 tvg-name="靖天戏剧" group-title="🌊港·澳·台",靖天戏剧
-http://zby.lskk.top//cdnlive.php?mode=play;id=7523f262f2a702630ac401b50879c11c;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app
-#EXTINF:-1 tvg-name="靖天戏剧台" group-title="🌊港·澳·台",靖天戏剧台
-http://zby.lskk.top/cdnlive.php?mode=play&id=7523f262f2a702630ac401b50879c11c&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
-#EXTINF:-1 tvg-name="靖天映画" group-title="🌊港·澳·台",靖天映画
-http://zby.lskk.top//cdnlive.php?mode=play;id=ffba776b236f4d5b0b73d6a233828ada;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app
-#EXTINF:-1 tvg-name="靖天资讯" group-title="🌊港·澳·台",靖天资讯
-http://zby.lskk.top//cdnlive.php?mode=play;id=14cc21b7b4bf570db94cd3b91fa9dea6;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app
-#EXTINF:-1 tvg-name="靖天资讯台" group-title="🌊港·澳·台",靖天资讯台
-http://zby.lskk.top/cdnlive.php?mode=play&id=14cc21b7b4bf570db94cd3b91fa9dea6&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 #EXTINF:-1 tvg-name="天映频道粤" group-title="🌊港·澳·台",天映频道粤
 http://50.7.38.210:8072/ctv18_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-name="天映频道粤" group-title="🌊港·澳·台",天映频道粤
@@ -1210,8 +1198,6 @@ http://36.136.38.87:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV7" group-title="📺央视",CCTV7
 http://221.7.49.226:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV-8" group-title="📺央视",CCTV-8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
-#EXTINF:-1 tvg-name="CCTV-8" group-title="📺央视",CCTV-8
 http://help.lwfz.fun:8800/rtp/239.16.20.8:10080
 #EXTINF:-1 tvg-name="CCTV-8 (720p)" group-title="📺央视",CCTV-8 (720p)
 http://74.91.26.218:82/live/cctv8hd.m3u8
@@ -1447,6 +1433,8 @@ http://183.94.146.79:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 http://119.62.24.75:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="CCTV13" group-title="📺央视",CCTV13
 http://49.70.189.165:60001/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="CCTV13" group-title="📺央视",CCTV13
+https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
 #EXTINF:-1 tvg-name="CCTV13" group-title="📺央视",CCTV13
 http://36.136.38.87:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="CCTV13" group-title="📺央视",CCTV13
@@ -1870,8 +1858,6 @@ http://38.75.136.137:98/gslb/dsdqbv/gfjs.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="兵器科技" group-title="📺央视",兵器科技
 http://204.12.221.218:8181/3m1080p/gfjs.m3u8
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="📺央视",CHC动作电影
-https://h5cdn3.kylintv.tv/live/gdtvhd_iphone.m3u8
-#EXTINF:-1 tvg-name="CHC动作电影" group-title="📺央视",CHC动作电影
 http://45.192.97.170:8880/play/1881.m3u8
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="📺央视",CHC动作电影
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcdz
@@ -2025,8 +2011,6 @@ http://173.208.212.130:8181/1080p/dfws4k.m3u8
 http://107.150.60.122/live/dfws4k.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="📡卫视",东方卫视
 http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-#EXTINF:-1 tvg-name="东方卫视" group-title="📡卫视",东方卫视
-http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="📡卫视",东方卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
 #EXTINF:-1 tvg-name="东方卫视" group-title="📡卫视",东方卫视
@@ -3080,6 +3064,8 @@ http://27.129.145.110:4433/hls/34/index.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="📡卫视",黑龙江卫视
 http://119.62.24.75:50085/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="📡卫视",黑龙江卫视
+http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8
+#EXTINF:-1 tvg-name="黑龙江卫视" group-title="📡卫视",黑龙江卫视
 http://36.136.38.87:85/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="黑龙江卫视" group-title="📡卫视",黑龙江卫视
 http://36.136.38.87:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -3291,8 +3277,6 @@ https://lunbo.ottiptv.cc/douyu/9643264
 https://lunbo.ottiptv.cc/douyu/9444320
 #EXTINF:-1 tvg-name="77说电影" group-title="🎬其它",77说电影
 https://live.ottiptv.cc/douyu/9444320
-#EXTINF:-1 tvg-name="AXN电影台" group-title="🎬其它",AXN电影台
-http://zby.lskk.top/cdnlive.php?mode=play&id=042dba4d2faaa29cd2fa4c0125416d25&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 #EXTINF:-1 tvg-name="一代经典电影，我很快乐" group-title="🎬其它",一代经典电影，我很快乐
 https://live.ottiptv.cc/yy/1354932420
 #EXTINF:-1 tvg-name="一代经典电影，我很快乐" group-title="🎬其它",一代经典电影，我很快乐
@@ -3341,8 +3325,6 @@ https://lunbo.ottiptv.cc/huya/21059566
 https://lunbo.ottiptv.cc/huya/30296971
 #EXTINF:-1 tvg-name="凤凰电影" group-title="🎬其它",凤凰电影
 http://49.234.202.57:15000/fhdy/index.m3u8
-#EXTINF:-1 tvg-name="凤凰电影" group-title="🎬其它",凤凰电影
-http://zby.lskk.top/cdnlive.php?mode=play&id=3ea54960d444c5950872b58000eeef4b&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 #EXTINF:-1 tvg-name="凤凰电影台" group-title="🎬其它",凤凰电影台
 http://www.liyajun.top:7088/udp/239.253.93.81:6247
 #EXTINF:-1 tvg-name="刘哔电影" group-title="🎬其它",刘哔电影
@@ -4057,12 +4039,8 @@ https://lunbo.ottiptv.cc/yy/1382736809
 https://live.ottiptv.cc/yy/1382736809
 #EXTINF:-1 tvg-name="纬来电影" group-title="🎬其它",纬来电影
 http://50.7.38.210:8072/videolandmovie/playlist.m3u8
-#EXTINF:-1 tvg-name="纬来电影" group-title="🎬其它",纬来电影
-http://zby.lskk.top//cdnlive.php?mode=play;id=fc7ad76c4c1e493876beef7019fd3497;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app
 #EXTINF:-1 tvg-name="纬来电影台" group-title="🎬其它",纬来电影台
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=fc7ad76c4c1e4938&t=930682800252461675&line=0&token=xxx
-#EXTINF:-1 tvg-name="纬来电影台" group-title="🎬其它",纬来电影台
-http://zby.lskk.top/cdnlive.php?mode=play&id=79c7f8374ac31ebe8db8767247903099&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 #EXTINF:-1 tvg-name="经典电影" group-title="🎬其它",经典电影
 https://mursor.ottiptv.cc/yy/1356363815
 #EXTINF:-1 tvg-name="维立方电影" group-title="🎬其它",维立方电影
@@ -4345,8 +4323,6 @@ http://8.130.49.89/live/lntv2.m3u8
 https://lunbo.ottiptv.cc/douyu/9382873
 #EXTINF:-1 tvg-name="秀才侃娱乐" group-title="🎬其它",秀才侃娱乐
 https://live.ottiptv.cc/douyu/9382873
-#EXTINF:-1 tvg-name="艾尔达娱乐" group-title="🎬其它",艾尔达娱乐
-http://zby.lskk.top//cdnlive.php?mode=play;id=08ce132c534f96ea1f060c635965c1e6;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app
 #EXTINF:-1 tvg-name="诸城生活娱乐" group-title="🎬其它",诸城生活娱乐
 http://1.94.31.214/php/qilu.php?id=wfzcsh
 #EXTINF:-1 tvg-name="龙游生活娱乐" group-title="🎬其它",龙游生活娱乐
@@ -4435,8 +4411,6 @@ https://live.ottiptv.cc/yy/1382745169
 http://107.150.60.122/live/xjtv7.m3u8
 #EXTINF:-1 tvg-name="纬来体育" group-title="🎬其它",纬来体育
 http://50.7.38.210:8072/videolandsport/playlist.m3u8
-#EXTINF:-1 tvg-name="纬来体育" group-title="🎬其它",纬来体育
-http://zby.lskk.top/cdnlive.php?mode=play&id=727fa47e10abaa40752552235048a554&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W
 #EXTINF:-1 tvg-name="纬来体育台" group-title="🎬其它",纬来体育台
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=c0331d87d7f452e2&t=63773627755443505&line=0&token=xxx
 #EXTINF:-1 tvg-name="美国NBC体育" group-title="🎬其它",美国NBC体育
@@ -4753,6 +4727,10 @@ http://nmk.ioapk.com:5050/of-4gtv-4gtv009/index.m3u8
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 #EXTINF:-1 tvg-name="中天新闻台" group-title="🎬其它",中天新闻台
 http://50.7.38.210:8072/ctinews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="中天新闻台" group-title="🎬其它",中天新闻台
+http://111.0.115.129:8081/live/222ztxw.m3u8
+#EXTINF:-1 tvg-name="中天新闻台" group-title="🎬其它",中天新闻台
+http://111.0.115.129:8081/live/000ztxw.m3u8
 #EXTINF:-1 tvg-name="中天新闻台" group-title="🎬其它",中天新闻台
 http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzEyOC4xNC4yMDYuMTY2L3B1bGwtZjUtbXB0Y3AuZmxpdmUuZG91eWluY2RuLmNvbS9saXZlL3p0eHcuZmx2&key=888
 #EXTINF:-1 tvg-name="中天新闻台" group-title="🎬其它",中天新闻台

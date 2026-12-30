@@ -540,6 +540,8 @@ https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="TVBS" group-title="☘️欧美",TVBS
 http://50.7.38.210:8072/tvbs/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-name="TVBS亚洲" group-title="☘️欧美",TVBS亚洲
+http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
+#EXTINF:-1 tvg-name="TVBS亚洲" group-title="☘️欧美",TVBS亚洲
 http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
 #EXTINF:-1 tvg-name="TVBS亚洲" group-title="☘️欧美",TVBS亚洲
 http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
@@ -579,8 +581,6 @@ http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
 http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8
 #EXTINF:-1 tvg-name="三立台湾" group-title="🌊港·澳·台",三立台湾
 http://50.7.38.210:8072/sanlitaiwan/playlist.m3u8
-#EXTINF:-1 tvg-name="无线新闻" group-title="🌊港·澳·台",无线新闻
-http://194.147.100.152/jsy/p3.php/?id=Ym25N977qdnp0mkxM_iOjA&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk
 #EXTINF:-1 tvg-name="无线新闻" group-title="🌊港·澳·台",无线新闻
 https://amg01868-amg01868c2-tvbanywhere-us-4490.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbnews-tvbanywhereus/playlist.m3u8
 #EXTINF:-1 tvg-name="无线新闻" group-title="🌊港·澳·台",无线新闻
@@ -875,8 +875,6 @@ http://38.75.136.137:98/gslb/dsdqbv/cctv7hd.m3u8?auth=test20251009
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 #EXTINF:-1 tvg-name="CCTV7" group-title="📺央视",CCTV7
 http://8.138.7.223/so/tool/live/20261201111447_00006.m3u8
-#EXTINF:-1 tvg-name="CCTV-8" group-title="📺央视",CCTV-8
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
 #EXTINF:-1 tvg-name="CCTV-8 (720p)" group-title="📺央视",CCTV-8 (720p)
 http://74.91.26.218:82/live/cctv8hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-8K HD (1080p)" group-title="📺央视",CCTV-8K HD (1080p)
@@ -1341,8 +1339,6 @@ http://sagrad.org:8181/3m1080p/gfjs.m3u8
 http://38.75.136.137:98/gslb/dsdqbv/gfjs.m3u8?auth=test20251009
 #EXTINF:-1 tvg-name="兵器科技" group-title="📺央视",兵器科技
 http://204.12.221.218:8181/3m1080p/gfjs.m3u8
-#EXTINF:-1 tvg-name="CHC动作电影" group-title="📺央视",CHC动作电影
-https://h5cdn3.kylintv.tv/live/gdtvhd_iphone.m3u8
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="📺央视",CHC动作电影
 http://45.192.97.170:8880/play/1881.m3u8
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="📺央视",CHC动作电影

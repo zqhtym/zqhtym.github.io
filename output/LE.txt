@@ -272,6 +272,7 @@ TRT World HD,https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 [BD]trt world,https://t.freetv.fun/live/trt-world-1.m3u8
 🇹🇷土耳其TRT World,https://tv-trtworld.medya.trt.com.tr/master.m3u8
 TVBS,http://50.7.38.210:8072/tvbs/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
@@ -295,7 +296,6 @@ ViuTVsix,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
 台视新闻,http://38.64.72.148:80/hls/modn/list/4013/chunklist1.m3u8
 台视新闻,http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8
 三立台湾,http://50.7.38.210:8072/sanlitaiwan/playlist.m3u8
-无线新闻,http://194.147.100.152/jsy/p3.php/?id=Ym25N977qdnp0mkxM_iOjA&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk
 无线新闻,https://amg01868-amg01868c2-tvbanywhere-us-4490.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbnews-tvbanywhereus/playlist.m3u8
 无线新闻,https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 无线新闻,http://main.light-ott.net:80/play/live.php?extension=ts&mac=00:1A:79:C6:EE:76&stream=1495601
@@ -445,7 +445,6 @@ CCTV7,http://192.151.150.154/live/cctv7hd.m3u8
 CCTV7,http://38.75.136.137:98/gslb/dsdqbv/cctv7hd.m3u8?auth=test20251009
 CCTV7,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 CCTV7,http://8.138.7.223/so/tool/live/20261201111447_00006.m3u8
-CCTV-8,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
 CCTV-8 (720p),http://74.91.26.218:82/live/cctv8hd.m3u8
 CCTV-8K HD (1080p),http://192.151.150.154/live/cctv8k.m3u8
 CCTV-8K超高清,http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
@@ -678,7 +677,6 @@ Red CCTV (480p),https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m
 兵器科技,http://sagrad.org:8181/3m1080p/gfjs.m3u8
 兵器科技,http://38.75.136.137:98/gslb/dsdqbv/gfjs.m3u8?auth=test20251009
 兵器科技,http://204.12.221.218:8181/3m1080p/gfjs.m3u8
-CHC动作电影,https://h5cdn3.kylintv.tv/live/gdtvhd_iphone.m3u8
 CHC动作电影,http://45.192.97.170:8880/play/1881.m3u8
 CHC动作电影,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcdz
 CHC动作电影,http://107.150.60.122/live/chcdz.m3u8
