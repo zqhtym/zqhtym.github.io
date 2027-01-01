@@ -490,3 +490,19 @@ http://dd.ddzb.fun/php/migu.php
 =https://mursor.ottiptv.cc/douyu/9211287
 # 2026-12-31 Step9 女团韩语：占位或广告画面（测试源）
 =https://mursor.ottiptv.cc/douyu/329667
+# 2027-01-01 Step9 湖南卫视：台标不对（画面是 CCTV5+）
+=http://222.90.21.30:9901/hls/18/index.m3u8
+# 2027-01-01 Step9 辽宁卫视：台标不对（画面是 河南卫视）
+=http://60.220.167.88:9003/hls/34/index.m3u8
+# 2027-01-01 Step9 湖南电视剧：与同名源不一致（台标相似度 0.49）
+=http://175.155.106.72:89/live1/live1.m3u8?zsicd
+# 2027-01-01 Step9 北京财经：与同名源不一致（台标相似度 0.04）
+=http://player.cntv.cn/standard/live_HLSDRM20180524.swf?ChannelID=btv5&videoTVChannel=btv5&P2PChannelID=pd://cctv_p2p_hdbtv5&tai=btv5&VideoName=btv5&channelID=btv5
+# 2027-01-01 Step9 深圳卫视：与同名源不一致（台标相似度 0.23）
+=http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
+# 2027-01-01 Step9 CCTV17：台标不对（画面是 CCTV16）
+=http://113.195.172.192:1808/hls/42/index.m3u8
+# 2027-01-01 Step9 广东体育：占位或广告画面（请在电视端）
+=http://tv.8610000.cn:555/gdtv/gdtv.php?id=47
+# 2027-01-01 Step9 CCTV13：与同名源不一致（台标相似度 0.40）
+=https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
