@@ -1,52 +1,64 @@
 resource_name,url,reason,detail,date,blacklisted
-湖南卫视,https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8,与同名源不一致,台标相似度 0.47,2027-01-01,0
-湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8,与同名源不一致,台标相似度 0.44,2027-01-01,0
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Plxw.m3u8,与同名源不一致,台标相似度 0.34,2027-01-01,0
-浙江卫视,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8,与同名源不一致,台标相似度 0.34,2027-01-01,0
-湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8,与同名源不一致,台标相似度 0.44,2027-01-01,0
-湖南卫视,http://antvlive.ab5c6921.cdnviet.com/antv/playlist.m3u8,与同名源不一致,台标相似度 0.41,2027-01-01,0
-浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8,与同名源不一致,台标相似度 0.38,2027-01-01,0
-浙江卫视,http://45.192.97.170:8880/play/11749.m3u8,与同名源不一致,台标相似度 0.38,2027-01-01,0
-湖南卫视,http://222.90.21.30:9901/hls/18/index.m3u8,台标不对,画面是 CCTV5+,2027-01-01,1
-湖南卫视,http://173.208.212.130:8181/1080p/hnws4k.m3u8,与同名源不一致,台标相似度 0.50,2027-01-01,0
-辽宁卫视,http://60.220.167.88:9003/hls/34/index.m3u8,台标不对,画面是 河南卫视,2027-01-01,1
-湖南卫视,http://173.208.212.130:8181/720p/hnws4k.m3u8,与同名源不一致,台标相似度 0.50,2027-01-01,0
-湖南卫视,http://107.150.60.122/live/hnws4k.m3u8,与同名源不一致,台标相似度 0.50,2027-01-01,0
-湖南卫视,http://192.151.150.154/live/hnws4k.m3u8,与同名源不一致,台标相似度 0.50,2027-01-01,0
-广州新闻,http://194.147.100.152/jsy/p3.php/?id=faEuFwGO_nEqCQph0ikv2g&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk,占位或广告画面,服务已停止,2027-01-01,0
-内蒙古卫视,http://121.57.88.206:898/hls/19/index.m3u8,与同名源不一致,台标相似度 0.49,2027-01-01,0
-湖南电视剧,http://175.155.106.72:89/live1/live1.m3u8?zsicd,与同名源不一致,台标相似度 0.49,2027-01-01,1
-北京财经,http://player.cntv.cn/standard/live_HLSDRM20180524.swf?ChannelID=btv5&videoTVChannel=btv5&P2PChannelID=pd://cctv_p2p_hdbtv5&tai=btv5&VideoName=btv5&channelID=btv5,与同名源不一致,台标相似度 0.04,2027-01-01,1
-深圳卫视,http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8,与同名源不一致,台标相似度 0.23,2027-01-01,1
-兵器科技,http://47.97.252.137:8088/daili/gfjs.m3u8?line=0,扫码或推销,订购电话,2027-01-01,0
-风云剧场,http://47.97.252.137:8088/daili/fyjc.m3u8?line=0,扫码或推销,订购电话,2027-01-01,0
-东方卫视,http://222.90.21.30:9901/hls/20/index.m3u8,与同名源不一致,台标相似度 0.50,2027-01-01,0
-TVBS亚洲,http://zby.lskk.top//cdnlive.php?mode=play;id=fc08860f10f58de933336efe9b950d9b;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,占位或广告画面,TOKEN无效,2027-01-01,0
-无线新闻,http://194.147.100.152/jsy/p3.php/?id=Ym25N977qdnp0mkxM_iOjA&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk,占位或广告画面,服务已停止,2027-01-01,0
-CCTV电视指南,http://47.97.252.137:8088/daili/dszn.m3u8?line=0,扫码或推销,订购电话,2027-01-01,0
-CCTV4K,http://hd1.91kds.cn/live2/cctvxw.m3u8?id=cctv4k&bt=2&fmt=&ip=&app=com.chenfengtv.tvbox&version=1.0.3&mac=fu:ck:92:92:ff&ev=20250805&nwtime=1758299716&sign=2e0fb08efacb2da9d3b961af67df9252&utk=&tmk=,扫码或推销,订购电话,2027-01-01,0
-风云足球,http://107.150.60.122/live/fyzq.m3u8,与同名源不一致,台标相似度 0.31,2027-01-01,0
-第一剧场,http://47.97.252.137:8088/daili/dyjc.m3u8?line=0,扫码或推销,订购电话,2027-01-01,0
-CCTV17,http://113.195.172.192:1808/hls/42/index.m3u8,台标不对,画面是 CCTV16,2027-01-01,1
-东森超视,http://zby.lskk.top//cdnlive.php?mode=play;id=163e6c3e3bd21f2beb6af46d4b6b9353;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,占位或广告画面,TOKEN无效,2027-01-01,0
-央视台球,http://47.97.252.137:8088/daili/ystq.m3u8?line=0,扫码或推销,咨询热线,2027-01-01,0
-风云音乐,http://47.97.252.137:8088/daili/fyyy.m3u8?line=0,扫码或推销,咨询热线,2027-01-01,0
-CCTV高尔夫网球,http://47.97.252.137:8088/daili/gefwq.m3u8?line=0,扫码或推销,订购电话,2027-01-01,0
-怀旧剧场,http://47.97.252.137:8088/daili/hjjc.m3u8?line=0,扫码或推销,订购电话,2027-01-01,0
-凤凰香港,http://zby.lskk.top/cdnlive.php?mode=play&id=ffba776b236f4d5b0b73d6a233828ada&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W,占位或广告画面,TOKEN无效,2027-01-01,0
-香港卫视,http://43.249.195.13:10213/cdnlive.php?mode=play&id=1df191b6de196f5d7b043cb03ac4bdec&token=NhHKwLOLfUweXATNNbtGMVrOJw5cPmeP,占位或广告画面,TOKEN无效,2027-01-01,0
-香港卫视,http://zby.lskk.top/cdnlive.php?mode=play&id=1df191b6de196f5d7b043cb03ac4bdec&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W,占位或广告画面,TOKEN无效,2027-01-01,0
-纬来电影台,http://zby.lskk.top/cdnlive.php?mode=play&id=79c7f8374ac31ebe8db8767247903099&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W,占位或广告画面,TOKEN无效,2027-01-01,0
-中視,http://194.147.100.152/jsy/p3.php/?id=_gjHsmfljtN3MG92Gu-_7A&uid=l1.vykS_1K7ZHoy8LpSITflVgriP4jyAZYbtCaTP-ehoUx-gQqy-s0,占位或广告画面,服务已停止,2027-01-01,0
-靖天戏剧,http://zby.lskk.top//cdnlive.php?mode=play;id=7523f262f2a702630ac401b50879c11c;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,占位或广告画面,TOKEN无效,2027-01-01,0
-成龙电影,https://live.metshop.top/huya/11342386,与同名源不一致,台标相似度 0.02,2027-01-01,0
-广东体育,http://tv.8610000.cn:555/gdtv/gdtv.php?id=47,占位或广告画面,请在电视端,2027-01-01,1
-龍華日韓台,http://194.147.100.152/jsy/p3.php/?id=YjPT4GLMvCREacNHET01Pg&uid=l1.vykS_1K7ZHoy8LpSITflVgriP4jyAZYbtCaTP-ehoUx-gQqy-s0,占位或广告画面,服务已停止,2027-01-01,0
-央视文化精品,http://47.97.252.137:8088/daili/ysjp.m3u8?line=0,扫码或推销,咨询热线,2027-01-01,0
-靖天電影台,http://194.147.100.152/jsy/p3.php/?id=E4ECLDt479C1KiIwTvE5GA&uid=l1.vykS_1K7ZHoy8LpSITflVgriP4jyAZYbtCaTP-ehoUx-gQqy-s0,占位或广告画面,服务已停止,2027-01-01,0
-中天娱乐台,http://194.147.100.152/jsy/p3.php/?id=Ea8Jx_71a6JTm2Dhrd_DsQ&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk,占位或广告画面,服务已停止,2027-01-01,0
-龍華電影台,http://194.147.100.152/jsy/p3.php/?id=3vP-25Zj897p2CKVPT9VfA&uid=l1.vykS_1K7ZHoy8LpSITflVgriP4jyAZYbtCaTP-ehoUx-gQqy-s0,占位或广告画面,服务已停止,2027-01-01,0
-CCTV女性时尚,http://47.97.252.137:8088/daili/nxss.m3u8?line=0,扫码或推销,订购电话,2027-01-01,0
-华视新闻,http://194.147.100.152/jsy/p3.php/?id=Hz8JkQSrgZAifd92SHiiAA&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk,占位或广告画面,服务已停止,2027-01-01,0
-Now华剧,http://zby.lskk.top//cdnlive.php?mode=play;id=ab89a61ded743371184f508a167692fe;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=bf96ced63c7c5aad;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,占位或广告画面,TOKEN无效,2027-01-01,0
-CCTV13,https://ldncctvwbcdcnc.v.wscdns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8,与同名源不一致,台标相似度 0.40,2027-01-01,1
+湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8,与同名源不一致,台标相似度 0.21,2027-01-02,1
+湖南卫视,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8,与同名源不一致,台标相似度 0.21,2027-01-02,1
+湖南卫视,https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8,与同名源不一致,台标相似度 0.51,2027-01-02,0
+广州新闻,http://194.147.100.152/jsy/p3.php/?id=faEuFwGO_nEqCQph0ikv2g&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk,占位或广告画面,服务已停止,2027-01-02,0
+内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8,与同名源不一致,台标相似度 0.51,2027-01-02,0
+东方卫视,http://222.90.21.30:9901/hls/20/index.m3u8,与同名源不一致,台标相似度 0.41,2027-01-02,1
+天津卫视,https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8,与同名源不一致,台标相似度 0.57,2027-01-02,0
+TVBS亚洲,http://zby.lskk.top//cdnlive.php?mode=play;id=fc08860f10f58de933336efe9b950d9b;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,占位或广告画面,TOKEN无效,2027-01-02,0
+宁夏卫视,http://192.151.150.154/live/nxws.m3u8,与同名源不一致,台标相似度 0.40,2027-01-02,0
+CCTV4K,http://hd1.91kds.cn/live2/cctvxw.m3u8?id=cctv4k&bt=2&fmt=&ip=&app=com.chenfengtv.tvbox&version=1.0.3&mac=fu:ck:92:92:ff&ev=20250805&nwtime=1758299716&sign=2e0fb08efacb2da9d3b961af67df9252&utk=&tmk=,扫码或推销,扫一扫,2027-01-02,0
+东方卫视,http://38.75.136.137:98/gslb/dsdqbv/dfws4k.m3u8?auth=test20251009,与同名源不一致,台标相似度 0.44,2027-01-02,0
+凤凰中文,http://zby.lskk.top/cdnlive.php?mode=play&id=20d2d96308e5b86aa632cdb8113b2313&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W,占位或广告画面,TOKEN无效,2027-01-02,0
+内蒙古卫视,http://121.57.88.206:898/hls/19/index.m3u8,与同名源不一致,台标相似度 0.48,2027-01-02,1
+凤凰香港,http://zby.lskk.top/cdnlive.php?mode=play&id=ffba776b236f4d5b0b73d6a233828ada&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W,占位或广告画面,TOKEN无效,2027-01-02,0
+河北卫视,https://event.pull.hebtv.com/live/live101.m3u8,与同名源不一致,台标相似度 0.00,2027-01-02,0
+无线新闻,http://194.147.100.152/jsy/p3.php/?id=Ym25N977qdnp0mkxM_iOjA&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk,占位或广告画面,服务已停止,2027-01-02,0
+东森超视,http://zby.lskk.top//cdnlive.php?mode=play;id=163e6c3e3bd21f2beb6af46d4b6b9353;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,占位或广告画面,TOKEN无效,2027-01-02,0
+兵器科技,http://47.97.252.137:8088/daili/gfjs.m3u8?line=0,扫码或推销,订购电话,2027-01-02,0
+CCTV高尔夫网球,http://47.97.252.137:8088/daili/gefwq.m3u8?line=0,扫码或推销,订购电话,2027-01-02,0
+CCTV电视指南,http://47.97.252.137:8088/daili/dszn.m3u8?line=0,与同名源不一致,台标相似度 0.58,2027-01-02,0
+CCTV-卫生健康,http://47.97.252.137:8088/daili/wsjk.m3u8?line=0,扫码或推销,订购电话,2027-01-02,0
+风云剧场,http://47.97.252.137:8088/daili/fyjc.m3u8?line=0,扫码或推销,订购电话,2027-01-02,0
+山西卫视,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8,台标不对,画面是 陕西卫视,2027-01-02,1
+第一剧场,http://47.97.252.137:8088/daili/dyjc.m3u8?line=0,扫码或推销,400689-3979,2027-01-02,0
+风云音乐,http://47.97.252.137:8088/daili/fyyy.m3u8?line=0,扫码或推销,订购电话,2027-01-02,0
+CCTV4K,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv164k,台标不对,画面是 CCTV16,2027-01-02,1
+怀旧剧场,http://47.97.252.137:8088/daili/hjjc.m3u8?line=0,扫码或推销,订购电话,2027-01-02,0
+CCTV13,https://event.pull.hebtv.com/jishi/cp1.m3u8,与同名源不一致,台标相似度 0.27,2027-01-02,0
+黑龙江卫视,http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8,与同名源不一致,台标相似度 0.57,2027-01-02,0
+风云足球,http://192.151.150.154/live/fyzq.m3u8,与同名源不一致,台标相似度 0.43,2027-01-02,0
+香港卫视,http://43.249.195.13:10213/cdnlive.php?mode=play&id=1df191b6de196f5d7b043cb03ac4bdec&token=NhHKwLOLfUweXATNNbtGMVrOJw5cPmeP,占位或广告画面,TOKEN无效,2027-01-02,0
+风云足球,http://173.208.212.130:8181/1080p/fyzq.m3u8,与同名源不一致,台标相似度 0.43,2027-01-02,0
+CCTV11,http://feiniu-nas.xipinju.top:8767/cctv11.m3u8,与同名源不一致,台标相似度 0.00,2027-01-02,0
+香港卫视,http://zby.lskk.top/cdnlive.php?mode=play&id=1df191b6de196f5d7b043cb03ac4bdec&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W,占位或广告画面,TOKEN无效,2027-01-02,0
+华视新闻,http://194.147.100.152/jsy/p3.php/?id=Hz8JkQSrgZAifd92SHiiAA&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk,占位或广告画面,服务已停止,2027-01-02,0
+纬来电影台,http://zby.lskk.top/cdnlive.php?mode=play&id=79c7f8374ac31ebe8db8767247903099&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W,占位或广告画面,TOKEN无效,2027-01-02,0
+三立新闻,http://zby.lskk.top//cdnlive.php?mode=play;id=7f87b183d2fc14254c78c63883271264;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,占位或广告画面,TOKEN无效,2027-01-02,0
+中視,http://194.147.100.152/jsy/p3.php/?id=_gjHsmfljtN3MG92Gu-_7A&uid=l1.vykS_1K7ZHoy8LpSITflVgriP4jyAZYbtCaTP-ehoUx-gQqy-s0,占位或广告画面,服务已停止,2027-01-02,0
+CCTV-5,http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub,台标不对,画面是 CCTV5+,2027-01-02,1
+央视文化精品,http://47.97.252.137:8088/daili/ysjp.m3u8?line=0,扫码或推销,订购电话,2027-01-02,0
+三立台湾,http://zby.lskk.top//cdnlive.php?mode=play;id=5bc6e57495b4d08a3ec4fdf5d875d30f;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,占位或广告画面,TOKEN无效,2027-01-02,0
+龍華電影台,http://194.147.100.152/jsy/p3.php/?id=3vP-25Zj897p2CKVPT9VfA&uid=l1.vykS_1K7ZHoy8LpSITflVgriP4jyAZYbtCaTP-ehoUx-gQqy-s0,占位或广告画面,服务已停止,2027-01-02,0
+龍華日韓台,http://194.147.100.152/jsy/p3.php/?id=YjPT4GLMvCREacNHET01Pg&uid=l1.vykS_1K7ZHoy8LpSITflVgriP4jyAZYbtCaTP-ehoUx-gQqy-s0,占位或广告画面,服务已停止,2027-01-02,0
+CCTV央视台球,http://47.97.252.137:8088/daili/ystq.m3u8?line=0,扫码或推销,订购电话,2027-01-02,0
+靖天戏剧,http://zby.lskk.top//cdnlive.php?mode=play;id=7523f262f2a702630ac401b50879c11c;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,占位或广告画面,TOKEN无效,2027-01-02,0
+AXN电影台,http://zby.lskk.top/cdnlive.php?mode=play&id=042dba4d2faaa29cd2fa4c0125416d25&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W,占位或广告画面,TOKEN无效,2027-01-02,0
+纬来电影,http://zby.lskk.top//cdnlive.php?mode=play;id=fc7ad76c4c1e493876beef7019fd3497;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,占位或广告画面,TOKEN无效,2027-01-02,0
+CCTV女性时尚,http://47.97.252.137:8088/daili/nxss.m3u8?line=0,扫码或推销,咨询热线,2027-01-02,0
+中天娱乐台,http://194.147.100.152/jsy/p3.php/?id=Ea8Jx_71a6JTm2Dhrd_DsQ&uid=l1.kXMG68c9Fyp0PwhdTrxELTxCO9GPPtv2ROtG4LfKnWNlzu0USqk,占位或广告画面,服务已停止,2027-01-02,0
+靖天戏剧台,http://zby.lskk.top/cdnlive.php?mode=play&id=7523f262f2a702630ac401b50879c11c&token=wUJLMUpsYJOdEdkpd5OwyC27t69vzy3W,占位或广告画面,TOKEN无效,2027-01-02,0
+Now剧集,http://zby.lskk.top//cdnlive.php?mode=play;id=7cca5b6cdce53f57946476948f1fdb28;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=bf96ced63c7c5aad;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,占位或广告画面,TOKEN无效,2027-01-02,0
+靖天電影台,http://194.147.100.152/jsy/p3.php/?id=E4ECLDt479C1KiIwTvE5GA&uid=l1.vykS_1K7ZHoy8LpSITflVgriP4jyAZYbtCaTP-ehoUx-gQqy-s0,占位或广告画面,服务已停止,2027-01-02,0
+新疆卫视-3,http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0,与同名源不一致,台标相似度 0.49,2027-01-02,0
+靖天资讯,http://zby.lskk.top//cdnlive.php?mode=play;id=14cc21b7b4bf570db94cd3b91fa9dea6;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,占位或广告画面,TOKEN无效,2027-01-02,0
+靖天映画,http://zby.lskk.top//cdnlive.php?mode=play;id=ffba776b236f4d5b0b73d6a233828ada;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,占位或广告画面,TOKEN无效,2027-01-02,0
+新疆卫视-3,http://120.70.60.179:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0,与同名源不一致,台标相似度 0.58,2027-01-02,0
+浅浅爱电影,https://lunbo.ottiptv.cc/huya/31274232,占位或广告画面,测试源,2027-01-02,1
+新疆卫视-5,http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0,与同名源不一致,台标相似度 0.55,2027-01-02,0
+新疆卫视-5,http://120.70.60.179:85/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0,与同名源不一致,台标相似度 0.57,2027-01-02,0
+魅力足球,http://117.8.142.28:8834/rtp/225.1.1.137:5002,扫码或推销,扫码,2027-01-02,0
+魅力足球,http://117.9.44.54:8188/rtp/225.1.1.137:5002,扫码或推销,扫码,2027-01-02,0
+艾尔达娱乐,http://zby.lskk.top//cdnlive.php?mode=play;id=08ce132c534f96ea1f060c635965c1e6;token=YYbZprAyXtQ9WkfcKjCC8mquZ3f5yGks;machineid=9187b0aea9370255;userip=140.250.234.177;useragent=Dalvik%2F2.1.0%20%28Linux%3B%20U%3B%20Android%2012%3B%20V2166A%20Build%2Fd063e58.0%29;source=dl_app,占位或广告画面,TOKEN无效,2027-01-02,0
+河南新闻频道,http://www.lwfz.fun:8800/rtp/239.16.20.168:11680,扫码或推销,扫码,2027-01-02,0
